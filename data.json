@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 24,
+    "day_count": 25,
     "learned_words": [
       "achieve",
       "benefit",
@@ -64,9 +64,115 @@
       "valid",
       "impedance",
       "servomotor",
-      "bandwidth"
+      "bandwidth",
+      "acquire",
+      "conclude",
+      "consequence",
+      "distinguish",
+      "illustrate",
+      "interpret",
+      "predict",
+      "retain",
+      "subsequent",
+      "transform",
+      "capacitance",
+      "setpoint",
+      "inductance"
     ],
     "daily_entries": [
+      {
+        "day": 25,
+        "date": "2026-11-29",
+        "academic": [
+          {
+            "word": "acquire",
+            "pronunciation": "/əˈkwaɪər/",
+            "meaning": "edinmek, elde etmek"
+          },
+          {
+            "word": "conclude",
+            "pronunciation": "/kənˈkluːd/",
+            "meaning": "sonuca varmak, neticelendirmek"
+          },
+          {
+            "word": "consequence",
+            "pronunciation": "/ˈkɒnsɪkwəns/",
+            "meaning": "sonuç, netice"
+          },
+          {
+            "word": "distinguish",
+            "pronunciation": "/dɪˈstɪŋɡwɪʃ/",
+            "meaning": "ayırt etmek, farkını görmek"
+          },
+          {
+            "word": "illustrate",
+            "pronunciation": "/ˈɪləstreɪt/",
+            "meaning": "örneklemek, görsel veya kanıtla açıklamak"
+          },
+          {
+            "word": "interpret",
+            "pronunciation": "/ɪnˈtɜːprɪt/",
+            "meaning": "yorumlamak, anlamlandırmak"
+          },
+          {
+            "word": "predict",
+            "pronunciation": "/prɪˈdɪkt/",
+            "meaning": "öngörmek, tahmin etmek"
+          },
+          {
+            "word": "retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "muhafaza etmek, korumak"
+          },
+          {
+            "word": "subsequent",
+            "pronunciation": "/ˈsʌbsɪkwənt/",
+            "meaning": "sonraki, ardından gelen"
+          },
+          {
+            "word": "transform",
+            "pronunciation": "/trænsˈfɔːm/",
+            "meaning": "dönüştürmek, biçimini değiştirmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "capacitance",
+            "pronunciation": "/kəˈpæsɪtəns/",
+            "meaning": "sığa, elektriksel yük depolama kapasitesi"
+          },
+          {
+            "word": "setpoint",
+            "pronunciation": "/ˈsɛtpɔɪnt/",
+            "meaning": "ayar noktası, kontrol sisteminde hedeflenen referans değer"
+          },
+          {
+            "word": "inductance",
+            "pronunciation": "/ɪnˈdʌktəns/",
+            "meaning": "endüktans, akım değişimine karşı oluşan manyetik direnç özelliği"
+          }
+        ],
+        "examples": [
+          "Researchers acquire experimental data using advanced sensor networks.",
+          "After analyzing the frequency response, the team was able to conclude that the circuit was stable.",
+          "A failure in the cooling system can have a catastrophic consequence for the power converter.",
+          "It is crucial to distinguish between measurement noise and actual signal deviations.",
+          "The circuit diagrams illustrate how the control loop responds to voltage variations.",
+          "Engineers must interpret the oscilloscope readings accurately to identify phase shifts.",
+          "Simulation models help engineers predict system behavior under heavy inductive loads.",
+          "Capacitors retain an electrical charge even after the power supply is disconnected.",
+          "The primary fault was isolated, preventing subsequent failures in the power grid.",
+          "Power inverters transform direct current into alternating current with minimal losses.",
+          "Increasing the capacitance smooths the ripple voltage across the DC bus.",
+          "The PID controller adjusts the motor speed until it reaches the desired setpoint.",
+          "Parasitic inductance in high-speed traces can introduce unwanted transient spikes."
+        ],
+        "reading_text": "In closed-loop control engineering, the primary objective is to drive a process variable toward a designated setpoint with minimal error. To accomplish this, sensors continuously acquire performance metrics, allowing automated algorithms to distinguish normal operating conditions from unexpected disturbances. When unexpected fluctuations occur, engineers must carefully interpret the signal data to predict how circuit dynamics will respond. In power electronics, passive components such as capacitance and inductance directly transform and stabilize voltage waveforms, determining whether a system can retain stability under dynamic load shifts. If a system fails to compensate for sudden transients, a severe consequence may follow, triggering subsequent component breakdowns. By analyzing simulated graphs that illustrate transient behavior, engineers can conclude which control adjustments are needed before commissioning real hardware.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 24,
         "date": "2026-11-28",
@@ -426,6 +532,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-11-29",
+      "events": [
+        {
+          "year": "1920",
+          "title": "TBMM Tarafından İstiklâl Madalyası Kanunu'nun Kabul Edilmesi",
+          "detail": "Türkiye Büyük Millet Meclisi, Türk Kurtuluş Savaşı sırasında cephede ve cephe gerisinde üstün yararlılık ve fedakârlık gösteren asker ve sivilleri taltif etmek amacıyla 66 sayılı 'İstiklâl Madalyası İhdasına Dair Kanun'u kabul etmiştir. Yasa, Türkiye'nin modern askerî ve sivil taltif sisteminin kurumsal temelini teşkil etmiştir."
+        },
+        {
+          "year": "1947",
+          "title": "BM Genel Kurulu'nun 181 Sayılı Filistin Taksim Planı Kararı",
+          "detail": "Birleşmiş Milletler Genel Kurulu, Britanya Mandası altındaki Filistin topraklarının bağımsız Yahudi ve Arap devletleri arasında taksim edilmesini ve Kudüs'ün uluslararası bir statüye (corpus separatum) kavuşturulmasını öngören 181 (II) sayılı kararı kabul etmiştir. Bu karar, bölgedeki jeopolitik dengeleri kökten değiştirmiş ve 1948 Arap-İsrail Savaşı'na giden süreci başlatmıştır."
+        },
+        {
+          "year": "1990",
+          "title": "BM Güvenlik Konseyi'nin Irak'a Yönelik 678 Sayılı Kararı",
+          "detail": "Birleşmiş Milletler Güvenlik Konseyi, Kuveyt'i işgal eden Irak yönetimine çekilmek üzere 15 Ocak 1991 tarihine kadar süre tanıyan 678 sayılı kararı onaylamıştır. Karar, sürenin dolmasının ardından üye devletlere barış ve güvenliği yeniden tesis etmek için 'gerekli tüm araçları kullanma' (kuvvet kullanımı) yetkisi tanıyarak I. Körfez Savaşı'nın uluslararası meşruiyet çerçevesini oluşturmuştur."
+        }
+      ]
+    },
+    {
       "date": "2026-11-28",
       "events": [
         {
@@ -507,6 +633,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-11-29",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılı son çeyreği itibarıyla İMet modülü, küresel piyasalardaki volatiliteyi yönetmek adına yüksek frekanslı veri işleme kapasitesini optimize etmiştir. Güncel analizler, algoritmik stratejilerin makroekonomik verilerle senkronize edildiğini ve risk parametrelerinin mevcut piyasa dengelerine göre dinamik olarak yeniden yapılandırıldığını göstermektedir. Sistem performansı stabil olup, veri akışında herhangi bir aksaklık saptanmamıştır; model, 2027 projeksiyonları doğrultusunda stratejik odak noktasını verimlilik artışına kaydırmıştır."
+    },
     {
       "date": "2026-11-28",
       "title": "Günlük İMet Özeti",
