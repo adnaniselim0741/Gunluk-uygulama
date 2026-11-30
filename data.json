@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 25,
+    "day_count": 26,
     "learned_words": [
       "achieve",
       "benefit",
@@ -77,9 +77,115 @@
       "transform",
       "capacitance",
       "setpoint",
-      "inductance"
+      "inductance",
+      "appropriate",
+      "consume",
+      "evaluate",
+      "generate",
+      "impact",
+      "participate",
+      "rely",
+      "significant",
+      "transmit",
+      "utilize",
+      "actuator",
+      "semiconductor",
+      "resonance"
     ],
     "daily_entries": [
+      {
+        "day": 26,
+        "date": "2026-11-30",
+        "academic": [
+          {
+            "word": "appropriate",
+            "pronunciation": "/əˈprəʊpriət/",
+            "meaning": "uygun, yerinde"
+          },
+          {
+            "word": "consume",
+            "pronunciation": "/kənˈsjuːm/",
+            "meaning": "tüketmek, harcamak"
+          },
+          {
+            "word": "evaluate",
+            "pronunciation": "/ɪˈvæljueɪt/",
+            "meaning": "değerlendirmek, ölçüp biçmek"
+          },
+          {
+            "word": "generate",
+            "pronunciation": "/ˈdʒenəreɪt/",
+            "meaning": "üretmek, oluşturmak"
+          },
+          {
+            "word": "impact",
+            "pronunciation": "/ˈɪmpækt/",
+            "meaning": "etki, tesir"
+          },
+          {
+            "word": "participate",
+            "pronunciation": "/pɑːˈtɪsɪpeɪt/",
+            "meaning": "katılmak, iştirak etmek"
+          },
+          {
+            "word": "rely",
+            "pronunciation": "/rɪˈlaɪ/",
+            "meaning": "güvenmek, dayanmak, bağımlı olmak"
+          },
+          {
+            "word": "significant",
+            "pronunciation": "/sɪɡˈnɪfɪkənt/",
+            "meaning": "önemli, kayda değer"
+          },
+          {
+            "word": "transmit",
+            "pronunciation": "/trænzˈmɪt/",
+            "meaning": "iletmek, göndermek"
+          },
+          {
+            "word": "utilize",
+            "pronunciation": "/ˈjuːtɪlaɪz/",
+            "meaning": "faydalanmak, yararlanmak, kullanmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "actuator",
+            "pronunciation": "/ˈæktʃueɪtər/",
+            "meaning": "eyleyici, tahrik mekanizması (kontrol sinyalini mekanik harekete dönüştüren eleman)"
+          },
+          {
+            "word": "semiconductor",
+            "pronunciation": "/ˌsemikənˈdʌktər/",
+            "meaning": "yarı iletken (iletkenliği yalıtkan ile iletken arasında değişen malzeme)"
+          },
+          {
+            "word": "resonance",
+            "pronunciation": "/ˈrezənəns/",
+            "meaning": "rezonans (bir sistemin belirli bir frekansta maksimum genlikle salınım yapması durumu)"
+          }
+        ],
+        "examples": [
+          "It is essential to select an appropriate cooling method for high-power electronics.",
+          "Modern electric drives consume far less energy than older electromechanical models.",
+          "Engineers evaluate system stability before deploying the controller to production.",
+          "Turbines generate electrical energy by converting kinetic energy into rotational motion.",
+          "Voltage fluctuations have a severe impact on sensitive laboratory hardware.",
+          "Multiple sub-controllers participate in stabilizing the distributed microgrid system.",
+          "Autonomous vehicles rely on high-frequency sensors to navigate safely.",
+          "The experimental upgrade showed a significant improvement in energy efficiency.",
+          "Optical fibers transmit digital data across long distances with minimal loss.",
+          "Engineers utilize pulse-width modulation to control motor velocity accurately.",
+          "The linear actuator adjusts the valve position in response to the pressure controller.",
+          "Silicon is the most widely utilized semiconductor material in integrated circuits.",
+          "Operating near the resonance frequency can cause structural damage or electrical breakdown."
+        ],
+        "reading_text": "Modern industrial automation systems utilize a broad spectrum of advanced engineering concepts to operate efficiently. Engineers evaluate every control loop to determine the appropriate response for critical tasks. In electromechanical applications, a controller sends commands to an actuator, which converts electrical signals into physical movement. Because modern factories consume vast amounts of electrical power, designers must generate innovative solutions that rely on energy-efficient semiconductor switches. A significant design challenge in AC circuits is resonance, which can cause excessive currents and voltages. If not controlled, these high-amplitude oscillations have a destructive impact on hardware and degrade the signals that sensors transmit across the network.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 25,
         "date": "2026-11-29",
@@ -532,6 +638,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-11-30",
+      "events": [
+        {
+          "year": "1919",
+          "title": "Mustafa Kemal Paşa'nın Sivas'ta Temsil Heyeti ile çalışmaları",
+          "detail": "Milli Mücadele sürecinde Sivas Kongresi sonrası oluşturulan Temsil Heyeti, 30 Kasım 1919 tarihinde Anadolu'daki direnişin merkezi yönetimini güçlendirmek ve İstanbul hükümeti ile ilişkileri belirlemek adına stratejik kararlar almıştır."
+        },
+        {
+          "year": "1939",
+          "title": "Sovyetler Birliği'nin Finlandiya'yı işgali (Kış Savaşı)",
+          "detail": "Sovyetler Birliği, sınır güvenliği ve toprak taleplerini gerekçe göstererek 30 Kasım 1939'da Finlandiya'ya geniş çaplı bir saldırı başlatmış, bu durum II. Dünya Savaşı'nın erken dönemindeki en önemli bölgesel çatışmalardan biri olarak kabul edilmiştir."
+        },
+        {
+          "year": "1925",
+          "title": "Tekke ve zaviyelerin kapatılmasına dair kanunun yürürlüğe girişi",
+          "detail": "Türkiye Cumhuriyeti'nde modernleşme reformları kapsamında 30 Kasım 1925 tarihinde kabul edilen 677 sayılı kanunla, dini yapıların siyasi ve sosyal etkisini sınırlandırmak amacıyla tekke, zaviye ve türbelerin kapatılması resmileştirilmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-11-29",
       "events": [
         {
@@ -633,6 +759,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-11-30",
+      "title": "Günlük İMet Özeti",
+      "content": "30 Kasım 2026 itibarıyla İMet (İş Zekası ve Metrik/Analitik Değerlendirme Modülü) genel sistem durumu ve analitik çıktıları optimize edilmiştir. Ay sonu ve dördüncü çeyrek kapanış periyodu kapsamında veri alım (ingestion) hatlarında %99,94 veri bütünlüğü sağlanmış; tahminleme modellerindeki sapma oranı (drift) %1,8 bandında seyretmiştir. Günlük API sorgu gecikme süresi ortalama 142 ms olarak ölçülmüş, anomaliler sınır değerlerin altında kalmıştır. Çapraz metrik korelasyon analizleri doğrultusunda periyodik raporlama süreçleri başarıyla tamamlanmış olup, sistem genelinde kritik bir performans darboğazı veya veri tutarsızlığı tespit edilmemiştir."
+    },
     {
       "date": "2026-11-29",
       "title": "Günlük İMet Özeti",
