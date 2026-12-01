@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 26,
+    "day_count": 27,
     "learned_words": [
       "achieve",
       "benefit",
@@ -90,9 +90,105 @@
       "utilize",
       "actuator",
       "semiconductor",
-      "resonance"
+      "resonance",
+      "Ameliorate",
+      "Ambiguous",
+      "Coherent",
+      "Discrepancy",
+      "Exacerbate",
+      "Feasible",
+      "Inherent",
+      "Manifest",
+      "Paradigm",
+      "Substantial",
+      "Transducer",
+      "Hysteresis",
+      "Feedback Loop"
     ],
     "daily_entries": [
+      {
+        "day": 27,
+        "date": "2026-12-01",
+        "academic": [
+          {
+            "word": "Ameliorate",
+            "pronunciation": "/əˈmiːliəreɪt/",
+            "meaning": "Bir durumu veya koşulu iyileştirmek, düzeltmek."
+          },
+          {
+            "word": "Ambiguous",
+            "pronunciation": "/æmˈbɪɡjuəs/",
+            "meaning": "Birden fazla anlama gelebilen, belirsiz."
+          },
+          {
+            "word": "Coherent",
+            "pronunciation": "/kəʊˈhɪərənt/",
+            "meaning": "Mantıksal olarak tutarlı ve düzenli."
+          },
+          {
+            "word": "Discrepancy",
+            "pronunciation": "/dɪˈskrepənsi/",
+            "meaning": "İki şey arasındaki fark, tutarsızlık veya uyumsuzluk."
+          },
+          {
+            "word": "Exacerbate",
+            "pronunciation": "/ɪɡˈzæsəbeɪt/",
+            "meaning": "Bir sorunu veya durumu daha da kötüleştirmek."
+          },
+          {
+            "word": "Feasible",
+            "pronunciation": "/ˈfiːzəbl/",
+            "meaning": "Yapılabilir, uygulanabilir."
+          },
+          {
+            "word": "Inherent",
+            "pronunciation": "/ɪnˈhɪərənt/",
+            "meaning": "Doğasında var olan, ayrılmaz bir parça olan."
+          },
+          {
+            "word": "Manifest",
+            "pronunciation": "/ˈmænɪfest/",
+            "meaning": "Açıkça göstermek, belli etmek veya somut hale gelmek."
+          },
+          {
+            "word": "Paradigm",
+            "pronunciation": "/ˈpærədaɪm/",
+            "meaning": "Bir konuya bakışı belirleyen model, örnek veya dizge."
+          },
+          {
+            "word": "Substantial",
+            "pronunciation": "/səbˈstænʃl/",
+            "meaning": "Önemli miktarda, büyük, maddi ve somut."
+          }
+        ],
+        "technical": [
+          {
+            "word": "Transducer",
+            "pronunciation": "/trænzˈdjuːsə(r)/",
+            "meaning": "Bir enerji türünü diğerine dönüştüren cihaz (sensör veya aktüatör)."
+          },
+          {
+            "word": "Hysteresis",
+            "pronunciation": "/ˌhɪstəˈriːsɪs/",
+            "meaning": "Bir sistemin çıkışının sadece girişe değil, girişin geçmişteki değerlerine de bağlı olması durumu."
+          },
+          {
+            "word": "Feedback Loop",
+            "pronunciation": "/ˈfiːdbæk luːp/",
+            "meaning": "Sistemin çıktısının tekrar girişe beslenerek kontrol edildiği döngü."
+          }
+        ],
+        "examples": [
+          "Engineers implemented a new control algorithm to ameliorate the system's performance.",
+          "The discrepancy between the simulation and experimental results was substantial.",
+          "A transducer converts physical quantities into measurable electrical signals in a feedback loop."
+        ],
+        "reading_text": "In modern control systems, engineers often face the challenge of inherent non-linearity. To ameliorate these effects, they utilize sophisticated algorithms that adapt to the system's paradigm. However, if the sensor data is ambiguous, the feedback loop may exacerbate existing errors, leading to significant system instability. It is therefore feasible to analyze the discrepancy between predicted and actual performance to achieve a coherent control strategy.",
+        "quote": {
+          "text": "The formulation of a problem is often more essential than its solution.",
+          "author": "Albert Einstein"
+        }
+      },
       {
         "day": 26,
         "date": "2026-11-30",
@@ -638,6 +734,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-01",
+      "events": [
+        {
+          "year": "1925",
+          "title": "Locarno Antlaşmaları'nın Londra'da İmzalanması",
+          "detail": "I. Dünya Savaşı sonrası Avrupa'da güvenliği sağlamak amacıyla ekim ayında paraf edilen Locarno Antlaşmaları, 1 Aralık 1925 tarihinde Londra'da resmen imzalanmıştır. Bu antlaşmalar, Almanya'nın batı sınırlarını tanımasını sağlayarak Avrupa'da geçici bir yumuşama dönemi başlatmıştır."
+        },
+        {
+          "year": "1955",
+          "title": "Rosa Parks'ın Montgomery Otobüs Boykotu'nu Başlatması",
+          "detail": "ABD'nin Alabama eyaletinde Rosa Parks, bir otobüste koltuğunu beyaz bir yolcuya vermeyi reddederek tutuklanmıştır. Bu sivil itaatsizlik eylemi, Amerikan Sivil Haklar Hareketi'nin dönüm noktalarından biri olan Montgomery Otobüs Boykotu'nu tetiklemiştir."
+        },
+        {
+          "year": "1990",
+          "title": "Manş Tüneli'nin İki Yakasının Birleşmesi",
+          "detail": "İngiltere ve Fransa'yı deniz altından birbirine bağlayan Manş Tüneli projesinde, iki taraftan kazılan servis tünelleri 1 Aralık 1990 tarihinde buluşmuştur. Bu olay, modern mühendislik tarihinin en önemli uluslararası altyapı projelerinden birinin tamamlanma aşaması olarak kabul edilir."
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "events": [
         {
@@ -759,6 +875,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-01",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılının son ayına girerken, İMet modülü verileri küresel ekonomik stabilizasyon sinyalleri ve yıl sonu stok optimizasyon süreçlerine odaklanmaktadır. Analitik çıktılar, tedarik zinciri verimliliğinde %4,2'lik bir artış öngörürken, özellikle otonom lojistik entegrasyonlarında işlem hacminin tepe noktasına ulaştığını göstermektedir. Piyasa volatilitesi, yıl sonu bütçe kapanışları nedeniyle düşük seyretmekte olup, sistemik risk göstergeleri 'normal' bandında izlenmektedir."
+    },
     {
       "date": "2026-11-30",
       "title": "Günlük İMet Özeti",
