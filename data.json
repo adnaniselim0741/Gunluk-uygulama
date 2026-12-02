@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 27,
+    "day_count": 28,
     "learned_words": [
       "achieve",
       "benefit",
@@ -103,9 +103,105 @@
       "Substantial",
       "Transducer",
       "Hysteresis",
-      "Feedback Loop"
+      "Feedback Loop",
+      "Advocate",
+      "Arbitrary",
+      "Compel",
+      "Deviate",
+      "Exemplify",
+      "Implicit",
+      "Inhibit",
+      "Profound",
+      "Reinforce",
+      "Trivial",
+      "Transistor",
+      "Quantization",
+      "Superposition"
     ],
     "daily_entries": [
+      {
+        "day": 28,
+        "date": "2026-12-02",
+        "academic": [
+          {
+            "word": "Advocate",
+            "pronunciation": "ˈædvəkeɪt",
+            "meaning": "Bir fikri veya sistemi savunmak, desteklemek."
+          },
+          {
+            "word": "Arbitrary",
+            "pronunciation": "ˈɑːrbɪtreri",
+            "meaning": "Keyfi, rastgele, belli bir kurala dayanmayan."
+          },
+          {
+            "word": "Compel",
+            "pronunciation": "kəmˈpel",
+            "meaning": "Zorlamak, mecbur bırakmak."
+          },
+          {
+            "word": "Deviate",
+            "pronunciation": "ˈdiːvieɪt",
+            "meaning": "Sapmak, yön değiştirmek (standartlardan)."
+          },
+          {
+            "word": "Exemplify",
+            "pronunciation": "ɪɡˈzemplɪfaɪ",
+            "meaning": "Örneklemek, tipik bir örneği olmak."
+          },
+          {
+            "word": "Implicit",
+            "pronunciation": "ɪmˈplɪsɪt",
+            "meaning": "Üstü kapalı, ima edilen, dolaylı."
+          },
+          {
+            "word": "Inhibit",
+            "pronunciation": "ɪnˈhɪbɪt",
+            "meaning": "Engellemek, kısıtlamak, yavaşlatmak."
+          },
+          {
+            "word": "Profound",
+            "pronunciation": "prəˈfaʊnd",
+            "meaning": "Derin, şiddetli, geniş kapsamlı."
+          },
+          {
+            "word": "Reinforce",
+            "pronunciation": "ˌriːɪnˈfɔːrs",
+            "meaning": "Güçlendirmek, pekiştirmek."
+          },
+          {
+            "word": "Trivial",
+            "pronunciation": "ˈtrɪviəl",
+            "meaning": "Önemsiz, basit, değersiz."
+          }
+        ],
+        "technical": [
+          {
+            "word": "Transistor",
+            "pronunciation": "trænˈzɪstər",
+            "meaning": "Elektronik sinyalleri yükseltmek veya anahtarlamak için kullanılan yarı iletken devre elemanı."
+          },
+          {
+            "word": "Quantization",
+            "pronunciation": "ˌkwɒntɪˈzeɪʃn",
+            "meaning": "Sürekli bir sinyalin genlik değerlerinin ayrık seviyelere dönüştürülmesi süreci."
+          },
+          {
+            "word": "Superposition",
+            "pronunciation": "ˌsuːpərpəˈzɪʃn",
+            "meaning": "Doğrusal sistemlerde birden fazla kaynağın etkisinin ayrı ayrı hesaplanıp toplanması ilkesi."
+          }
+        ],
+        "examples": [
+          "The research findings exemplify the complex nature of the control system.",
+          "The engineer had to reinforce the structural integrity of the feedback loop.",
+          "The noise in the sensor output was not trivial and required quantization."
+        ],
+        "reading_text": "In modern control engineering, engineers often advocate for methodologies that minimize arbitrary parameter selection. When a system begins to deviate from its setpoint, implicit internal dynamics may compel the designer to re-evaluate the model. By applying the superposition principle, we can isolate the effects of various inputs, ensuring that noise does not inhibit the overall performance. A profound understanding of transistor switching characteristics is essential for high-frequency applications, where signal integrity is paramount.",
+        "quote": {
+          "text": "The art of engineering is to make the complex simple and the impossible feasible.",
+          "author": "Anonymous"
+        }
+      },
       {
         "day": 27,
         "date": "2026-12-01",
@@ -734,6 +830,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-02",
+      "events": [
+        {
+          "year": "1805",
+          "title": "Austerlitz Muharebesi (Üç İmparator Savaşı)",
+          "detail": "Napolyon Bonapart komutasındaki Fransız ordusu, Rus ve Avusturya imparatorluklarının birleşik kuvvetlerini kesin bir yenilgiye uğratmıştır. Bu zafer, Üçüncü Koalisyon'un çöküşünü hazırlamış ve Avrupa'daki Napolyon hegemonyasını pekiştirmiştir."
+        },
+        {
+          "year": "1823",
+          "title": "Monroe Doktrini'nin İlanı",
+          "detail": "ABD Başkanı James Monroe, Kongre'ye sunduğu yıllık mesajında Amerikan kıtasının artık Avrupa sömürgeciliğine kapalı olduğunu ve Avrupa'nın bölgedeki herhangi bir müdahalesinin ABD'ye yönelik düşmanca bir eylem sayılacağını ilan ederek Amerikan dış politikasının temelini atmıştır."
+        },
+        {
+          "year": "1942",
+          "title": "Chicago Pile-1: İlk Kontrollü Nükleer Zincirleme Reaksiyon",
+          "detail": "Enrico Fermi liderliğindeki bir grup bilim insanı, Chicago Üniversitesi bünyesinde dünyanın ilk yapay ve kontrollü nükleer zincirleme reaksiyonunu gerçekleştirerek atom çağına geçişte ve Manhattan Projesi'nin ilerleyişinde kritik bir aşamayı tamamlamıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "events": [
         {
@@ -875,6 +991,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-02",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılının son çeyreğinde küresel piyasalarda gözlemlenen volatilite, veri odaklı karar destek mekanizmalarında iyileştirme ihtiyacını ön plana çıkarmıştır. İMet modülü üzerinde yapılan güncel analizler; yapay zeka destekli tahminleme algoritmalarının, mevsimsel geçiş etkileri ve değişken enerji maliyetleri altında yüksek doğruluk payıyla çalıştığını teyit etmektedir. Teknik tarafta, veritabanı optimizasyonları ve düşük gecikmeli veri işleme süreçleri başarıyla tamamlanmış olup, sistemin 2027 projeksiyonlarına uyumu için ölçeklenebilirlik testleri sürmektedir. Bugün itibarıyla operasyonel verimlilikte bir önceki döneme göre %4.2'lik bir iyileşme kaydedilmiştir."
+    },
     {
       "date": "2026-12-01",
       "title": "Günlük İMet Özeti",
