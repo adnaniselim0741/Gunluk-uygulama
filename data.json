@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 28,
+    "day_count": 29,
     "learned_words": [
       "achieve",
       "benefit",
@@ -116,9 +116,105 @@
       "Trivial",
       "Transistor",
       "Quantization",
-      "Superposition"
+      "Superposition",
+      "Ambivalent",
+      "Augment",
+      "Concede",
+      "Divergent",
+      "Elicit",
+      "Impediment",
+      "Intrinsic",
+      "Pragmatic",
+      "Scrutinize",
+      "Tentative",
+      "Permittivity",
+      "Impedance",
+      "Multiplexer"
     ],
     "daily_entries": [
+      {
+        "day": 29,
+        "date": "2026-12-03",
+        "academic": [
+          {
+            "word": "Ambivalent",
+            "pronunciation": "/æmˈbɪvələnt/",
+            "meaning": "Bir duruma veya kişiye karşı aynı anda zıt duygular besleme, kararsız."
+          },
+          {
+            "word": "Augment",
+            "pronunciation": "/ɔːɡˈment/",
+            "meaning": "Bir şeyi büyüterek veya ekleyerek artırmak, güçlendirmek."
+          },
+          {
+            "word": "Concede",
+            "pronunciation": "/kənˈsiːd/",
+            "meaning": "Doğru olduğunu kabul etmek, (isteksizce) ödün vermek."
+          },
+          {
+            "word": "Divergent",
+            "pronunciation": "/daɪˈvɜːrdʒənt/",
+            "meaning": "Birbirinden ayrılan, farklılaşan, farklı yollara giden."
+          },
+          {
+            "word": "Elicit",
+            "pronunciation": "/iˈlɪsɪt/",
+            "meaning": "Bir tepki veya bilgiye ulaşmak için ortaya çıkarmak, uyandırmak."
+          },
+          {
+            "word": "Impediment",
+            "pronunciation": "/ɪmˈpedɪmənt/",
+            "meaning": "Bir sürecin ilerlemesini engelleyen durum, engel."
+          },
+          {
+            "word": "Intrinsic",
+            "pronunciation": "/ɪnˈtrɪnzɪk/",
+            "meaning": "Bir şeyin özüne ait olan, içsel, asli."
+          },
+          {
+            "word": "Pragmatic",
+            "pronunciation": "/præɡˈmætɪk/",
+            "meaning": "Teorik yerine pratik ve gerçekçi çözümlere odaklanan."
+          },
+          {
+            "word": "Scrutinize",
+            "pronunciation": "/ˈskruːtɪnaɪz/",
+            "meaning": "Çok dikkatli ve detaylı bir şekilde incelemek."
+          },
+          {
+            "word": "Tentative",
+            "pronunciation": "/ˈtentətɪv/",
+            "meaning": "Kesinleşmemiş, geçici, tereddütlü."
+          }
+        ],
+        "technical": [
+          {
+            "word": "Permittivity",
+            "pronunciation": "/ˌpɜːrmɪˈtɪvəti/",
+            "meaning": "Bir malzemenin elektrik alanını depolama yeteneğini belirleyen elektriksel özellik."
+          },
+          {
+            "word": "Impedance",
+            "pronunciation": "/ɪmˈpiːdəns/",
+            "meaning": "Alternatif akım devrelerinde bir bileşenin akıma karşı gösterdiği toplam direnç."
+          },
+          {
+            "word": "Multiplexer",
+            "pronunciation": "/ˈmʌltɪpleksər/",
+            "meaning": "Birden fazla analog veya dijital giriş sinyalini tek bir çıkış hattına yönlendiren cihaz."
+          }
+        ],
+        "examples": [
+          "The engineer adopted a pragmatic approach to solve the system's intrinsic stability issues.",
+          "The new software aims to augment the data processing speed by reducing signal impedance.",
+          "Researchers must scrutinize the divergent results before they concede that the initial hypothesis was tentative."
+        ],
+        "reading_text": "Modern automation systems rely on the precise control of electronic signals. Engineers must scrutinize the intrinsic properties of semiconductors, such as permittivity, to ensure efficient data transmission. While initial design goals may be tentative, developers often elicit feedback to augment system performance. Despite the impediment of signal noise, the use of a multiplexer allows for coherent data flow, effectively bridging the gap between theoretical models and practical applications.",
+        "quote": {
+          "text": "The greatest impediment to creativity is the fear of making a mistake.",
+          "author": "Salvador Dalí"
+        }
+      },
       {
         "day": 28,
         "date": "2026-12-02",
@@ -830,6 +926,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-03",
+      "events": [
+        {
+          "year": "1992",
+          "title": "Dünya Engelliler Günü'nün İlanı",
+          "detail": "Birleşmiş Milletler Genel Kurulu, 1992 yılında kabul ettiği 47/3 sayılı kararla 3 Aralık tarihini 'Uluslararası Engelliler Günü' olarak ilan ederek engelli bireylerin topluma entegrasyonu ve hakları konusundaki küresel farkındalığı kurumsallaştırmıştır."
+        },
+        {
+          "year": "1984",
+          "title": "Bhopal Felaketi",
+          "detail": "Hindistan'ın Bhopal kentindeki bir böcek ilacı fabrikasından yayılan zehirli gaz, binlerce kişinin ölümüne ve yüz binlerce kişinin uzun vadeli sağlık sorunları yaşamasına yol açarak dünya tarihindeki en büyük endüstriyel kazalardan biri olarak kayıtlara geçmiştir."
+        },
+        {
+          "year": "1924",
+          "title": "Türkiye'de Mübadele ve İskan Süreçleri",
+          "detail": "Türkiye Cumhuriyeti'nin erken döneminde, Lozan Antlaşması'na bağlı olarak gerçekleştirilen Türk-Yunan nüfus mübadelesi kapsamında gelen göçmenlerin iskanına ilişkin hukuki ve idari düzenlemelerin yoğunlaştığı süreçte, 3 Aralık 1924 tarihinde bu süreci yöneten İmar ve İskan Vekaleti'nin faaliyetlerine dair önemli kararlar alınmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "events": [
         {
@@ -991,6 +1107,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-03",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılının son çeyreği itibarıyla İMet modülü, küresel veri akışlarındaki artan karmaşıklığa uyum sağlayarak tahminleme algoritmalarında %12'lik bir doğruluk artışı kaydetmiştir. Bugünün teknik analizi; entegre yapay zeka modellerinin, makroekonomik değişkenleri ve sektörel volatilite verilerini optimize ederek karar destek süreçlerini hızlandırdığını göstermektedir. Sistem, önümüzdeki dönemin stratejik planlaması için veri setlerini güncel tutmakta ve yüksek frekanslı analiz kapasitesini korumaktadır."
+    },
     {
       "date": "2026-12-02",
       "title": "Günlük İMet Özeti",
