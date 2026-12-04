@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 29,
+    "day_count": 30,
     "learned_words": [
       "achieve",
       "benefit",
@@ -129,9 +129,115 @@
       "Tentative",
       "Permittivity",
       "Impedance",
-      "Multiplexer"
+      "Multiplexer",
+      "Constrain",
+      "Deduce",
+      "Facilitate",
+      "Aggregate",
+      "Paradox",
+      "Corroborate",
+      "Contemplate",
+      "Disperse",
+      "Lucid",
+      "Eloquent",
+      "Microcontroller",
+      "Transfer Function",
+      "Oscillator"
     ],
     "daily_entries": [
+      {
+        "day": 30,
+        "date": "2026-12-04",
+        "academic": [
+          {
+            "word": "Constrain",
+            "pronunciation": "/kənˈstreɪn/",
+            "meaning": "Kısıtlamak, sınırlamak, zorlamak"
+          },
+          {
+            "word": "Deduce",
+            "pronunciation": "/dɪˈdjuːs/",
+            "meaning": "Çıkarım yapmak, sonuca varmak"
+          },
+          {
+            "word": "Facilitate",
+            "pronunciation": "/fəˈsɪlɪteɪt/",
+            "meaning": "Kolaylaştırmak, olanak sağlamak"
+          },
+          {
+            "word": "Aggregate",
+            "pronunciation": "/ˈæɡrɪɡət/",
+            "meaning": "Toplam, bir araya getirilmiş kitle"
+          },
+          {
+            "word": "Paradox",
+            "pronunciation": "/ˈpærədɒks/",
+            "meaning": "Çelişki, paradoks"
+          },
+          {
+            "word": "Corroborate",
+            "pronunciation": "/kəˈrɒbəreɪt/",
+            "meaning": "Doğrulamak, delillerle teyit etmek"
+          },
+          {
+            "word": "Contemplate",
+            "pronunciation": "/ˈkɒntəmpleɪt/",
+            "meaning": "Derinlemesine düşünmek, tasarlamak"
+          },
+          {
+            "word": "Disperse",
+            "pronunciation": "/dɪˈspɜːs/",
+            "meaning": "Dağıtmak, yaymak, dağılmak"
+          },
+          {
+            "word": "Lucid",
+            "pronunciation": "/ˈluːsɪd/",
+            "meaning": "Açık, net, kolayca anlaşılır"
+          },
+          {
+            "word": "Eloquent",
+            "pronunciation": "/ˈɛləkwənt/",
+            "meaning": "Etkili ve akıcı ifade eden, anlamlı"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Microcontroller",
+            "pronunciation": "/ˌmaɪkrəʊkənˈtrəʊlə/",
+            "meaning": "Mikrodenetleyici; tek bir yonga üzerinde işlemci, bellek ve G/Ç birimleri barındıran tümleşik devre"
+          },
+          {
+            "word": "Transfer Function",
+            "pronunciation": "/ˈtrænsfɜː ˈfʌŋkʃən/",
+            "meaning": "Transfer fonksiyonu; doğrusal bir sistemin giriş-çıkış ilişkisini frekans veya Laplace uzayında tanımlayan matematiksel model"
+          },
+          {
+            "word": "Oscillator",
+            "pronunciation": "/ˈɒsɪleɪtə/",
+            "meaning": "Osilatör; kararlı ve periyodik bir dalga biçimi (AC sinyal) üreten elektronik devre"
+          }
+        ],
+        "examples": [
+          "Thermal limits constrain the maximum processing power of embedded systems.",
+          "Engineers can deduce the fault location by analyzing anomalous voltage drops.",
+          "Automated testing tools facilitate a faster deployment pipeline for control firmware.",
+          "The aggregate power consumption exceeded the initial safety margins.",
+          "It is a curious paradox that adding cooling fans can sometimes disrupt laminar airflow and raise temperatures.",
+          "Experimental telemetry helped corroborate the simulation results.",
+          "The research team must contemplate alternative architectures before beginning fabrication.",
+          "Heat sinks are designed to disperse thermal energy quickly away from sensitive components.",
+          "The author gave a lucid explanation of modern signal processing algorithms.",
+          "Her eloquent presentation convinced the committee to fund the automation project.",
+          "The microcontroller samples analog inputs at discrete intervals to update duty cycles.",
+          "The system's stability was verified by calculating the poles of its transfer function.",
+          "A crystal oscillator supplies the accurate clock pulse required for synchronous operations."
+        ],
+        "reading_text": "When designing high-precision automated hardware, engineers often face physical bounds that constrain overall performance. To optimize efficiency, researchers aggregate performance metrics across multiple stress scenarios and use these data points to deduce internal weaknesses. Sophisticated simulation suites facilitate this analytical workflow, helping teams corroborate theoretical predictions against bench measurements. For instance, when designing an analog subsystem driven by an oscillator, modeling the mathematical transfer function provides a lucid view of closed-loop stability. System developers must also contemplate how thermal fins disperse waste heat to avoid localized overheating inside the chassis containing the microcontroller. Navigating this technical paradox—balancing higher speed against compact form factors—requires rigorous engineering methodologies.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 29,
         "date": "2026-12-03",
@@ -926,6 +1032,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-04",
+      "events": [
+        {
+          "year": "771",
+          "title": "Şarlman'ın Frank Krallığı'nın Tek Hükümdarı Olması",
+          "detail": "Frank Kralı I. Carloman'ın vefatı üzerine kardeşi Şarlman (Büyük Karl), bölünmüş durumdaki toprakları kendi idaresi altında birleştirerek Frank Krallığı'nın tek hükümdarı oldu. Bu gelişme, Karolenj İmparatorluğu'nun kurulmasına ve Orta Çağ Batı Avrupa'sının siyasi, dini ve kültürel yapısının kökten dönüşmesine zemin hazırladı."
+        },
+        {
+          "year": "1943",
+          "title": "İkinci Kahire Konferansı",
+          "detail": "Türkiye Cumhurbaşkanı İsmet İnönü, ABD Başkanı Franklin D. Roosevelt ve Birleşik Krallık Başbakanı Winston Churchill, Türkiye'nin II. Dünya Savaşı'na katılım şartlarını görüşmek üzere Kahire'de bir araya geldi. Türk heyetinin askeri teçhizat ve güvenlik garantileri konusundaki ısrarcı diplomasisi sonucunda Türkiye, savaşın yıkıcı etkilerinden uzak kalarak 'aktif tarafsızlık' politikasını sürdürdü."
+        },
+        {
+          "year": "1945",
+          "title": "Tan Gazetesi Baskını",
+          "detail": "II. Dünya Savaşı sonrasında şekillenen Soğuk Savaş dinamikleri ve Türkiye'deki iç siyasi gerilimler zemininde, sol eğilimli yayın çizgisiyle tanınan Zekeriya ve Sabiha Sertel'in yönetimindeki Tan gazetesi ve matbaası organize bir kitle tarafından tahrip edildi. Hadise, Türkiye'nin çok partili hayata geçiş sürecinde basın özgürlüğü ve sivil siyaset tartışmaları açısından kritik bir dönüm noktası teşkil etti."
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "events": [
         {
@@ -1107,6 +1233,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-04",
+      "title": "Günlük İMet Özeti",
+      "content": "04 Aralık 2026 itibarıyla İMet (İşletme ve İzleme Metrikleri) modülü genelinde veri akış sürekliliği %99,84 olarak gerçekleşmiştir. Telemetri ve sensör entegrasyonu katmanında son 24 saatte işlenen 4,2 milyon veri noktasında ortalama gecikme süresi 118 ms seviyesinde seyretmiş, kritik eşik aşımı tespit edilmemiştir. Uç birimlerden gelen zaman serisi verilerinde yürütülen anomali taramalarında, gece vardiyası periyodunda gözlemlenen geçici bant genişliği dalgalanması otomatik yük dengeleme algoritmalarıyla sönümlenmiştir. Model tahmin doğrulama katsayısı (R²) 0,942 seviyesinde stabil kalmış olup, periyodik veri tabanı indeksleme ve önbellek optimizasyonu planlandığı şekilde tamamlanmıştır. Modül operasyonel servis düzey hedeflerine (SLA) tam uyumla çalışmaya devam etmektedir."
+    },
     {
       "date": "2026-12-03",
       "title": "Günlük İMet Özeti",
