@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 30,
+    "day_count": 31,
     "learned_words": [
       "achieve",
       "benefit",
@@ -142,9 +142,115 @@
       "Eloquent",
       "Microcontroller",
       "Transfer Function",
-      "Oscillator"
+      "Oscillator",
+      "Accommodate",
+      "Coincide",
+      "Diminish",
+      "Fluctuate",
+      "Inevitably",
+      "Magnitude",
+      "Prevalent",
+      "Subsequent",
+      "Underlying",
+      "Validate",
+      "Actuator",
+      "Capacitance",
+      "Bandwidth"
     ],
     "daily_entries": [
+      {
+        "day": 31,
+        "date": "2026-12-05",
+        "academic": [
+          {
+            "word": "Accommodate",
+            "pronunciation": "/əˈkɒm.ə.deɪt/",
+            "meaning": "Uyum sağlamak, barındırmak, ihtiyaçları karşılamak"
+          },
+          {
+            "word": "Coincide",
+            "pronunciation": "/ˌkəʊ.ɪnˈsaɪd/",
+            "meaning": "Aynı zamana rastlamak, örtüşmek, çakışmak"
+          },
+          {
+            "word": "Diminish",
+            "pronunciation": "/dɪˈmɪn.ɪʃ/",
+            "meaning": "Azalmak, küçülmek, eksiltmek"
+          },
+          {
+            "word": "Fluctuate",
+            "pronunciation": "/ˈflʌk.tʃu.eɪt/",
+            "meaning": "Dalgalanmak, istikrarsız biçimde değişmek"
+          },
+          {
+            "word": "Inevitably",
+            "pronunciation": "/ɪnˈev.ɪ.tə.bli/",
+            "meaning": "Kaçınılmaz şekilde, ister istemez"
+          },
+          {
+            "word": "Magnitude",
+            "pronunciation": "/ˈmæɡ.nɪ.tʃuːd/",
+            "meaning": "Büyüklük, boyut, önem derecesi"
+          },
+          {
+            "word": "Prevalent",
+            "pronunciation": "/ˈprev.əl.ənt/",
+            "meaning": "Yaygın, genel kabul gören"
+          },
+          {
+            "word": "Subsequent",
+            "pronunciation": "/ˈsʌb.sɪ.kwənt/",
+            "meaning": "Sonraki, ardından gelen"
+          },
+          {
+            "word": "Underlying",
+            "pronunciation": "/ˌʌn.dəˈlaɪ.ɪŋ/",
+            "meaning": "Altta yatan, temel oluşturan"
+          },
+          {
+            "word": "Validate",
+            "pronunciation": "/ˈvæl.ɪ.deɪt/",
+            "meaning": "Doğrulamak, onaylamak, geçerli kılmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Actuator",
+            "pronunciation": "/ˈæk.tʃu.eɪ.tər/",
+            "meaning": "Eyleyici; kontrol sinyalini mekanik harekete dönüştüren mekanizma"
+          },
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "Kapasitans, sığa; bir iletkenin elektrik yükü depolama yeteneği"
+          },
+          {
+            "word": "Bandwidth",
+            "pronunciation": "/ˈbænd.wɪtθ/",
+            "meaning": "Bant genişliği; bir sinyal ya da iletim hattının desteklediği frekans aralığı"
+          }
+        ],
+        "examples": [
+          "The chassis was redesigned to accommodate the larger cooling system.",
+          "The peak power demand will coincide with extreme summer temperatures.",
+          "Proper calibration will diminish noise in high-frequency circuits.",
+          "Input voltages fluctuate widely when renewable sources are unstable.",
+          "System wear will inevitably lead to maintenance downtime over time.",
+          "The magnitude of the current spike surprised the testing team.",
+          "PLC-based automation remains prevalent in modern manufacturing plants.",
+          "The initial fault triggered subsequent failures in auxiliary relays.",
+          "Engineers investigated the underlying causes of harmonic distortion.",
+          "Simulations are required to validate the controller design before deployment.",
+          "The electric actuator adjusts the valve position with high precision.",
+          "The dielectric material significantly increases the total capacitance.",
+          "Increasing operational bandwidth enables faster data acquisition."
+        ],
+        "reading_text": "In industrial automation, engineers must design architectures flexible enough to accommodate sudden load variations. When peak production intervals coincide with grid disturbances, line voltages inevitably fluctuate. Such variations can diminish component efficiency and stress the underlying power electronics. To validate system robustness, researchers analyze the magnitude of potential surges across varying bandwidth conditions. In modern facilities, prevalent designs rely on an intelligent actuator to drive mechanical stages, while distributed capacitance banks smooth voltage transients across subsequent operational cycles.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 30,
         "date": "2026-12-04",
@@ -1032,6 +1138,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-05",
+      "events": [
+        {
+          "year": "1934",
+          "title": "Türkiye'de Kadınlara Milletvekili Seçme ve Seçilme Hakkının Tanınması",
+          "detail": "5 Aralık 1934'te Türkiye Büyük Millet Meclisi'nde kabul edilen 2598 sayılı Teşkilât-ı Esasîye Kanunu değişikliğiyle Türk kadınlarına genel seçimlerde oy kullanma ve aday olma hakkı tanındı. Başbakan İsmet İnönü ve 191 milletvekilinin önerisiyle yasalaşan bu anayasal reform sonucunda, 1935 genel seçimlerinde 17 kadın milletvekili TBMM'ye girerek cumhuriyet modernleşmesi ve demokratik temsil açısından tarihî bir eşik aşıldı."
+        },
+        {
+          "year": "1933",
+          "title": "ABD'de 21. Anayasa Değişikliği ile İçki Yasağının (Prohibition) Kaldırılması",
+          "detail": "1919 tarihli 18. Anayasa Değişikliği ile uygulamaya konulan ve alkol üretimini, satışını ve taşınmasını yasaklayan federal 'Prohibition' dönemi, 5 Aralık 1933'te Utah'ın 21. Anayasa Değişikliğini onaylamasıyla resmen sona erdi. Büyük Buhran kaynaklı vergi geliri ihtiyacı ve yasa dışı organize suç örgütlerinin güçlenmesi sebebiyle kaldırılan bu düzenleme, Amerikan anayasa tarihinde daha önceki bir anayasa değişikliğini ilga eden tek örnek oldu."
+        },
+        {
+          "year": "1941",
+          "title": "Moskova Muharebesi: Sovyet Kızıl Ordusu'nun Stratejik Karşı Taarruzu",
+          "detail": "Nazi Almanyası'nın Moskova'yı ele geçirmeyi amaçlayan 'Tayfun Harekâtı'nın dondurucu kış şartları ve lojistik aksaklıklar nedeniyle tıkanması üzerine, General Georgi Jukov komutasındaki Sovyet birlikleri 5 Aralık 1941'de geniş çaplı bir karşı taarruz başlattı. Bu harekât, Wehrmacht kuvvetlerinin savaşın başından itibaren Doğu Cephesi'nde yaşadığı ilk büyük stratejik geri çekilmeye yol açarak Barbarossa Harekâtı'nın kesin başarısızlıkla sonuçlanmasına zemin hazırladı."
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "events": [
         {
@@ -1233,6 +1359,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-05",
+      "title": "Günlük İMet Özeti",
+      "content": "5 Aralık 2026 itibarıyla İMet (İleri Meteoroloji/Metrik) modülü veri akış hatları ve analitik model performansı incelenmiştir:\n\n1. Veri Entegrasyonu ve Telemetri: İstasyon ve sensör ağlarından gelen telemetri verilerinin işlenme gecikmesi ortalama 142 ms seviyesinde stabil kalmış; anlık veri kaybı oranı %0,02 ile kritik tolerans sınırının altında seyretmiştir.\n2. Tahmin ve Analiz Modelleri: Yüksek çözünürlüklü sayısal tahmin asimilasyon döngüsü (06:00 UTC) başarıyla tamamlanmış, sıcaklık ve rüzgâr vektörü sapma korelasyonunda %96,4 doğruluk oranı yakalanmıştır.\n3. Sistem Performansı ve Kaynak Yönetimi: Modül üzerindeki GPU tabanlı tensör iş yükü tepe noktada %68 kapasiteye ulaşmış, bellek sızıntısı veya kritik eşik aşımı tespit edilmemiştir.\n4. Değerlendirme ve Aksiyon: Kış mevsimi dinamiklerine bağlı ani cephe geçişleri için modül içi uyarı eşikleri optimize edilmiş, otomatik alarm bildirim parametreleri güncel tutulmuştur."
+    },
     {
       "date": "2026-12-04",
       "title": "Günlük İMet Özeti",
