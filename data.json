@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 31,
+    "day_count": 32,
     "learned_words": [
       "achieve",
       "benefit",
@@ -155,9 +155,115 @@
       "Validate",
       "Actuator",
       "Capacitance",
-      "Bandwidth"
+      "Bandwidth",
+      "Advocate",
+      "Coherent",
+      "Deficit",
+      "Empirical",
+      "Hierarchy",
+      "Infer",
+      "Justify",
+      "Notion",
+      "Presume",
+      "Retain",
+      "Hysteresis",
+      "Inductance",
+      "Feedback Loop"
     ],
     "daily_entries": [
+      {
+        "day": 32,
+        "date": "2026-12-06",
+        "academic": [
+          {
+            "word": "Advocate",
+            "pronunciation": "/ˈæd.və.keɪt/",
+            "meaning": "savunmak, desteklemek"
+          },
+          {
+            "word": "Coherent",
+            "pronunciation": "/koʊˈhɪr.ənt/",
+            "meaning": "tutarlı, uyumlu, anlaşılır"
+          },
+          {
+            "word": "Deficit",
+            "pronunciation": "/ˈdef.ə.sɪt/",
+            "meaning": "eksiklik, açık"
+          },
+          {
+            "word": "Empirical",
+            "pronunciation": "/ɪmˈpɪr.ɪ.kəl/",
+            "meaning": "deneysel, gözlemsel"
+          },
+          {
+            "word": "Hierarchy",
+            "pronunciation": "/ˈhaɪ.rɑːr.ki/",
+            "meaning": "hiyerarşi, aşama sırası"
+          },
+          {
+            "word": "Infer",
+            "pronunciation": "/ɪnˈfɜːr/",
+            "meaning": "çıkarım yapmak, anlam çıkarmak"
+          },
+          {
+            "word": "Justify",
+            "pronunciation": "/ˈdʒʌs.tə.faɪ/",
+            "meaning": "gerekçelendirmek, haklı çıkarmak"
+          },
+          {
+            "word": "Notion",
+            "pronunciation": "/ˈnoʊ.ʃən/",
+            "meaning": "kavram, düşünce, fikir"
+          },
+          {
+            "word": "Presume",
+            "pronunciation": "/prɪˈzuːm/",
+            "meaning": "varsaymak, farz etmek"
+          },
+          {
+            "word": "Retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "muhafaza etmek, elde tutmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Hysteresis",
+            "pronunciation": "/ˌhɪs.təˈriː.sɪs/",
+            "meaning": "Histerezis (bir sistemin tepkisinin sadece anlık girdiye değil, geçmiş durumuna da bağlı olması durumu)"
+          },
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌk.təns/",
+            "meaning": "İndüktans (bir devrenin içinden geçen akımın değişimine karşı koyma yeteneği)"
+          },
+          {
+            "word": "Feedback Loop",
+            "pronunciation": "/ˈfiːd.bæk luːp/",
+            "meaning": "Geri besleme döngüsü (sistem çıkışının kontrol amacıyla girişe yönlendirilmesi süreci)"
+          }
+        ],
+        "examples": [
+          "The lead researcher chose to advocate for safer operational protocols in automated factories.",
+          "The engineer developed a coherent control strategy to minimize signal distortion.",
+          "A deficit in power supply can cause unstable behavior in sensitive analog circuits.",
+          "Empirical evidence gathered from the lab confirmed the theoretical calculations.",
+          "The memory hierarchy in digital processors optimizes data retrieval speed.",
+          "From the observed voltage spikes, we can infer that the switching frequency is too high.",
+          "You must justify your design choices with detailed mathematical modeling.",
+          "The classic notion of independent components is challenged by modern integrated design.",
+          "Engineers cannot simply presume that thermal dissipation will remain within nominal bounds.",
+          "The core material must retain its magnetic properties under elevated temperatures.",
+          "Hysteresis in magnetic materials leads to measurable energy losses during alternating cycles.",
+          "Higher inductance limits the rate of change of the electrical current in the coil.",
+          "A closed feedback loop enables the automated drive to maintain a constant speed despite external disturbances."
+        ],
+        "reading_text": "In modern control engineering, researchers advocate for combining rigorous theoretical models with empirical validation. When designing a power converter, one cannot simply presume that components act ideally. High inductance in transformers introduces delays, and magnetic hysteresis creates non-linear losses that a coherent model must account for. Engineers analyze experimental data to infer hidden losses and justify adjustments to the feedback loop hierarchy. If a design exhibits a stability deficit, the control architecture must be refined to retain performance under fluctuating loads, proving that the traditional notion of purely linear circuit behavior rarely holds in practical high-power applications.",
+        "quote": {
+          "text": "Empirical observation must validate our theories; without data, engineering is merely speculation.",
+          "author": "Karl Popper"
+        }
+      },
       {
         "day": 31,
         "date": "2026-12-05",
@@ -1138,6 +1244,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-06",
+      "events": [
+        {
+          "year": "1865",
+          "title": "ABD Anayasası'nın 13. Ek Maddesinin Onaylanması ve Köleliğin Kaldırılması",
+          "detail": "Georgia eyaletinin onay vermesiyle gereken anayasal çoğunluğa (dörtte üç) ulaşan 13. Değişiklik resmen kabul edilmiş, ceza hukuku kapsamındaki mahkûmiyetler hariç olmak üzere Amerika Birleşik Devletleri genelinde kölelik ve zorla çalıştırma hukuken kesin olarak kaldırılmıştır."
+        },
+        {
+          "year": "1917",
+          "title": "Finlandiya'nın Bağımsızlığını İlan Etmesi",
+          "detail": "Ekim Devrimi'nin ardından Pehr Evind Svinhufvud başkanlığındaki Finlandiya Senatosu'nun hazırladığı bağımsızlık bildirisi, Finlandiya Parlamentosu (Eduskunta) tarafından onaylanmış; böylece Rusya İmparatorluğu'na bağlı Büyük Düklük statüsü sona ererek bağımsız Finlandiya devleti kurulmuştur."
+        },
+        {
+          "year": "1922",
+          "title": "Mustafa Kemal Paşa'nın Halk Fırkası'nı Kuracağını Açıklaması",
+          "detail": "Mustafa Kemal Paşa, Ankara'da basına yaptığı resmî açıklamada Millî Mücadele'nin askerî safhasının ardından gerçekleştirilecek siyasi, toplumsal ve ekonomik dönüşümleri kurumsal bir zeminde yürütmek amacıyla 'Halk Fırkası' adıyla bir siyasi parti kurma niyetini kamuoyuna ilan etmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-05",
       "events": [
         {
@@ -1359,6 +1485,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-06",
+      "title": "Günlük İMet Özeti",
+      "content": "İMet modülü 06.12.2026 döngüsünde; yüksek çözünürlüklü Sayısal Hava Tahmini (SHT), uydu telemetrisi ve yer tabanlı radar veri akışlarında %99.8 operasyonel kararlılık sağlanmıştır. Kış şartlarına bağlı olarak Doğu ve İç Anadolu koridorlarında hesaplanan yapısal buzlanma ve düşük irtifa rüzgâr kırılması (wind shear) indeksleri sınır eşiklere yaklaşmış, kestirim modelleri proaktif uyarıları tetiklemiştir. Model çıkarım gecikmesi (inference latency) ortalama 140 ms düzeyinde korunmuş, sensör sapması izlenmemiştir. Operasyonel planlama katmanları en güncel atmosferik profillerle senkronize edilmiştir."
+    },
     {
       "date": "2026-12-05",
       "title": "Günlük İMet Özeti",
