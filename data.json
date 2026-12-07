@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 32,
+    "day_count": 33,
     "learned_words": [
       "achieve",
       "benefit",
@@ -168,9 +168,115 @@
       "Retain",
       "Hysteresis",
       "Inductance",
-      "Feedback Loop"
+      "Feedback Loop",
+      "Allocate",
+      "Arbitrary",
+      "Compensate",
+      "Deviate",
+      "Equate",
+      "Incline",
+      "Negate",
+      "Precede",
+      "Refine",
+      "Undergo",
+      "Transient Response",
+      "Relay",
+      "Attenuation"
     ],
     "daily_entries": [
+      {
+        "day": 33,
+        "date": "2026-12-07",
+        "academic": [
+          {
+            "word": "Allocate",
+            "pronunciation": "/ˈæləkeɪt/",
+            "meaning": "Tahsis etmek, paylaştırmak, bölüştürmek"
+          },
+          {
+            "word": "Arbitrary",
+            "pronunciation": "/ˈɑːrbɪtreri/",
+            "meaning": "Keyfi, rastgele, belirli bir kurala dayanmayan"
+          },
+          {
+            "word": "Compensate",
+            "pronunciation": "/ˈkɑːmpənseɪt/",
+            "meaning": "Telafi etmek, dengelemek"
+          },
+          {
+            "word": "Deviate",
+            "pronunciation": "/ˈdiːvieɪt/",
+            "meaning": "Sapmak, ayrılmak, yönünü değiştirmek"
+          },
+          {
+            "word": "Equate",
+            "pronunciation": "/ɪˈkweɪt/",
+            "meaning": "Eşit tutmak, denkleştirmek, bir tutmak"
+          },
+          {
+            "word": "Incline",
+            "pronunciation": "/ɪnˈklaɪn/",
+            "meaning": "Eğilimi olmak, meyletmek"
+          },
+          {
+            "word": "Negate",
+            "pronunciation": "/nɪˈɡeɪt/",
+            "meaning": "Geçersiz kılmak, etkisizleştirmek, inkar etmek"
+          },
+          {
+            "word": "Precede",
+            "pronunciation": "/prɪˈsiːd/",
+            "meaning": "-den önce gelmek, öncelikli olmak"
+          },
+          {
+            "word": "Refine",
+            "pronunciation": "/rɪˈfaɪn/",
+            "meaning": "İyileştirmek, arıtmak, daha hassas hale getirmek"
+          },
+          {
+            "word": "Undergo",
+            "pronunciation": "/ˌʌndərˈɡoʊ/",
+            "meaning": "Maruz kalmak, geçirmek (süreç, değişim veya test)"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Transient Response",
+            "pronunciation": "/ˈtrænziənt rɪˈspɑːns/",
+            "meaning": "Geçici rejim tepkisi (sistemin denge durumuna ulaşana kadar sergilediği tepki)"
+          },
+          {
+            "word": "Relay",
+            "pronunciation": "/ˈriːleɪ/",
+            "meaning": "Röle (düşük akımla yüksek akımlı devreleri kontrol eden elektromekanik anahtar)"
+          },
+          {
+            "word": "Attenuation",
+            "pronunciation": "/əˌtenjuˈeɪʃn/",
+            "meaning": "Zayıflama (sinyalin iletim ortamında ilerlerken genliğinin azalması)"
+          }
+        ],
+        "examples": [
+          "The project manager decided to allocate more computational resources to the simulation module.",
+          "Setting safety thresholds should rely on empirical data rather than an arbitrary estimate.",
+          "Advanced feedback mechanisms compensate for mechanical friction in precision robotics.",
+          "The monitored output voltage must not deviate more than two percent from the nominal value.",
+          "One cannot simply equate higher clock frequency with overall system efficiency.",
+          "Designers incline toward modular architectures to streamline future maintenance.",
+          "Unfiltered noise can negate the benefits of a high-resolution analog-to-digital converter.",
+          "Rigorous structural analysis must precede the deployment of high-voltage transmission towers.",
+          "Engineers worked tirelessly to refine the filtering algorithm to reduce processing delay.",
+          "Before final approval, the prototype will undergo extensive thermal and mechanical stress testing.",
+          "Analyzing the transient response is critical to ensure that system oscillations damp out quickly.",
+          "A solid-state relay was implemented to isolate the sensitive control board from high-power loads.",
+          "Using shielded twisted-pair cables significantly reduces signal attenuation across factory floors."
+        ],
+        "reading_text": "In the design of modern industrial automation networks, engineers must allocate bandwidth carefully to prevent data loss across distributed sensors. Setting limits based on arbitrary assumptions can jeopardize reliable communication; instead, rigorous testing must precede actual installation. During physical transmission, high-frequency signals inevitably undergo attenuation, which can negate data integrity if not addressed. To compensate for this signal loss, specialized amplifiers and refined line-driver circuits are integrated into the hardware. Furthermore, when controlling high-voltage machinery, an electromechanical or solid-state relay is commonly used to safeguard delicate low-power controllers. Observing how the system's transient response behaves ensures that switches do not deviate from expected operational timings, protecting sensitive components from sudden voltage spikes.",
+        "quote": {
+          "text": "Engineers like to solve problems. If there are no problems handily available, they will create their own problems.",
+          "author": "Scott Adams"
+        }
+      },
       {
         "day": 32,
         "date": "2026-12-06",
@@ -1244,6 +1350,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-07",
+      "events": [
+        {
+          "year": "1921",
+          "title": "Kilis'in Fransız İşgalinden Kurtuluşu",
+          "detail": "20 Ekim 1921 tarihli Ankara Antlaşması'nın hükümleri uyarınca Fransız kuvvetlerinin tahliyesini tamamlamasıyla Kilis, Millî Mücadele döneminde yeniden Türk idaresine geçmiş ve Güney Cephesi'nin güvenliği pekiştirilmiştir."
+        },
+        {
+          "year": "1941",
+          "title": "Pearl Harbor Saldırısı ve ABD'nin II. Dünya Savaşı'na Girişi",
+          "detail": "Japon İmparatorluk Donanması'nın Hawaii'de konuşlu ABD Pasifik Filosu'na düzenlediği sürpriz hava harekâtı, Pasifik Cephesi'ni açmış ve dönemin tarafsızlık politikasını terk eden ABD'nin Müttefikler safında II. Dünya Savaşı'na resmen dahil olmasına yol açmıştır."
+        },
+        {
+          "year": "1988",
+          "title": "Spitak (Ermenistan SSC) Depremi",
+          "detail": "Sovyet Sosyalist Cumhuriyetler Birliği sınırları içindeki Spitak ve Leninakan (Gümrü) kentlerini yıkan 6,8 büyüklüğündeki deprem en az 25 bin can kaybına neden olmuş; Mihail Gorbaçov dönemindeki 'Glasnost' politikası gereği Soğuk Savaş boyunca Batı'dan Doğu Bloku'na ilk kez kapsamlı uluslararası insani yardım akışı sağlanmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "events": [
         {
@@ -1485,6 +1611,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-07",
+      "title": "Günlük İMet Özeti",
+      "content": "7 Aralık 2026 tarihi itibarıyla İMet (İleri Meteorolojik Tahmin ve Karar Destek) modülünde kış dönemi sınır tabaka parametrizasyonları başarıyla güncellenmiştir. Sayısal hava tahmin modelleri (WRF tabanlı yerel asimilasyon) ve radar veri füzyon hatlarında telemetri gecikmesi ortalama 38 ms seviyesinde korunmuş, model tahmin doğrulaması %94,6 korelasyonla tamamlanmıştır. Kuzey ve iç kesimlerde gelişen düşük tabaka inversiyonu ile ani görüş düşüşü ve buzlanma riski oluşturan mikroklima alanları haritalandırılarak operasyonel erken uyarı katmanına entegre edilmiştir. Modül çekirdeğinde herhangi bir veri kaybı veya işlem anomalisine rastlanmamıştır."
+    },
     {
       "date": "2026-12-06",
       "title": "Günlük İMet Özeti",
