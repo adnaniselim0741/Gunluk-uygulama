@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 33,
+    "day_count": 34,
     "learned_words": [
       "achieve",
       "benefit",
@@ -181,9 +181,115 @@
       "Undergo",
       "Transient Response",
       "Relay",
-      "Attenuation"
+      "Attenuation",
+      "Ambiguous",
+      "Conceive",
+      "Constrain",
+      "Derive",
+      "Integrate",
+      "Manifest",
+      "Orient",
+      "Reinforce",
+      "Subordinate",
+      "Trigger",
+      "Impedance",
+      "Settling Time",
+      "Programmable Logic Controller (PLC)"
     ],
     "daily_entries": [
+      {
+        "day": 34,
+        "date": "2026-12-09",
+        "academic": [
+          {
+            "word": "Ambiguous",
+            "pronunciation": "/æmˈbɪɡ.ju.əs/",
+            "meaning": "Belirsiz, birden fazla anlama gelebilen"
+          },
+          {
+            "word": "Conceive",
+            "pronunciation": "/kənˈsiːv/",
+            "meaning": "Tasarlamak, zihinde canlandırmak, fikir geliştirmek"
+          },
+          {
+            "word": "Constrain",
+            "pronunciation": "/kənˈstreɪn/",
+            "meaning": "Kısıtlamak, sınırlamak, zorlamak"
+          },
+          {
+            "word": "Derive",
+            "pronunciation": "/dɪˈraɪv/",
+            "meaning": "Türetmek, kaynaklanmak, elde etmek"
+          },
+          {
+            "word": "Integrate",
+            "pronunciation": "/ˈɪn.tə.ɡreɪt/",
+            "meaning": "Entegre etmek, bütünleştirmek"
+          },
+          {
+            "word": "Manifest",
+            "pronunciation": "/ˈmæn.ə.fest/",
+            "meaning": "Açıkça göstermek, ortaya koymak, belirmek"
+          },
+          {
+            "word": "Orient",
+            "pronunciation": "/ˈɔːr.i.ent/",
+            "meaning": "Yönlendirmek, uyarlamak, konumlandırmak"
+          },
+          {
+            "word": "Reinforce",
+            "pronunciation": "/ˌriː.ɪnˈfɔːrs/",
+            "meaning": "Güçlendirmek, pekiştirmek"
+          },
+          {
+            "word": "Subordinate",
+            "pronunciation": "/səˈbɔːr.dən.ət/",
+            "meaning": "İkincil, alt kademede olan, tabi kılmak"
+          },
+          {
+            "word": "Trigger",
+            "pronunciation": "/ˈtrɪɡ.ɚ/",
+            "meaning": "Tetiklemek, başlatmak, yol açmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Impedance",
+            "pronunciation": "/ɪmˈpiː.dəns/",
+            "meaning": "Empedans (Alternatif akım devrelerinde akıma karşı gösterilen toplam direnç)"
+          },
+          {
+            "word": "Settling Time",
+            "pronunciation": "/ˈset.lɪŋ taɪm/",
+            "meaning": "Yerleşme süresi (Bir sistemin çıkışının belirlenen bir tolerans bandı içinde kararlı hale gelmesi için geçen süre)"
+          },
+          {
+            "word": "Programmable Logic Controller (PLC)",
+            "pronunciation": "/ˌproʊ.ɡræm.ə.bəl ˈlɑː.dʒɪk kənˈtroʊ.lɚ/",
+            "meaning": "Programlanabilir Mantıksal Denetleyici (Endüstriyel süreçleri otomatikleştirmek için kullanılan sağlamlaştırılmış dijital bilgisayar)"
+          }
+        ],
+        "examples": [
+          "The engineering specification was too ambiguous, leading to conflicting designs.",
+          "Engineers must conceive innovative solutions to reduce thermal dissipation.",
+          "Physical hardware limitations constrain the maximum processing speed.",
+          "We can derive the transfer equation directly from basic circuit theorems.",
+          "The automated factory needs to integrate multiple sensor networks.",
+          "System instabilities manifest as unwanted vibrations in the motor shaft.",
+          "The solar panel array must orient itself toward the sun for optimal efficiency.",
+          "Adding structural supports will reinforce the chassis against mechanical stress.",
+          "Safety requirements should never be subordinate to production speed.",
+          "A sudden surge in current can trigger the circuit breaker instantly.",
+          "High impedance at the input stage minimizes the loading effect on the signal source.",
+          "The PID controller was tuned to reduce the settling time to less than two seconds.",
+          "The assembly line is managed in real time by a robust Programmable Logic Controller (PLC)."
+        ],
+        "reading_text": "When automation engineers conceive modern control architectures, they must integrate smart hardware to ensure reliable operations. System requirements cannot be ambiguous; rather, they must explicitly constrain operating tolerances such as settling time and signal distortion. In an industrial plant, a central Programmable Logic Controller (PLC) monitors input signals to trigger emergency protocols whenever electrical impedance shifts unpredictably. If engineers subordinate safety to throughput, faults manifest quickly across the line. Therefore, redundant communication protocols are deployed to reinforce system integrity and orient diagnostic routines toward preventative maintenance.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 33,
         "date": "2026-12-07",
@@ -1350,6 +1456,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-09",
+      "events": [
+        {
+          "year": "1917",
+          "title": "Kudüs'ün Osmanlı Hâkimiyetinden Çıkışı",
+          "detail": "I. Dünya Savaşı'nın Sina ve Filistin Cephesi kapsamında cereyan eden Kudüs Muharebesi sonucunda, Osmanlı kuvvetleri kutsal mekânların tahrip olmasını önlemek amacıyla şehri tahliye etmiştir. 9 Aralık 1917'de Kudüs Belediye Başkanı Hüseyin el-Hüseyni'nin teslim mektubunu İngiliz birliklerine teslim etmesiyle bölgedeki yaklaşık 400 yıllık Osmanlı idaresi resmen sona ermiş ve General Edmund Allenby komutasındaki Müttefik kuvvetlerin kontrolü başlamıştır."
+        },
+        {
+          "year": "1948",
+          "title": "BM Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi'nin Kabulü",
+          "detail": "Birleşmiş Milletler Genel Kurulu, Paris'te gerçekleştirilen oturumunda 260 A (III) sayılı kararla Soykırım Suçunun Önlenmesi ve Cezalandırılması Sözleşmesi'ni oy birliğiyle kabul etmiştir. Hukukçu Raphael Lemkin'in kavramsal katkılarıyla şekillenen bu metin, soykırımı uluslararası hukuka göre suç olarak tanımlayan ve taraf devletlere bu suçu önleme ile failleri cezalandırma mükellefiyeti getiren ilk bağlayıcı uluslararası antlaşma olmuştur."
+        },
+        {
+          "year": "1987",
+          "title": "Birinci İntifada'nın Başlaması",
+          "detail": "Gazze Şeridi'ndeki Cibaliye mülteci kampı kontrol noktasında bir İsrail askerî aracının Filistinli işçileri taşıyan araçlara çarpması sonucu dört sivilin ölümü, kitlesel gösterileri tetiklemiştir. 9 Aralık 1987'de başlayan bu ayaklanma, İsrail'in 1967'den beri süregelen işgaline karşı Batı Şeria ve Gazze'ye yayılan, genel grevler ve sivil itaatsizlikle yürütülen ve 1993 Oslo Anlaşmaları'na zemin hazırlayan Birinci İntifada'nın başlangıcı kabul edilmektedir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "events": [
         {
@@ -1611,6 +1737,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-09",
+      "title": "Günlük İMet Özeti",
+      "content": "9 Aralık 2026 değerlendirmelerine göre, İMet (İleri Meteoroloji) analiz modülünde polar kökenli üst seviye trofunun güneydoğuya hareketi ve Akdeniz üzerinden taşınan nemli hava kütlelerinin etkileşimi izlenmektedir. 500 hPa jeopotansiyel yükseklik analizleri, kuzeybatıdan sokulan soğuk hava dalgasıyla birlikte Marmara ve Batı Karadeniz havzasında yüzey rüzgarlarının kuzey-kuzeydoğu yönlerden 45-65 km/sa hamleli fırtına seviyesine çıkacağını göstermektedir. Yüksek çözünürlüklü sayısal hava tahmin modelleri (WRF/ECMWF), İç ve Doğu Anadolu genelinde kuvvetli sıcaklık düşüşü, don ve yüksek kesimlerde orografik kar yağışı riskine işaret etmektedir. OMGİ ve radar telemetri verilerinde model tutarlılığı %95 bandında seyretmekte olup, bölgesel buzlanma ve düşük seviye rüzgar kırılması (low-level wind shear) parametreleri anlık olarak takip edilmektedir."
+    },
     {
       "date": "2026-12-07",
       "title": "Günlük İMet Özeti",
