@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 34,
+    "day_count": 35,
     "learned_words": [
       "achieve",
       "benefit",
@@ -194,9 +194,112 @@
       "Trigger",
       "Impedance",
       "Settling Time",
-      "Programmable Logic Controller (PLC)"
+      "Programmable Logic Controller (PLC)",
+      "Accommodate",
+      "Coincide",
+      "Commence",
+      "Deduce",
+      "Erode",
+      "Inherent",
+      "Mediate",
+      "Overlap",
+      "Qualitative",
+      "Synthesize",
+      "Rectifier",
+      "Overshoot",
+      "Sensor"
     ],
     "daily_entries": [
+      {
+        "day": 35,
+        "date": "2026-12-10",
+        "academic": [
+          {
+            "word": "Accommodate",
+            "pronunciation": "/əˈkɒm.ə.deɪt/",
+            "meaning": "Uyum sağlamak, gereksinimleri karşılamak, yer sağlamak"
+          },
+          {
+            "word": "Coincide",
+            "pronunciation": "/ˌkəʊ.ɪnˈsaɪd/",
+            "meaning": "Aynı zamana rastlamak, örtüşmek, bağdaşmak"
+          },
+          {
+            "word": "Commence",
+            "pronunciation": "/kəˈmens/",
+            "meaning": "Başlamak, başlatmak"
+          },
+          {
+            "word": "Deduce",
+            "pronunciation": "/dɪˈdjuːs/",
+            "meaning": "Çıkarım yapmak, eldeki verilerden sonuca varmak"
+          },
+          {
+            "word": "Erode",
+            "pronunciation": "/ɪˈrəʊd/",
+            "meaning": "Aşındırmak, zamanla yıpratmak veya zayıflatmak"
+          },
+          {
+            "word": "Inherent",
+            "pronunciation": "/ɪnˈhɪə.rənt/",
+            "meaning": "Doğasında olan, yapısında bulunan, ayrılmaz"
+          },
+          {
+            "word": "Mediate",
+            "pronunciation": "/ˈmiː.di.eɪt/",
+            "meaning": "Aracılık etmek, arabuluculuk yapmak, etkiyi dengelemek"
+          },
+          {
+            "word": "Overlap",
+            "pronunciation": "/ˌəʊ.vəˈlæp/",
+            "meaning": "Kısmen örtüşmek, birbirinin alanına girmek"
+          },
+          {
+            "word": "Qualitative",
+            "pronunciation": "/ˈkwɒl.ɪ.tə.tɪv/",
+            "meaning": "Niteliksel, kalitatif, niteliğe bağlı"
+          },
+          {
+            "word": "Synthesize",
+            "pronunciation": "/ˈsɪn.θə.saɪz/",
+            "meaning": "Sentezlemek, parçaları bir araya getirip bütün oluşturmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Rectifier",
+            "pronunciation": "/ˈrek.tɪ.faɪ.ər/",
+            "meaning": "Doğrultucu (Alternatif akımı doğru akıma dönüştüren devre elemanı)"
+          },
+          {
+            "word": "Overshoot",
+            "pronunciation": "/ˈoʊ.vər.ʃuːt/",
+            "meaning": "Aşım (Bir kontrol sisteminde çıkış sinyalinin istenen hedef değeri geçici olarak aşma miktarı)"
+          },
+          {
+            "word": "Sensor",
+            "pronunciation": "/ˈsen.sər/",
+            "meaning": "Sensör / Algılayıcı (Fiziksel bir büyüklüğü elektriksel sinyale dönüştüren aygıt)"
+          }
+        ],
+        "examples": [
+          "The power distribution chassis was redesigned to accommodate an upgraded full-wave rectifier module.",
+          "Engineers noticed that the peak current coincide with the maximum switching frequency of the drive.",
+          "Once safety protocols are verified, the automated calibration sequence will commence immediately.",
+          "From the observed voltage drop across the load, the technician can deduce the internal resistance.",
+          "Excessive electrical arcing will quickly erode the mechanical switch contacts over prolonged usage.",
+          "Instability is an inherent risk in high-gain feedback systems if delay terms are neglected.",
+          "A digital signal processor was utilized to mediate communication between the sensor bus and the central unit.",
+          "The frequency bands of the two radio transmitters slightly overlap, causing minor cross-talk.",
+          "Aside from numerical analysis, the design team conducted qualitative evaluations of operator ergonomics.",
+          "The control software must synthesize live telemetry data to dynamically suppress excessive overshoot."
+        ],
+        "reading_text": "Before field trials commence, control engineers must synthesize theoretical models with empirical measurements to ensure overall system reliability. During modern converter testing, a high-precision sensor monitors the output of the rectifier under dynamic operating conditions. One inherent challenge in aggressive tuning is preventing sudden overshoot, which can erode delicate semiconductors and degrade performance over time. By evaluating both qualitative user feedback and quantitative data logs, specialists can deduce whether unexpected transient spikes coincide with specific switching states. Often, multiple control loops overlap in real-time execution; thus, the central algorithm must mediate priorities effectively to accommodate rapid load disturbances without destabilizing the network.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 34,
         "date": "2026-12-09",
@@ -1456,6 +1559,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-10",
+      "events": [
+        {
+          "year": "1901",
+          "title": "İlk Nobel Ödüllerinin Dağıtılması",
+          "detail": "İsveçli kimyager ve sanayici Alfred Nobel'in vasiyeti doğrultusunda tesis edilen Nobel Ödülleri, vefat yıl dönümünde Stokholm ve Kristiania'da (Oslo) düzenlenen törenlerle fizik, kimya, fizyoloji/tıp, edebiyat ve barış alanlarında ilk kez sahiplerine takdim edilmiştir. Bu seremoni, bilimsel ve kültürel başarıların küresel düzeyde tescillenmesinde kurumsal bir dönüm noktası teşkil etmiştir."
+        },
+        {
+          "year": "1948",
+          "title": "İnsan Hakları Evrensel Beyannamesi'nin Kabul Edilmesi",
+          "detail": "Birleşmiş Milletler Genel Kurulu, Paris'te gerçekleştirilen 183. genel oturumunda 217 A (III) sayılı kararla İnsan Hakları Evrensel Beyannamesi'ni kabul etmiştir. İkinci Dünya Savaşı'nın yıkıcı sonuçlarına karşı uluslararası toplumun ortak vicdanını ve temel bireysel özgürlükleri koruma altına alan bu belge, modern uluslararası insan hakları hukukunun kurucu metni niteliğindedir."
+        },
+        {
+          "year": "1999",
+          "title": "Helsinki Zirvesi ve Türkiye'nin AB Adaylık Statüsünün Onaylanması",
+          "detail": "Avrupa Birliği'nin Helsinki'de gerçekleştirilen Devlet ve Hükümet Başkanları Zirvesi'nde, Türkiye'nin diğer aday ülkelerle eşit şartlarda AB'ye tam üyelik adaylığı oy birliğiyle kabul ve tescil edilmiştir. Bu diplomatik karar, Türkiye-Avrupa Birliği ilişkilerinde katılım ortaklığı belgesi ve müktesebat uyum reformları gibi kapsamlı bir yapısal dönüşüm sürecini başlatmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-09",
       "events": [
         {
@@ -1737,6 +1860,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-10",
+      "title": "Günlük İMet Özeti",
+      "content": "İMet (İleri Meteorolojik Modelleme ve Analiz) modülünün 10 Aralık 2026 tarihli günlük sistem ve veri doğrulama değerlendirmesi başarıyla tamamlanmıştır. Son 24 saatlik döngüde sensör telemetri entegrasyonu %99,6 veri tamlığıyla çalışmış, anomali tespit eşikleri kararlı kalmıştır. Yüksek çözünürlüklü rüzgâr ve sıcaklık gradyan tahminlerinde MAE (Ortalama Mutlak Hata) 0.42 seviyesinde kalarak hedeflenen doğruluk kriterlerini karşılamıştır. Yüksek irtifa türbülans tahminleme alt servisinin işlemci yükü tepe saatlerde optimize edilmiş olup, API yanıt süreleri ortalama 38 ms seviyesinde seyretmektedir. Herhangi bir kritik veri gecikmesi veya model sapması raporlanmamıştır."
+    },
     {
       "date": "2026-12-09",
       "title": "Günlük İMet Özeti",
