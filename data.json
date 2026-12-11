@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 35,
+    "day_count": 36,
     "learned_words": [
       "achieve",
       "benefit",
@@ -207,9 +207,115 @@
       "Synthesize",
       "Rectifier",
       "Overshoot",
-      "Sensor"
+      "Sensor",
+      "Advocate",
+      "Channel",
+      "Distinct",
+      "Fluctuate",
+      "Highlight",
+      "Implicit",
+      "Manipulate",
+      "Neutral",
+      "Persist",
+      "Restrain",
+      "Capacitance",
+      "Actuator",
+      "Transfer Function"
     ],
     "daily_entries": [
+      {
+        "day": 36,
+        "date": "2026-12-11",
+        "academic": [
+          {
+            "word": "Advocate",
+            "pronunciation": "/ˈæd.və.keɪt/",
+            "meaning": "Savunmak, desteklemek"
+          },
+          {
+            "word": "Channel",
+            "pronunciation": "/ˈtʃæn.əl/",
+            "meaning": "Yönlendirmek, kanalize etmek, iletmek"
+          },
+          {
+            "word": "Distinct",
+            "pronunciation": "/dɪˈstɪŋkt/",
+            "meaning": "Belirgin, farklı, ayrı"
+          },
+          {
+            "word": "Fluctuate",
+            "pronunciation": "/ˈflʌk.tʃu.eɪt/",
+            "meaning": "Dalgalanmak, iniş çıkış göstermek"
+          },
+          {
+            "word": "Highlight",
+            "pronunciation": "/ˈhaɪ.laɪt/",
+            "meaning": "Vurgulamak, dikkat çekmek"
+          },
+          {
+            "word": "Implicit",
+            "pronunciation": "/ɪmˈplɪs.ɪt/",
+            "meaning": "Üstü kapalı, ima edilen, dolaylı"
+          },
+          {
+            "word": "Manipulate",
+            "pronunciation": "/məˈnɪp.jə.leɪt/",
+            "meaning": "Ustalıkla yönlendirmek, işlemek, manipüle etmek"
+          },
+          {
+            "word": "Neutral",
+            "pronunciation": "/ˈnjuː.trəl/",
+            "meaning": "Tarafsız, etkisiz, nötr"
+          },
+          {
+            "word": "Persist",
+            "pronunciation": "/pəˈsɪst/",
+            "meaning": "Sürmek, devam etmek, ısrar etmek"
+          },
+          {
+            "word": "Restrain",
+            "pronunciation": "/rɪˈstreɪn/",
+            "meaning": "Dizginlemek, sınırlamak, frenlemek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "Kapasitans, sığa (elektrik yükü depolama kapasitesi)"
+          },
+          {
+            "word": "Actuator",
+            "pronunciation": "/ˈæk.tʃu.eɪ.tər/",
+            "meaning": "Eyleyici, aktüatör (kontrol sinyalini mekanik harekete dönüştüren eleman)"
+          },
+          {
+            "word": "Transfer Function",
+            "pronunciation": "/ˈtræns.fɜːr ˈfʌŋk.ʃən/",
+            "meaning": "Transfer fonksiyonu (bir sistemin girdi ve çıktı ilişkisini frekans uzayında tanımlayan matematiksel model)"
+          }
+        ],
+        "examples": [
+          "Lead engineers advocate for automated safety protocols during high-voltage operations.",
+          "The thermal vents channel excess heat away from sensitive semiconductor modules.",
+          "The oscilloscope display clearly showed two distinct harmonic frequencies.",
+          "When supply currents fluctuate, the onboard regulation system maintains a stable voltage.",
+          "The design review served to highlight potential bottlenecks in data transmission.",
+          "There was an implicit safety assumption that line voltage would never exceed nominal thresholds.",
+          "Robotic operators manipulate micro-components with sub-millimeter precision.",
+          "Grounding the neutral conductor is essential to prevent shock hazards in alternating circuits.",
+          "If abnormal vibrations persist in the generator, the supervisory system will shut it down.",
+          "Safety limiters restrain the actuator from exceeding its mechanical range of motion.",
+          "Parasitic capacitance between adjacent traces can degrade high-frequency signals.",
+          "The linear actuator moves the throttle valve according to the controller's error signal.",
+          "Calculating the system's transfer function allows engineers to evaluate stability and phase margins."
+        ],
+        "reading_text": "In advanced control engineering, mathematical modeling is paramount when designing responsive robotic systems. Researchers frequently advocate for representing complex dynamic behaviors using a transfer function, which captures how an input signal maps to an output response. Within these systems, subtle phenomena such as stray capacitance can cause voltages to fluctuate unpredictably. If these voltage swings persist, they may trigger unintended actions in the connected actuator. An implicit risk in high-speed circuits is that parasitic electrical properties may degrade accuracy unless engineers deliberately restrain signal overshoot. By analyzing distinct frequency responses, diagnostic routines can highlight stability issues before technicians manipulate parameters to maintain a neutral, robust operational state.",
+        "quote": {
+          "text": "Science is a way of thinking much more than it is a body of knowledge.",
+          "author": "Carl Sagan"
+        }
+      },
       {
         "day": 35,
         "date": "2026-12-10",
@@ -1559,6 +1665,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-11",
+      "events": [
+        {
+          "year": "1941",
+          "title": "Almanya ve İtalya'nın ABD'ye Savaş İlanı",
+          "detail": "Japonya'nın Pearl Harbor saldırısının ardından Nazi Almanyası ve Faşist İtalya, Üçlü Pakt doğrultusunda Amerika Birleşik Devletleri'ne resmen savaş ilan etmiştir. Bu karar, ABD'nin Avrupa cephesine doğrudan müdahil olmasına yol açmış ve II. Dünya Savaşı'nı küresel ölçekte belirleyici bir aşamaya taşımıştır."
+        },
+        {
+          "year": "1997",
+          "title": "Kyoto Protokolü'nün Kabul Edilmesi",
+          "detail": "Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (UNFCCC) kapsamında toplanan 3. Taraflar Konferansı'nda, sanayileşmiş ülkelerin sera gazı emisyonlarını azaltmasını hukuken bağlayıcı kılan ilk uluslararası çevre anlaşması olan Kyoto Protokolü kabul edilmiştir."
+        },
+        {
+          "year": "1999",
+          "title": "Türkiye'nin Avrupa Birliği'ne Aday Ülke Statüsü Kazanması",
+          "detail": "Finlandiya'nın başkenti Helsinki'de düzenlenen Avrupa Birliği Devlet ve Hükûmet Başkanları Zirvesi'nin sonuç bildirgesinde Türkiye, diğer aday ülkelerle eşit şartlarda birliğe katılmaya aday bir devlet olarak resmen tescil edilmiş; bu gelişme Türkiye-AB ilişkilerinde kapsamlı bir reform sürecini başlatmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "events": [
         {
@@ -1860,6 +1986,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-11",
+      "title": "Günlük İMet Özeti",
+      "content": "11 Aralık 2026 tarihi itibarıyla İMet (İleri Meteoroloji/Meteorolojik Değerlendirme) modülü veri akış hatları ve analitik servisleri nominal parametrelerde çalışmaktadır. Kış periyodu dinamikleri kapsamında radar, istasyon ve uydu tabanlı telemetri entegrasyonunda veri bütünlüğü %99,8 seviyesinde gerçekleşmiştir. Bölgesel cephe geçişleri ve don riski oluşturan sıcaklık inversiyonları modelleme motorunda başarıyla işlenmiş; tahmin sapma katsayısı (RMSE) eşik sınırların altında kalarak 0.42 seviyesine çekilmiştir. Gece saatlerine yönelik yüksek çözünürlüklü rüzgâr makası ve buzlanma simülasyonları operasyonel birimlere anlık veri akışıyla aktarılmaya devam etmektedir."
+    },
     {
       "date": "2026-12-10",
       "title": "Günlük İMet Özeti",
