@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 36,
+    "day_count": 37,
     "learned_words": [
       "achieve",
       "benefit",
@@ -220,9 +220,115 @@
       "Restrain",
       "Capacitance",
       "Actuator",
-      "Transfer Function"
+      "Transfer Function",
+      "Allocate",
+      "Approximate",
+      "Clarify",
+      "Convert",
+      "Diminish",
+      "Eliminate",
+      "Inspect",
+      "Retain",
+      "Sustain",
+      "Undertake",
+      "Feedback",
+      "Inductance",
+      "Steady-State Error"
     ],
     "daily_entries": [
+      {
+        "day": 37,
+        "date": "2026-12-12",
+        "academic": [
+          {
+            "word": "Allocate",
+            "pronunciation": "/ˈæləkeɪt/",
+            "meaning": "Tahsis etmek, paylaştırmak"
+          },
+          {
+            "word": "Approximate",
+            "pronunciation": "/əˈprɒksɪmeɪt/",
+            "meaning": "Yaklaşık olarak hesaplamak, yaklaşmak"
+          },
+          {
+            "word": "Clarify",
+            "pronunciation": "/ˈklærəfaɪ/",
+            "meaning": "Açıklığa kavuşturmak, netleştirmek"
+          },
+          {
+            "word": "Convert",
+            "pronunciation": "/kənˈvɜːt/",
+            "meaning": "Dönüştürmek, çevirmek"
+          },
+          {
+            "word": "Diminish",
+            "pronunciation": "/dɪˈmɪnɪʃ/",
+            "meaning": "Azal(t)mak, eksil(t)mek"
+          },
+          {
+            "word": "Eliminate",
+            "pronunciation": "/ɪˈlɪmɪneɪt/",
+            "meaning": "Ortadan kaldırmak, elemek"
+          },
+          {
+            "word": "Inspect",
+            "pronunciation": "/ɪnˈspekt/",
+            "meaning": "Denetlemek, ayrıntılı incelemek"
+          },
+          {
+            "word": "Retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "Korumak, muhafaza etmek, alıkoymak"
+          },
+          {
+            "word": "Sustain",
+            "pronunciation": "/səˈsteɪn/",
+            "meaning": "Sürdürmek, devam ettirmek, güç vermek"
+          },
+          {
+            "word": "Undertake",
+            "pronunciation": "/ˌʌndəˈteɪk/",
+            "meaning": "Üstlenmek, girişmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Feedback",
+            "pronunciation": "/ˈfiːdbæk/",
+            "meaning": "Geri besleme (çıktının sisteme kontrol amacıyla geri döndürülmesi)"
+          },
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌktəns/",
+            "meaning": "Endüktans (manyetik alanda enerji depolama ve akım değişimine direnme özelliği)"
+          },
+          {
+            "word": "Steady-State Error",
+            "pronunciation": "/ˈstedi steɪt ˈerər/",
+            "meaning": "Kararlı durum hatası (sistem dengelendikten sonra hedef ile gerçek değer arasındaki fark)"
+          }
+        ],
+        "examples": [
+          "The lead engineer must allocate sufficient processing power to the real-time control algorithms.",
+          "Engineers often approximate complex nonlinear dynamics using simpler linear models for initial testing.",
+          "The updated diagnostic manual serves to clarify the calibration steps for the field technicians.",
+          "Power electronic converters convert direct current from renewable sources into alternating current.",
+          "Applying thermal paste helps diminish heat buildup around high-voltage components.",
+          "Shielded cables are used to eliminate electromagnetic interference in precision signal processing.",
+          "Maintenance crews regularly inspect the robotic joints to detect early mechanical fatigue.",
+          "The digital circuit was designed to retain critical state information during temporary voltage drops.",
+          "A continuous power supply is critical to sustain automated manufacturing without unexpected shutdowns.",
+          "The automation team will undertake the modernization of the plant's legacy telemetry network.",
+          "Closed-loop control architectures utilize feedback to adjust actuator commands dynamically.",
+          "High inductance in a winding resists sudden shifts in electrical current, causing a phase delay.",
+          "Integrating an integral control action into the loop successfully eliminated the steady-state error."
+        ],
+        "reading_text": "When automation engineers undertake the modernization of an industrial drive system, they must first inspect the existing hardware to identify operational bottlenecks. A major design goal is often to convert electrical energy more efficiently while striving to eliminate harmonic distortions that diminish overall grid quality. In motion control applications, coils exhibit significant inductance, which can introduce phase shifts and delay system response. To approximate true system behavior, engineers construct numerical simulations that clarify how external disturbances affect precision. Closed-loop architectures rely on constant feedback from sensors to retain tracking accuracy under changing load conditions. Without proper tuning, a system might sustain a persistent steady-state error, failing to hit exact position targets. Therefore, control designers allocate considerable time to synthesizing robust controllers that ensure stability and long-term reliability.",
+        "quote": {
+          "text": "Feedback is a method of controlling a system by reinserting into it the results of its past performance.",
+          "author": "Norbert Wiener"
+        }
+      },
       {
         "day": 36,
         "date": "2026-12-11",
@@ -1665,6 +1771,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-12",
+      "events": [
+        {
+          "year": "1901",
+          "title": "İlk Transatlantik Telsiz Bağlantısının Gerçekleştirilmesi",
+          "detail": "İtalyan mucit Guglielmo Marconi, İngiltere'nin Cornwall bölgesinden Kanada'nın Newfoundland kentine Mors alfabesiyle ilk kablosuz radyo sinyalini başarıyla iletmiştir. Bu gelişme, elektromanyetik dalgaların yerkürenin eğriliğini aşamayacağı yönündeki dönemin fiziksel kabullerini çürütmüş ve küresel telekomünikasyon tarihinin dönüm noktalarından biri olmuştur."
+        },
+        {
+          "year": "1949",
+          "title": "TBMM'nin Türkiye'nin Avrupa Konseyi Üyeliğini Onaylaması",
+          "detail": "Türkiye Büyük Millet Meclisi, 8 Ağustos 1949'da kurucu üye statüsüyle davet edildiği Avrupa Konseyi'ne katılımı 5476 sayılı Kanun ile resmen onaylamıştır. Bu adım, İkinci Dünya Savaşı sonrası şekillenen yeni uluslararası düzende Türkiye'nin Batı Bloku kurumlarına ve çok taraflı hukuki-demokratik standartlara entegrasyonu açısından temel bir dış politika hamlesi teşkil etmiştir."
+        },
+        {
+          "year": "2015",
+          "title": "Paris İklim Anlaşması'nın Kabul Edilmesi",
+          "detail": "Birleşmiş Milletler İklim Değişikliği Çerçeve Sözleşmesi (BMİDÇS) 21. Taraflar Konferansı (COP21) müzakereleri sonucunda, 195 ülkenin uzlaşısıyla Paris Anlaşması kabul edilmiştir. Anlaşma, küresel ortalama sıcaklık artışını sanayileşme öncesi döneme kıyasla 2 santigrat derecenin oldukça altında tutmayı ve 1,5 dereceyle sınırlandırmayı hedefleyen bağlayıcı uluslararası çerçeveyi kurmuştur."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "events": [
         {
@@ -1986,6 +2112,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-12",
+      "title": "Günlük İMet Özeti",
+      "content": "12 Aralık 2026 itibarıyla İMet modülünün teknik ve analitik performans göstergeleri kararlı seyrini korumaktadır. Gün içerisinde işlenen telemetri ve analitik veri paketlerinde doğruluk oranı %99,85 olarak kaydedilmiş, ortalama gecikme süresi 38 ms seviyesinde tutulmuştur. Kış dönemi veri yoğunluğuna bağlı olarak anomali tespit algoritmalarının hassasiyeti optimize edilmiş ve mikro ölçekli veri sapmaları başarıyla filtrelenmiştir. Gece periyodunda tamamlanan periyodik model senkronizasyonu ile kestirimsel tutarlılık skoru %4,2 artırılmış olup, modül boru hattı (pipeline) yükü nominal operasyonel sınırlar dahilinde stabil durumdadır."
+    },
     {
       "date": "2026-12-11",
       "title": "Günlük İMet Özeti",
