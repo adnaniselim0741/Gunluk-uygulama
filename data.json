@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 37,
+    "day_count": 38,
     "learned_words": [
       "achieve",
       "benefit",
@@ -233,9 +233,110 @@
       "Undertake",
       "Feedback",
       "Inductance",
-      "Steady-State Error"
+      "Steady-State Error",
+      "Alter",
+      "Confirm",
+      "Expose",
+      "Generate",
+      "Indicate",
+      "Modify",
+      "Obtain",
+      "Rely",
+      "Shift",
+      "Transform",
+      "Attenuation",
+      "Root Locus",
+      "Microcontroller"
     ],
     "daily_entries": [
+      {
+        "day": 38,
+        "date": "2026-12-13",
+        "academic": [
+          {
+            "word": "Alter",
+            "pronunciation": "/ˈɔːl.tər/",
+            "meaning": "değiştirmek, başkalaştırmak"
+          },
+          {
+            "word": "Confirm",
+            "pronunciation": "/kənˈfɜːrm/",
+            "meaning": "doğrulamak, onaylamak, teyit etmek"
+          },
+          {
+            "word": "Expose",
+            "pronunciation": "/ɪkˈspoʊz/",
+            "meaning": "açığa çıkarmak, maruz bırakmak"
+          },
+          {
+            "word": "Generate",
+            "pronunciation": "/ˈdʒen.ə.reɪt/",
+            "meaning": "üretmek, meydana getirmek"
+          },
+          {
+            "word": "Indicate",
+            "pronunciation": "/ˈɪn.də.keɪt/",
+            "meaning": "göstermek, belirtmek, işaret etmek"
+          },
+          {
+            "word": "Modify",
+            "pronunciation": "/ˈmɑː.də.faɪ/",
+            "meaning": "modifiye etmek, kısmen değiştirmek, uyarlamak"
+          },
+          {
+            "word": "Obtain",
+            "pronunciation": "/əbˈteɪn/",
+            "meaning": "elde etmek, edinmek"
+          },
+          {
+            "word": "Rely",
+            "pronunciation": "/rɪˈlaɪ/",
+            "meaning": "dayanmak, güvenmek, bel bağlamak"
+          },
+          {
+            "word": "Shift",
+            "pronunciation": "/ʃɪft/",
+            "meaning": "kaydırmak, yönünü değiştirmek"
+          },
+          {
+            "word": "Transform",
+            "pronunciation": "/trænsˈfɔːrm/",
+            "meaning": "dönüştürmek, başkalaştırmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Attenuation",
+            "pronunciation": "/əˌten.juˈeɪ.ʃən/",
+            "meaning": "Zayıflama (sinyalin iletim hattı boyunca genlik veya güç kaybetmesi)"
+          },
+          {
+            "word": "Root Locus",
+            "pronunciation": "/ruːt ˈloʊ.kəs/",
+            "meaning": "Kök Eğrisi (bir kontrol parametresi değiştikçe kapalı çevrim kutuplarının karmaşık düzlemde izlediği yörünge)"
+          },
+          {
+            "word": "Microcontroller",
+            "pronunciation": "/ˈmaɪ.kroʊ.kənˌtroʊ.lɚ/",
+            "meaning": "Mikrodenetleyici (işlemci çekirdeği, bellek ve giriş/çıkış birimlerini tek bir yongada toplayan tümleşik devre)"
+          }
+        ],
+        "examples": [
+          "Engineers decided to alter the circuit layout to avoid signal attenuation over long traces.",
+          "Experimental measurements confirm that the root locus plot accurately predicts instability thresholds.",
+          "Do not expose the sensitive microcontroller pins to excessive voltage spikes.",
+          "Solar panels generate direct current that must be converted for the domestic power grid.",
+          "The warning LEDs indicate when the system enters an overload condition.",
+          "Developers must modify the firmware code to obtain optimum sampling rates from the sensors.",
+          "Modern automation systems rely heavily on embedded devices to transform raw sensor data into control decisions.",
+          "A slight shift in closed-loop pole locations can dramatically affect the response time."
+        ],
+        "reading_text": "In modern embedded automation, a microcontroller forms the intelligent core that processes sensor readings and governs plant dynamics. When designing feedback loops, engineers rely on techniques like the root locus to evaluate system stability and determine how gain adjustments shift pole locations across the complex plane. Simulation results usually indicate potential weaknesses, allowing designers to modify system parameters before physical deployment. During transmission across printed circuit boards, high-frequency signals often suffer from attenuation, which can alter wave shapes and expose the system to transient noise. Rigorous testing is therefore essential to confirm that operational margins are met, ensuring that the controller can continuously generate accurate control signals and transform noisy field inputs into stable, reliable actions.",
+        "quote": {
+          "text": "The measure of intelligence is the ability to change.",
+          "author": "Albert Einstein"
+        }
+      },
       {
         "day": 37,
         "date": "2026-12-12",
@@ -1771,6 +1872,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-13",
+      "events": [
+        {
+          "year": "1937",
+          "title": "Nanjing Katliamı'nın Başlaması",
+          "detail": "İkinci Çin-Japon Savaşı sürecinde Japon İmparatorluk Ordusu, Çin Cumhuriyeti'nin dönemin başkenti Nanjing'i işgal etti. Şehrin düşmesiyle birlikte askeri arşivlere ve uluslararası gözlemci raporlarına göre haftalarca süren; yüz binlerce sivil ve savaş esirinin katledildiği kitlesel şiddet eylemleri başladı."
+        },
+        {
+          "year": "1995",
+          "title": "Avrupa Parlamentosu'nun Türkiye ile Gümrük Birliği Anlaşması'nı Onaylaması",
+          "detail": "Avrupa Parlamentosu, 1/95 sayılı Türkiye-AB Ortaklık Konseyi Kararı'nı onaylayarak sanayi ürünlerinde gümrük vergilerinin ve eş etkili kısıtlamaların kaldırılmasını kabul etti. 1 Ocak 1996'da yürürlüğe giren anlaşma, Türk dış ticareti ve ekonomik mevzuatının uluslararası standartlara entegrasyonunda kritik bir aşama teşkil etti."
+        },
+        {
+          "year": "2003",
+          "title": "Saddam Hüseyin'in 'Kızıl Şafak Harekâtı' ile Ele Geçirilmesi",
+          "detail": "ABD öncülüğündeki koalisyon güçlerinin Irak'ı işgali sonrasında icra edilen 'Kızıl Şafak Harekâtı' neticesinde devrik devlet başkanı Saddam Hüseyin, memleketi Tikrit yakınlarındaki bir sığınakta canlı olarak yakalandı. Bu gelişme, Baas rejiminin fiili tasfiyesini hızlandırarak Orta Doğu jeopolitiğinde köklü bir kırılma yarattı."
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "events": [
         {
@@ -2112,6 +2233,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-13",
+      "title": "Günlük İMet Özeti",
+      "content": "13 Aralık 2026 tarihi itibarıyla İMet modülü veri işleme boru hatları ve analitik metrik katmanında yüksek kararlılıkla çalışmıştır. Gerçek zamanlı veri akışlarında ortalama gecikme süresi 45 ms seviyesinde seyretmiş, anomali tespit servisleri %99,8 doğruluk oranı ile operasyonel sınırların üzerinde performans göstermiştir. Gün içi periyodik veri senkronizasyonunda tespit edilen hafif I/O dalgalanması dinamik yük dengeleyici tarafından otomatik olarak optimize edilmiş ve veri kaybı yaşanmamıştır. Önümüzdeki döngü için sistem kaynak kullanımı nominal aralıkta olup tüm mikroservis sağlık göstergeleri pozitiftir."
+    },
     {
       "date": "2026-12-12",
       "title": "Günlük İMet Özeti",
