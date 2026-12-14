@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 38,
+    "day_count": 39,
     "learned_words": [
       "achieve",
       "benefit",
@@ -246,9 +246,115 @@
       "Transform",
       "Attenuation",
       "Root Locus",
-      "Microcontroller"
+      "Microcontroller",
+      "Assess",
+      "Constrain",
+      "Derive",
+      "Establish",
+      "Formulate",
+      "Integrate",
+      "Maintain",
+      "Resolve",
+      "Specify",
+      "Underlie",
+      "Impedance",
+      "Bode Plot",
+      "Programmable Logic Controller"
     ],
     "daily_entries": [
+      {
+        "day": 39,
+        "date": "2026-12-14",
+        "academic": [
+          {
+            "word": "Assess",
+            "pronunciation": "/əˈses/",
+            "meaning": "Değerlendirmek, değerini/durumunu belirlemek"
+          },
+          {
+            "word": "Constrain",
+            "pronunciation": "/kənˈstreɪn/",
+            "meaning": "Kısıtlamak, sınırlamak, zorlamak"
+          },
+          {
+            "word": "Derive",
+            "pronunciation": "/dɪˈraɪv/",
+            "meaning": "Türetmek, -den elde etmek, kaynaklanmak"
+          },
+          {
+            "word": "Establish",
+            "pronunciation": "/ɪˈstæblɪʃ/",
+            "meaning": "Kurmak, saptamak, kanıtlamak"
+          },
+          {
+            "word": "Formulate",
+            "pronunciation": "/ˈfɔːrmjuleɪt/",
+            "meaning": "Formüle etmek, sistemli bir şekilde ifade etmek"
+          },
+          {
+            "word": "Integrate",
+            "pronunciation": "/ˈɪntɪɡreɪt/",
+            "meaning": "Bütünleştirmek, entegre etmek"
+          },
+          {
+            "word": "Maintain",
+            "pronunciation": "/meɪnˈteɪn/",
+            "meaning": "Sürdürmek, korumak, bakımını yapmak"
+          },
+          {
+            "word": "Resolve",
+            "pronunciation": "/rɪˈzɒlv/",
+            "meaning": "Çözmek, gidermek, kararlaştırmak"
+          },
+          {
+            "word": "Specify",
+            "pronunciation": "/ˈspesɪfaɪ/",
+            "meaning": "Açıkça belirtmek, belirlemek, tanımlamak"
+          },
+          {
+            "word": "Underlie",
+            "pronunciation": "/ˌʌndərˈlaɪ/",
+            "meaning": "Temelini oluşturmak, altında yatmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Impedance",
+            "pronunciation": "/ɪmˈpiːdəns/",
+            "meaning": "Empedans (Alternatif akım devrelerinde akıma karşı gösterilen toplam direnç)"
+          },
+          {
+            "word": "Bode Plot",
+            "pronunciation": "/ˈboʊdi plɒt/",
+            "meaning": "Bode Çizimi (Doğrusal bir sistemin frekans cevabını gösteren logaritmik grafik)"
+          },
+          {
+            "word": "Programmable Logic Controller",
+            "pronunciation": "/ˈproʊɡræməbl ˈlɒdʒɪk kənˈtroʊlər/",
+            "meaning": "Programlanabilir Mantıksal Denetleyici - PLC (Endüstriyel süreçleri denetleyen dayanıklı bilgisayar sistemi)"
+          }
+        ],
+        "examples": [
+          "Engineers must assess the mechanical stress before choosing structural components.",
+          "Budget limitations constrain our ability to deploy redundant sensor modules.",
+          "We can derive the transfer function directly from the differential equation.",
+          "The test bench was designed to establish the maximum load capacity of the motor.",
+          "The research team will formulate a mathematical model to represent system dynamics.",
+          "The next milestone is to integrate the vision system into the existing production line.",
+          "Sensors must maintain calibration over wide temperature ranges to guarantee precision.",
+          "Applying an active filter helped resolve the electromagnetic interference issues.",
+          "Client documentation should clearly specify the operating voltage and frequency requirements.",
+          "Complex electromagnetic principles underlie the operation of modern electric drives.",
+          "Matching the input impedance minimizes signal reflection and maximizes power transfer.",
+          "A Bode plot allows engineers to quickly determine system gain and phase margins.",
+          "The assembly line relies on a central Programmable Logic Controller to coordinate machine timings."
+        ],
+        "reading_text": "Before commissioning an automated assembly cell, control engineers must carefully assess the overall network stability and specify all operating parameters. Mathematical models underlie the controller design, enabling the team to formulate realistic simulations and derive expected responses. During the diagnostic phase, engineers analyze a Bode plot to evaluate phase margins, ensuring that unforeseen impedance mismatches do not cause instability. Once these issues are resolved, the control algorithms are integrated into a central Programmable Logic Controller, which must maintain precise operations even when physical constraints limit available cycle times.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 38,
         "date": "2026-12-13",
@@ -1872,6 +1978,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-14",
+      "events": [
+        {
+          "year": "1911",
+          "title": "Roald Amundsen'in Güney Kutbu'na Ulaşması",
+          "detail": "Norveçli kâşif Roald Amundsen ve ekibi, 14 Aralık 1911 tarihinde Güney Kutbu'na başarıyla ulaşan ilk insanlar olmuştur. Britanyalı kâşif Robert Falcon Scott ile girilen keşif yarışını kazanan bu sefer, kutup araştırmaları ve coğrafi keşifler tarihi açısından dönüm noktası niteliğindedir."
+        },
+        {
+          "year": "1913",
+          "title": "Liman von Sanders Askerî Heyetinin İstanbul'a Varışı",
+          "detail": "Balkan Savaşları yenilgisinin ardından Osmanlı kara ordusunun yeniden yapılandırılması amacıyla görevlendirilen Tümgeneral Otto Liman von Sanders başkanlığındaki Alman Askerî Islahat Heyeti, 14 Aralık 1913'te İstanbul'a intikal etmiştir. Bu gelişme, Osmanlı-Alman askerî yakınlaşmasını kurumsallaştırmış ve İtilaf Devletleri ile diplomatik krizlere (Liman von Sanders Krizi) zemin hazırlamıştır."
+        },
+        {
+          "year": "1995",
+          "title": "Dayton Barış Antlaşması'nın Resmen İmzalanması",
+          "detail": "Bosna Savaşı'nı sona erdiren genel çerçeve anlaşması, ABD arabuluculuğunda Dayton'da parafe edilmesinin ardından Bosna-Hersek Cumhurbaşkanı Aliya İzzetbegoviç, Sırbistan Cumhurbaşkanı Slobodan Milošević ve Hırvatistan Cumhurbaşkanı Franjo Tuđman tarafından 14 Aralık 1995'te Paris'te resmen imzalanmıştır. Antlaşma, Bosna-Hersek'in sınır bütünlüğünü korurken iki entiteli bir yönetim yapısı teşkil etmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "events": [
         {
@@ -2233,6 +2359,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-14",
+      "title": "Günlük İMet Özeti",
+      "content": "14 Aralık 2026 itibarıyla İMet modülünde veri işleme hatları ve analitik metrik hesaplamaları nominal parametreler dahilinde tamamlanmıştır. Günlük veri akışında ortalama gecikme süresi 42 ms olarak ölçülmüş, veri bütünlüğü ve doğruluk oranı %99.98 seviyesinde gerçekleşmiştir. Kritik eşik değerlerinde herhangi bir anomali tespit edilmemiş olup, tahminleme ve analiz algoritmaları hedef başarım aralığında çalışmaktadır. Gece döngüsü için planlanan rutin veri senkronizasyonu ve indeks optimizasyonu görevleri kuyruğa alınmıştır."
+    },
     {
       "date": "2026-12-13",
       "title": "Günlük İMet Özeti",
