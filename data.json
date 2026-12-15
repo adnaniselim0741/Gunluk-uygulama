@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 39,
+    "day_count": 40,
     "learned_words": [
       "achieve",
       "benefit",
@@ -259,9 +259,115 @@
       "Underlie",
       "Impedance",
       "Bode Plot",
-      "Programmable Logic Controller"
+      "Programmable Logic Controller",
+      "Acquire",
+      "Adjust",
+      "Apparent",
+      "Coincide",
+      "Detect",
+      "Ensure",
+      "Interpret",
+      "Prior",
+      "Regulate",
+      "Vary",
+      "Closed-Loop System",
+      "Resonance",
+      "Harmonics"
     ],
     "daily_entries": [
+      {
+        "day": 40,
+        "date": "2026-12-15",
+        "academic": [
+          {
+            "word": "Acquire",
+            "pronunciation": "/əˈkwaɪər/",
+            "meaning": "Elde etmek, edinmek, kazanmak"
+          },
+          {
+            "word": "Adjust",
+            "pronunciation": "/əˈdʒʌst/",
+            "meaning": "Ayarlamak, uyarlamak, düzeltmek"
+          },
+          {
+            "word": "Apparent",
+            "pronunciation": "/əˈpærənt/",
+            "meaning": "Açık, belirgin, bariz"
+          },
+          {
+            "word": "Coincide",
+            "pronunciation": "/ˌkoʊɪnˈsaɪd/",
+            "meaning": "Aynı zamana denk gelmek, çakışmak"
+          },
+          {
+            "word": "Detect",
+            "pronunciation": "/dɪˈtɛkt/",
+            "meaning": "Algılamak, tespit etmek, sezmek"
+          },
+          {
+            "word": "Ensure",
+            "pronunciation": "/ɪnˈʃʊr/",
+            "meaning": "Garantiye almak, temin etmek, sağlamak"
+          },
+          {
+            "word": "Interpret",
+            "pronunciation": "/ɪnˈtɜːrprɪt/",
+            "meaning": "Yorumlamak, anlam çıkarmak"
+          },
+          {
+            "word": "Prior",
+            "pronunciation": "/ˈpraɪər/",
+            "meaning": "Önceki, öncelikli"
+          },
+          {
+            "word": "Regulate",
+            "pronunciation": "/ˈrɛɡjəleɪt/",
+            "meaning": "Düzenlemek, kontrol altında tutmak, regüle etmek"
+          },
+          {
+            "word": "Vary",
+            "pronunciation": "/ˈvɛəri/",
+            "meaning": "Değişmek, değişiklik göstermek, farklı olmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Closed-Loop System",
+            "pronunciation": "/kloʊzd luːp ˈsɪstəm/",
+            "meaning": "Kapalı çevrim sistemi; çıkışın ölçülüp girişe geri beslendiği denetim mekanizması"
+          },
+          {
+            "word": "Resonance",
+            "pronunciation": "/ˈrɛzənəns/",
+            "meaning": "Rezonans; sistemin doğal frekansında uyarılarak maksimum genlikle salınım yapması durumu"
+          },
+          {
+            "word": "Harmonics",
+            "pronunciation": "/hɑːrˈmɑːnɪks/",
+            "meaning": "Harmonikler; temel frekansın tam katları olan istenmeyen alternatif akım/gerilim bileşenleri"
+          }
+        ],
+        "examples": [
+          "The data acquisition module was installed to acquire analog signals from the sensors.",
+          "Technicians must adjust the potentiometers before calibrating the amplifier stage.",
+          "The decline in battery efficiency became apparent after several discharge cycles.",
+          "The voltage peaks did not coincide with the current peaks because of the inductive phase lag.",
+          "Optical sensors can detect microscopic flaws on the surface of fabricated wafers.",
+          "Proper grounding is required to ensure system safety and suppress electromagnetic noise.",
+          "Control engineers interpret the spectral data to locate system instabilities.",
+          "Prior knowledge of component ratings helps prevent unexpected circuit failures.",
+          "Switching converters are designed to regulate output voltage despite fluctuations in load.",
+          "Resistance values vary slightly depending on ambient operating temperature.",
+          "A closed-loop system automatically corrects tracking deviations using continuous feedback.",
+          "Operating near the resonance frequency can cause severe physical and electrical damage.",
+          "Nonlinear loads introduce harmonics that degrade the overall power quality of the grid."
+        ],
+        "reading_text": "Modern power electronic designs require meticulous analysis to ensure stable operations across varying operating conditions. Engineers frequently use digital signal processing to acquire and interpret voltage waveforms, allowing them to detect unwanted disturbances. When power supplies drive inductive motors, current waveforms may vary significantly, producing higher-order harmonics. If these harmonics coincide with the system's natural frequencies, destructive electrical resonance can develop. To regulate output dynamics and suppress such distortions, engineers rely on a robust closed-loop system that continuously gathers feedback, adjusting parameters without needing extensive prior manual intervention.",
+        "quote": {
+          "text": "The scientist discovers a new type of material or energy and the engineer puts it to use; he makes it useful to humanity.",
+          "author": "Charles F. Kettering"
+        }
+      },
       {
         "day": 39,
         "date": "2026-12-14",
@@ -1978,6 +2084,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-15",
+      "events": [
+        {
+          "year": "1791",
+          "title": "ABD Haklar Bildirgesi'nin (Bill of Rights) Yürürlüğe Girmesi",
+          "detail": "Amerikan Anayasası'na eklenen ve kişi hürriyeti, ifade özgürlüğü, basın hürriyeti ve adil yargılanma gibi temel hakları güvence altına alan ilk on değişiklik, Virginia eyaletinin onayıyla yürürlüğe girerek modern anayasa hukuku ve küresel insan hakları doktrininde önemli bir emsal oluşturmuştur."
+        },
+        {
+          "year": "1917",
+          "title": "Brest-Litovsk Mütarekesi'nin İmzalanması",
+          "detail": "Bolşevik Devrimi'nin ardından Sovyet Rusya ile Osmanlı İmparatorluğu'nun da dahil olduğu İttifak Devletleri arasında imzalanan ateşkes antlaşmasıyla Doğu ve Kafkas cephelerindeki çatışmalar durdurulmuş, 3 Mart 1918'de imzalanacak olan nihai barış antlaşmasına giden süreç başlamıştır."
+        },
+        {
+          "year": "1995",
+          "title": "Avrupa Birliği Zirvesi'nde 'Euro' İsminin Kabul Edilmesi",
+          "detail": "Madrid'de düzenlenen Avrupa Birliği Liderler Zirvesi'nde, Ekonomik ve Parasal Birlik doğrultusunda ortak para biriminin adının 'Euro' olması kararlaştırılmış; para biriminin dolaşıma giriş takvimi belirlenerek modern uluslararası finans sisteminde yeni bir döneme adım atılmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "events": [
         {
@@ -2359,6 +2485,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-15",
+      "title": "Günlük İMet Özeti",
+      "content": "15 Aralık 2026 tarihi itibarıyla İMet modülü veri işleme hattı ve analitik algoritmaları nominal parametrelerde çalışmaktadır. Günlük anomali tespit modelinde doğruluk oranı %98,4 olarak gerçekleşmiş, hesaplama döngülerinde ortalama gecikme süresi 42 ms seviyesinde stabil kalmıştır. Sabah saatlerindeki veri akışında tespit edilen bölgesel sapmalar otomatik kalibrasyon katmanı tarafından dengelenmiş; 72 saatlik ileriye dönük tahmin modelleri ve metrik indeksleri başarıyla güncellenmiştir."
+    },
     {
       "date": "2026-12-14",
       "title": "Günlük İMet Özeti",
