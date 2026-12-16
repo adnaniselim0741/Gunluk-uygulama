@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 40,
+    "day_count": 41,
     "learned_words": [
       "achieve",
       "benefit",
@@ -272,9 +272,115 @@
       "Vary",
       "Closed-Loop System",
       "Resonance",
-      "Harmonics"
+      "Harmonics",
+      "Aggregate",
+      "Allocate",
+      "Compile",
+      "Conclude",
+      "Conduct",
+      "Demonstrate",
+      "Exceed",
+      "Facilitate",
+      "Highlight",
+      "Implement",
+      "Capacitance",
+      "Actuator",
+      "Transfer Function"
     ],
     "daily_entries": [
+      {
+        "day": 41,
+        "date": "2026-12-16",
+        "academic": [
+          {
+            "word": "Aggregate",
+            "pronunciation": "/ˈæɡ.rɪ.ɡeɪt/",
+            "meaning": "Toplamak, bir araya getirmek; küme, toplam"
+          },
+          {
+            "word": "Allocate",
+            "pronunciation": "/ˈæl.ə.keɪt/",
+            "meaning": "Tahsis etmek, paylaştırmak, ayırmak"
+          },
+          {
+            "word": "Compile",
+            "pronunciation": "/kəmˈpaɪl/",
+            "meaning": "Derlemek, bir araya getirip düzenlemek"
+          },
+          {
+            "word": "Conclude",
+            "pronunciation": "/kənˈkluːd/",
+            "meaning": "Sonuçlandırmak, karara varmak"
+          },
+          {
+            "word": "Conduct",
+            "pronunciation": "/kənˈdʌkt/",
+            "meaning": "Yürütmek, idare etmek; (elektrik/ısı) iletmek"
+          },
+          {
+            "word": "Demonstrate",
+            "pronunciation": "/ˈdem.ən.streɪt/",
+            "meaning": "Göstermek, kanıtlamak, sergilemek"
+          },
+          {
+            "word": "Exceed",
+            "pronunciation": "/ɪkˈsiːd/",
+            "meaning": "Aşmak, sınırını geçmek"
+          },
+          {
+            "word": "Facilitate",
+            "pronunciation": "/fəˈsɪl.ɪ.teɪt/",
+            "meaning": "Kolaylaştırmak, olanak sağlamak"
+          },
+          {
+            "word": "Highlight",
+            "pronunciation": "/ˈhaɪ.laɪt/",
+            "meaning": "Vurgulamak, dikkat çekmek"
+          },
+          {
+            "word": "Implement",
+            "pronunciation": "/ˈɪm.plɪ.ment/",
+            "meaning": "Uygulamak, yürürlüğe koymak, hayata geçirmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "Kapasitans, sığa (bir sistemin elektrik yükü depolama kapasitesi)"
+          },
+          {
+            "word": "Actuator",
+            "pronunciation": "/ˈæk.tʃu.eɪ.tər/",
+            "meaning": "Eyleyici, aktüatör (kontrol sinyalini mekanik harekete dönüştüren mekanizma)"
+          },
+          {
+            "word": "Transfer Function",
+            "pronunciation": "/ˈtræns.fɜːr ˈfʌŋk.ʃən/",
+            "meaning": "Transfer fonksiyonu (doğrusal bir sistemin çıkışının girişine olan Laplace oranı)"
+          }
+        ],
+        "examples": [
+          "The software will aggregate sensor readings to calculate the average temperature.",
+          "Engineers must allocate sufficient processing power to the safety-critical routines.",
+          "The compiler needs to compile the source code before running it on the embedded board.",
+          "Researchers conclude that the circuit design is stable under standard working conditions.",
+          "Copper wires conduct electricity with remarkably low resistive losses.",
+          "Experimental tests demonstrate the superiority of modern digital filters over analog counterparts.",
+          "Operating current must not exceed the rated thermal limit of the semiconductor switch.",
+          "Advanced communication buses facilitate seamless data exchange between industrial nodes.",
+          "The simulation results highlight the risk of unexpected phase shifts in higher frequencies.",
+          "We plan to implement a state-space control algorithm in the next firmware release.",
+          "Parasitic capacitance between traces can cause signal degradation at ultra-high frequencies.",
+          "An electric actuator converts voltage pulses into precise angular displacement of the valve.",
+          "The transfer function of the plant simplifies the design of classical feedback compensators."
+        ],
+        "reading_text": "To modernize the automated assembly line, the development team decided to implement a predictive control strategy. First, they used high-speed data loggers to aggregate real-time metrics and compile performance logs over several operating cycles. During the experiments, technicians had to conduct tests across various load levels to ensure current spikes would not exceed rated safety parameters. The mathematical model derived from these tests produced an accurate transfer function of the robotic drive. This mathematical representation helped highlight hidden resonance peaks and allowed engineers to allocate computational tasks efficiently across the network. Ultimately, integrating a fast pneumatic actuator along with careful compensation for stray capacitance served to facilitate smooth robotic operations, enabling the team to conclude that modern control algorithms dramatically improve cycle precision.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 40,
         "date": "2026-12-15",
@@ -2084,6 +2190,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-16",
+      "events": [
+        {
+          "year": "1773",
+          "title": "Boston Çay Partisi (Boston Tea Party)",
+          "detail": "Büyük Britanya Parlamentosu'nun Çay Yasası'na ve temsilsiz vergilendirmeye tepki gösteren 'Özgürlük Çocukları' (Sons of Liberty) adlı grup, Amerikan yerlisi kılığına girerek Boston Limanı'ndaki Doğu Hindistan Şirketi gemilerinde bulunan 342 sandık çayı denize dökmüştür. Bu protesto eylemi, Amerikan Devrimi ve Bağımsızlık Savaşı'na giden süreci doğrudan hızlandırmıştır."
+        },
+        {
+          "year": "1912",
+          "title": "İmroz Deniz Muharebesi (Elli Muharebesi)",
+          "detail": "Birinci Balkan Savaşı sırasında Osmanlı Donanması ile Yunan Kraliyet Donanması arasında Çanakkale Boğazı açıklarında meydana gelmiştir. Yunan filosunun taktiksel üstünlüğüyle sonuçlanan bu çatışma, Osmanlı İmparatorluğu'nun Ege Denizi'ndeki kontrol imkanını zayıflatmış ve Ege adalarının elden çıkmasında kritik bir askeri dönüm noktası oluşturmuştur."
+        },
+        {
+          "year": "1944",
+          "title": "Ardenler Taarruzu'nun Başlaması",
+          "detail": "İkinci Dünya Savaşı'nın Batı Cephesi'nde Nazi Almanyası, Müttefik hatlarını yararak Anvers Limanı'nı geri almayı hedefleyen son büyük stratejik karşı taarruzunu başlatmıştır. Şiddetli kış koşullarında gerçekleşen ve nihayetinde Müttefiklerce püskürtülen operasyon, Almanya'nın son operasyonel insan gücü ve lojistik rezervlerini tüketmesine yol açmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-15",
       "events": [
         {
@@ -2485,6 +2611,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-16",
+      "title": "Günlük İMet Özeti",
+      "content": "16 Aralık 2026 tarihi itibarıyla İMet modülünde kış rejimi veri entegrasyonları ve yüksek çözünürlüklü tahmin modelleri (NWP) güncellenmiştir. Gece ve sabah saatlerinde Marmara ile İç Anadolu genelinde görülen yoğun radyasyon sisi ve yer seviyesi sıcaklık terselmesi (enversiyon) operasyonel tahmin modelinde %94 doğrulukla simüle edilmiştir. Radar ve AWS (Otomatik Meteoroloji İstasyonu) veri besleme gecikmeleri 1,2 saniye ortalamasında kalarak SLA sınırları içinde seyretmiştir. Doğu Anadolu ve kırsal hatlar için kritik don/buzlanma risk haritaları oluşturularak ilgili lojistik ve operasyonel modüllere dinamik uyarı olarak iletilmiştir. Sistem genelinde veri akışı stabil olup herhangi bir anomali tespit edilmemiştir."
+    },
     {
       "date": "2026-12-15",
       "title": "Günlük İMet Özeti",
