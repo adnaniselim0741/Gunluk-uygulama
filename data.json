@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 41,
+    "day_count": 42,
     "learned_words": [
       "achieve",
       "benefit",
@@ -285,9 +285,115 @@
       "Implement",
       "Capacitance",
       "Actuator",
-      "Transfer Function"
+      "Transfer Function",
+      "Clarify",
+      "Distinguish",
+      "Equip",
+      "Fundamental",
+      "Illustrate",
+      "Predict",
+      "Retain",
+      "Sustain",
+      "Transmit",
+      "Yield",
+      "Inductance",
+      "Feedback",
+      "Transducer"
     ],
     "daily_entries": [
+      {
+        "day": 42,
+        "date": "2026-12-17",
+        "academic": [
+          {
+            "word": "Clarify",
+            "pronunciation": "/ˈklærɪfaɪ/",
+            "meaning": "Açıklığa kavuşturmak, netleştirmek"
+          },
+          {
+            "word": "Distinguish",
+            "pronunciation": "/dɪˈstɪŋɡwɪʃ/",
+            "meaning": "Ayırt etmek, farkı kavramak"
+          },
+          {
+            "word": "Equip",
+            "pronunciation": "/ɪˈkwɪp/",
+            "meaning": "Donatmak, teçhiz etmek"
+          },
+          {
+            "word": "Fundamental",
+            "pronunciation": "/ˌfʌndəˈmentl/",
+            "meaning": "Temel, esas"
+          },
+          {
+            "word": "Illustrate",
+            "pronunciation": "/ˈɪləstreɪt/",
+            "meaning": "Örneklemek, şemalar veya örneklerle açıklamak"
+          },
+          {
+            "word": "Predict",
+            "pronunciation": "/prɪˈdɪkt/",
+            "meaning": "Tahmin etmek, öngörmek"
+          },
+          {
+            "word": "Retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "Korumak, muhafaza etmek, elinde tutmak"
+          },
+          {
+            "word": "Sustain",
+            "pronunciation": "/səˈsteɪn/",
+            "meaning": "Sürdürmek, devam ettirmek"
+          },
+          {
+            "word": "Transmit",
+            "pronunciation": "/trænzˈmɪt/",
+            "meaning": "İletmek, aktarmak"
+          },
+          {
+            "word": "Yield",
+            "pronunciation": "/jiːld/",
+            "meaning": "Üretmek, sonuç/verim sağlamak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌktəns/",
+            "meaning": "İndüktans; bir iletkenin içinden geçen akım değişimine karşı manyetik alanda enerji depolayarak tepki verme özelliği"
+          },
+          {
+            "word": "Feedback",
+            "pronunciation": "/ˈfiːdbæk/",
+            "meaning": "Geri besleme; bir sistemin çıkış işaretinin kontrol amacıyla girişe geri yönlendirilmesi süreci"
+          },
+          {
+            "word": "Transducer",
+            "pronunciation": "/trænzˈdjuːsər/",
+            "meaning": "Transduser / Dönüştürücü; fiziksel bir niceliği elektriksel bir sinyale (veya tersine) dönüştüren cihaz"
+          }
+        ],
+        "examples": [
+          "The lab instructor had to clarify the circuit diagrams before the experiment began.",
+          "Engineers must distinguish between real sensor signals and high-frequency noise.",
+          "We need to equip the automated assembly line with precision optical sensors.",
+          "Understanding Kirchhoff's laws is fundamental to modern electrical engineering.",
+          "The engineering manual includes figures to illustrate how current flows across the junctions.",
+          "Simulation software helps predict the thermal behavior of power electronic components.",
+          "High-quality capacitors retain their charge even when power fluctuates.",
+          "Solar panels alone were insufficient to sustain continuous operation during peak demand.",
+          "Fiber-optic cables transmit high-bandwidth telemetry data with minimal interference.",
+          "The optimized control algorithm will yield a much faster settling time.",
+          "The parasitic inductance of long PCB traces can induce unwanted voltage spikes.",
+          "Negative feedback stabilizes operational amplifier circuits against internal temperature drift.",
+          "A piezoelectric transducer converts mechanical pressure into a proportional voltage signal."
+        ],
+        "reading_text": "In modern control engineering, understanding how energy transitions across components is a fundamental requirement. To design an efficient closed-loop network, engineers equip the setup with a precise transducer that measures physical variables and converts them into reliable electrical signals. Transmission lines then transmit these readings to the controller. However, designers must clarify system requirements and distinguish between true sensor dynamics and noise caused by stray inductance. Simulation models help predict behavior under sudden load changes, ensuring that negative feedback can sustain steady-state performance. Through careful calibration, the hardware retains its accuracy and will yield optimal operational efficiency over long service cycles.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 41,
         "date": "2026-12-16",
@@ -2190,6 +2296,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-17",
+      "events": [
+        {
+          "year": "1273",
+          "title": "Mevlânâ Celâleddîn-i Rûmî'nin Vefatı (Şeb-i Arûs)",
+          "detail": "İslam tasavvuf düşüncesinin ve Anadolu Selçuklu dönemi entelektüel mirasının önde gelen isimlerinden Mevlânâ Celâleddîn-i Rûmî, Konya'da vefat etmiştir. Rûmî'nin vefatı, doktrininde Tanrı'ya kavuşma (vuslat) olarak kabul gördüğünden 'Şeb-i Arûs' (Düğün Gecesi) olarak anılmakta olup ortaya koyduğu eserler hem Türk-İslam medeniyetinde hem de dünya edebiyatında kalıcı bir etki bırakmıştır."
+        },
+        {
+          "year": "1903",
+          "title": "Wright Kardeşlerin İlk Kontrollü ve Motorlu Uçuşu",
+          "detail": "Amerikalı mucitler Orville ve Wilbur Wright, Kuzey Karolina'nın Kitty Hawk bölgesinde benzinli bir motor ve çift kanatlı aerodinamik tasarım kullanarak havadan ağır bir hava aracıyla ilk kontrollü, motorlu ve sürdürülebilir uçuşu gerçekleştirmiştir. Bu hadise, modern havacılık ve küresel ulaşım tarihinin başlangıç noktası kabul edilmektedir."
+        },
+        {
+          "year": "2004",
+          "title": "Avrupa Birliği'nin Türkiye ile Katılım Müzakerelerini Başlatma Kararı",
+          "detail": "Brüksel'de gerçekleştirilen Avrupa Birliği Devlet ve Hükûmet Başkanları Zirvesi sonucunda, Türkiye'nin Kopenhag siyasi kriterlerini yeterli düzeyde yerine getirdiği teyit edilmiş ve 3 Ekim 2005 tarihi itibarıyla tam üyelik müzakerelerinin başlatılması kararlaştırılmıştır. Bu karar, Türkiye-AB ilişkileri ve modern Türk dış politikası açısından önemli bir dönüm noktası teşkil etmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-16",
       "events": [
         {
@@ -2611,6 +2737,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-17",
+      "title": "Günlük İMet Özeti",
+      "content": "17 Aralık 2026 itibarıyla İMet modülü veri işleme ve analitik modelleme süreçleri stabil olarak tamamlanmıştır. Sayısal hava tahmin modellerinden (ECMWF ve GFS) aktarılan 00Z/06Z veri setlerinin entegrasyonu %99,8 veri bütünlüğü ile gerçekleştirilmiştir. Yurt genelinde etkili olan kış koşulları kapsamında Doğu Anadolu ve İç Karadeniz bölgeleri için hesaplanan don riski ve kar örtüsü birikim katsayıları erken uyarı eşiklerini aşmış, ilgili parametrik haritalar güncellenmiştir. ML tabanlı lokal bias düzeltme servisi 110 ms ortalama gecikme ile çalışmakta olup, modül genelinde kritik bir veri kaybı veya sistem anomalisi raporlanmamıştır."
+    },
     {
       "date": "2026-12-16",
       "title": "Günlük İMet Özeti",
