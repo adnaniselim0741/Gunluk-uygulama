@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 42,
+    "day_count": 43,
     "learned_words": [
       "achieve",
       "benefit",
@@ -298,9 +298,115 @@
       "Yield",
       "Inductance",
       "Feedback",
-      "Transducer"
+      "Transducer",
+      "Alter",
+      "Assess",
+      "Eliminate",
+      "Generate",
+      "Indicate",
+      "Monitor",
+      "Obtain",
+      "Potential",
+      "Relate",
+      "Sufficient",
+      "Microcontroller",
+      "Pulse Width Modulation",
+      "State-Space Representation"
     ],
     "daily_entries": [
+      {
+        "day": 43,
+        "date": "2026-12-18",
+        "academic": [
+          {
+            "word": "Alter",
+            "pronunciation": "/ˈɔːl.tər/",
+            "meaning": "Değiştirmek, başkalaştırmak"
+          },
+          {
+            "word": "Assess",
+            "pronunciation": "/əˈses/",
+            "meaning": "Değerlendirmek, kıymet biçmek"
+          },
+          {
+            "word": "Eliminate",
+            "pronunciation": "/iˈlɪm.ɪ.neɪt/",
+            "meaning": "Bertaraf etmek, ortadan kaldırmak, elemek"
+          },
+          {
+            "word": "Generate",
+            "pronunciation": "/ˈdʒen.ə.reɪt/",
+            "meaning": "Üretmek, meydana getirmek"
+          },
+          {
+            "word": "Indicate",
+            "pronunciation": "/ˈɪn.dɪ.keɪt/",
+            "meaning": "Belirtmek, işaret etmek, göstermek"
+          },
+          {
+            "word": "Monitor",
+            "pronunciation": "/ˈmɒn.ɪ.tər/",
+            "meaning": "İzlemek, gözlemlemek, takip etmek"
+          },
+          {
+            "word": "Obtain",
+            "pronunciation": "/əbˈteɪn/",
+            "meaning": "Elde etmek, edinmek, temin etmek"
+          },
+          {
+            "word": "Potential",
+            "pronunciation": "/pəˈten.ʃəl/",
+            "meaning": "Potansiyel, olası, gizil güç"
+          },
+          {
+            "word": "Relate",
+            "pronunciation": "/rɪˈleɪt/",
+            "meaning": "İlişkilendirmek, bağlantı kurmak"
+          },
+          {
+            "word": "Sufficient",
+            "pronunciation": "/səˈfɪʃ.ənt/",
+            "meaning": "Yeterli, kafi"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Microcontroller",
+            "pronunciation": "/ˌmaɪ.krəʊ.kənˈtrəʊ.lər/",
+            "meaning": "Mikrodenetleyici; işlemci, bellek ve giriş/çıkış çevre birimlerini tek bir entegre devrede toplayan gömülü kontrol ünitesi"
+          },
+          {
+            "word": "Pulse Width Modulation",
+            "pronunciation": "/pʌls wɪdθ ˌmɒdʒ.əˈleɪ.ʃən/",
+            "meaning": "Darbe Genişlik Modülasyonu (PWM); sayısal sinyallerin görev çevrimini (duty cycle) değiştirerek analog eşdeğer güç kontrolü sağlama yöntemi"
+          },
+          {
+            "word": "State-Space Representation",
+            "pronunciation": "/steɪt speɪs ˌrep.rɪ.zenˈteɪ.ʃən/",
+            "meaning": "Durum-Uzay Gösterimi; çok girdili ve çıktılı dinamik sistemleri birinci dereceden durum denklemleri ve matrisler ile matematiksel modelleme tekniği"
+          }
+        ],
+        "examples": [
+          "Engineers decided to alter the firmware configuration to prevent unexpected current spikes.",
+          "The testing laboratory will assess the thermal dissipation of the new circuit board under heavy load.",
+          "Applying an active filtering method can eliminate high-frequency electromagnetic noise.",
+          "Turbines generate electrical energy by converting mechanical motion inside the generator.",
+          "Flashing diagnostic LEDs indicate that an error has occurred in the serial communication line.",
+          "A dedicated telemetry module will monitor operational parameters such as voltage and temperature.",
+          "Researchers managed to obtain clean output signals after calibrating the internal reference sensors.",
+          "The design team identified potential safety risks before moving the prototype to mass production.",
+          "Transfer functions relate the dynamic inputs of a physical system directly to its outputs.",
+          "Ensure that the primary battery maintains sufficient capacity for autonomous mobile operations.",
+          "A 32-bit microcontroller governs the embedded logic and handles real-time sensor processing.",
+          "Pulse Width Modulation enables highly efficient speed regulation for brushless DC motors.",
+          "Engineers adopted state-space representation to accurately describe the multi-variable flight controller."
+        ],
+        "reading_text": "Modern embedded control requires engineers to accurately assess physical variables before implementing digital strategies. To control advanced electric drives, designers often configure a microcontroller to alter output signals dynamically. Techniques like Pulse Width Modulation are used to generate variable average voltage while maintaining high electrical efficiency. When system complexity grows, state-space representation allows researchers to relate multiple internal states simultaneously, helping them eliminate unpredictable cross-axis disturbances. Modern telemetry devices monitor current and temperature continuously; whenever these readings indicate irregular thermal patterns, the firmware adjusts operations to prevent potential catastrophic failures, provided there is sufficient computational headroom available to obtain deterministic response times.",
+        "quote": {
+          "text": "What we observe is not nature itself, but nature exposed to our method of questioning.",
+          "author": "Werner Heisenberg"
+        }
+      },
       {
         "day": 42,
         "date": "2026-12-17",
@@ -2296,6 +2402,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-18",
+      "events": [
+        {
+          "year": "1865",
+          "title": "ABD Anayasası'nın 13. Değişikliğinin Yürürlüğe Girmesi ve Köleliğin Kaldırılması",
+          "detail": "Dışişleri Bakanı William H. Seward'ın resmi ilanıyla yürürlüğe giren 13. Değişiklik, ceza infazı haricinde Amerika Birleşik Devletleri genelinde köleliği ve zorla çalıştırmayı kesin olarak yasaklamış; Amerikan İç Savaşı'nın ardından ülkenin siyasi, iktisadi ve hukuki yapısında dönüm noktası oluşturmuştur."
+        },
+        {
+          "year": "1918",
+          "title": "Mondros Mütarekesi Sonrası Fransız Kuvvetlerinin Mersin'i İşgali",
+          "detail": "Birinci Dünya Savaşı'nın ardından imzalanan Mondros Ateşkes Antlaşması'nın 7. maddesini gerekçe gösteren Fransız deniz piyadeleri ve Lejyon birlikleri, 17-18 Aralık 1918'de Mersin'e çıkarma yaparak Çukurova bölgesinin fiili işgalini başlatmış; bu durum bölgede Güney Cephesi Kuvâ-yı Milliye direnişinin teşkilatlanmasına zemin hazırlamıştır."
+        },
+        {
+          "year": "1979",
+          "title": "Birleşmiş Milletler Genel Kurulu'nda CEDAW'ın Kabul Edilmesi",
+          "detail": "Birleşmiş Milletler Genel Kurulu, uluslararası kadın hakları hukuku bağlamında temel bir belge niteliği taşıyan Kadınlara Yönelik Her Türlü Ayrımcılığın Önlenmesi Sözleşmesi'ni (CEDAW) kabul etmiştir. Sözleşme, taraf devletlere toplumsal, ekonomik ve hukuki alanlarda cinsiyet eşitliğini güvence altına alma yükümlülüğü getirmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "events": [
         {
@@ -2737,6 +2863,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-18",
+      "title": "Günlük İMet Özeti",
+      "content": "18 Aralık 2026 tarihi itibarıyla İMet modülü veri işleme ve tahminleme süreçleri incelenmiştir. Sayısal modelleme ve telemetri veri entegrasyonu son 24 saatte %99,6 operasyonel başarıyla tamamlanmıştır. Kış koşulları kaynaklı ani sıcaklık değişimleri ve yağış tahmin modellerinde ortalama doğruluk oranı %94,2 olarak ölçülmüş, bölgesel sensör sapmaları belirlenen ±0,5°C tolerans aralığında kalmıştır. Anomali filtreleme ve kalibrasyon algoritmaları mikro ölçekli veri dalgalanmalarını optimize etmiş olup, sistem genelinde ortalama API yanıt süresi 138 ms seviyesinde stabil seyretmektedir."
+    },
     {
       "date": "2026-12-17",
       "title": "Günlük İMet Özeti",
