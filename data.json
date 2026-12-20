@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 44,
+    "day_count": 45,
     "learned_words": [
       "achieve",
       "benefit",
@@ -324,9 +324,115 @@
       "Maintain",
       "Impedance",
       "Programmable Logic Controller",
-      "Bode Plot"
+      "Bode Plot",
+      "Anticipate",
+      "Derive",
+      "Examine",
+      "Formulate",
+      "Interpret",
+      "Modify",
+      "Perceive",
+      "Resolve",
+      "Specify",
+      "Validate",
+      "Semiconductor",
+      "Root Locus",
+      "Hysteresis"
     ],
     "daily_entries": [
+      {
+        "day": 45,
+        "date": "2026-12-20",
+        "academic": [
+          {
+            "word": "Anticipate",
+            "pronunciation": "/ænˈtɪs.ɪ.peɪt/",
+            "meaning": "Beklemek, öngörmek"
+          },
+          {
+            "word": "Derive",
+            "pronunciation": "/dɪˈraɪv/",
+            "meaning": "Türetmek, kaynaklanmak, elde etmek"
+          },
+          {
+            "word": "Examine",
+            "pronunciation": "/ɪɡˈzæm.ɪn/",
+            "meaning": "İncelemek, tetkik etmek"
+          },
+          {
+            "word": "Formulate",
+            "pronunciation": "/ˈfɔːr.mjə.leɪt/",
+            "meaning": "Formüle etmek, sistemli biçimde ifade etmek"
+          },
+          {
+            "word": "Interpret",
+            "pronunciation": "/ɪnˈtɜːr.prɪt/",
+            "meaning": "Yorumlamak, anlam çıkarmak"
+          },
+          {
+            "word": "Modify",
+            "pronunciation": "/ˈmɒd.ɪ.faɪ/",
+            "meaning": "Değiştirmek, üzerinde değişiklik yapmak"
+          },
+          {
+            "word": "Perceive",
+            "pronunciation": "/pəˈsiːv/",
+            "meaning": "Algılamak, kavramak"
+          },
+          {
+            "word": "Resolve",
+            "pronunciation": "/rɪˈzɒlv/",
+            "meaning": "Çözmek, karara bağlamak"
+          },
+          {
+            "word": "Specify",
+            "pronunciation": "/ˈspes.ɪ.faɪ/",
+            "meaning": "Açıkça belirtmek, belirlemek"
+          },
+          {
+            "word": "Validate",
+            "pronunciation": "/ˈvæl.ɪ.deɪt/",
+            "meaning": "Doğrulamak, geçerli kılmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Semiconductor",
+            "pronunciation": "/ˌsem.i.kənˈdʌk.tər/",
+            "meaning": "Yarı iletken (iletkenliği iletken ile yalıtkan arasında olan madde)"
+          },
+          {
+            "word": "Root Locus",
+            "pronunciation": "/ruːt ˈloʊ.kəs/",
+            "meaning": "Köklerin yer eğrisi (sistem kazancı değiştikçe kapalı çevrim kutuplarının hareketini gösteren grafik)"
+          },
+          {
+            "word": "Hysteresis",
+            "pronunciation": "/ˌhɪs.təˈriː.sɪs/",
+            "meaning": "Histerezis (bir sistemin çıktısının yalnızca mevcut girdiye değil, geçmiş durumuna da bağlı olması durumu)"
+          }
+        ],
+        "examples": [
+          "Engineers must anticipate rapid current fluctuations in high-speed circuits.",
+          "The mathematical model was derived from fundamental physical laws.",
+          "The researcher had to examine the semiconductor under extreme temperature conditions.",
+          "We need to formulate a new control strategy to reduce transient errors.",
+          "Specialists interpret the root locus plot to assess stability margins.",
+          "The team decided to modify the compensation circuit to eliminate undesirable noise.",
+          "Sensors perceive subtle mechanical changes before major system failures happen.",
+          "The design team took immediate action to resolve the overheating problem.",
+          "The standard does not clearly specify the acceptable levels of electromagnetic emissions.",
+          "Laboratory trials helped validate the theoretical calculations.",
+          "Modern electronics relies entirely on silicon-based semiconductor devices.",
+          "Analyzing the root locus trajectory helps determine optimal feedback gain.",
+          "Magnetic hysteresis causes power dissipation in the transformer core."
+        ],
+        "reading_text": "When developing precision analog and digital hardware, control engineers must carefully anticipate non-linear behaviors such as hysteresis in magnetic cores and switching devices. To resolve these challenges, researchers derive mathematical equations directly from physical laws and formulate compensators to modify dynamic responses. Before production, they examine every semiconductor component, specify tight operating tolerances, and perceive any shift in operational stability. By using the root locus technique, engineers can accurately interpret closed-loop pole movements as system gain varies, and finally run rigorous laboratory tests to validate whether the design complies with target standards.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 44,
         "date": "2026-12-19",
@@ -2508,6 +2614,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-20",
+      "events": [
+        {
+          "year": "1881",
+          "title": "Muharrem Kararnamesi ve Düyûn-ı Umûmiye İdaresinin Kurulması",
+          "detail": "Osmanlı İmparatorluğu'nun dış borç ödemelerini yapılandırmak amacıyla yayımlanan Muharrem Kararnamesi ile alacaklı Avrupalı devletlerin temsilcilerinden oluşan Düyûn-ı Umûmiye İdaresi kurulmuştur. Bu gelişme, imparatorluğun belirli vergi ve gelir kalemlerinin doğrudan yabancı denetimine geçmesine yol açarak Osmanlı mali egemenliğini sınırlandırmıştır."
+        },
+        {
+          "year": "1915",
+          "title": "Çanakkale Cephesi'nde Anafartalar ve Arıburnu'nun Tahliyesi",
+          "detail": "I. Dünya Savaşı Çanakkale Cephesi'nde, Osmanlı savunmasını kıramayan İtilaf Devletleri kuvvetleri, gizli bir operasyonla Arıburnu ve Anafartalar hatlarından tahliyelerini tamamlamıştır. Bu geri çekilme, Gelibolu Kara Harekâtı'nın Osmanlı zaferiyle sonuçlanmasının fiilî başlangıcı kabul edilir."
+        },
+        {
+          "year": "1999",
+          "title": "Makao'nun Egemenliğinin Çin Halk Cumhuriyeti'ne Devri",
+          "detail": "Portekiz'in 442 yıllık idaresinin ardından Makao, Çin Halk Cumhuriyeti egemenliğine resmen devredilmiştir. 'Tek ülke, iki sistem' prensibiyle Özel İdari Bölge statüsü kazanan bu transfer, Avrupa devletlerinin Asya kıtasındaki son sömürge varlığının sona ermesini temsil etmesi bakımından modern diplomasi tarihinin önemli dönüm noktalarındandır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "events": [
         {
@@ -2989,6 +3115,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-20",
+      "title": "Günlük İMet Özeti",
+      "content": "20 Aralık 2026 tarihi itibarıyla İMet modülü veri işleme ve analitik kestirim döngüleri nominal parametrelerde tamamlanmıştır. Kış şartları doğrultusunda yüksek enlem ve dağlık bölgelere yönelik mikro-kestirim modelleri ile Sayısal Hava Tahmini (NWP) simülasyonları güncellenmiştir. Radar ve uydu telemetrisi entegrasyonunda veri kaybı gözlenmemiş olup, tahmin doğrulamalarında korelasyon katsayısı %94,6 seviyesinde seyretmektedir. Operasyonel risk oluşturabilecek kritik ani meteorolojik anomali tespit edilmemiştir."
+    },
     {
       "date": "2026-12-19",
       "title": "Günlük İMet Özeti",
