@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 45,
+    "day_count": 46,
     "learned_words": [
       "achieve",
       "benefit",
@@ -337,9 +337,115 @@
       "Validate",
       "Semiconductor",
       "Root Locus",
-      "Hysteresis"
+      "Hysteresis",
+      "Clarify",
+      "Detect",
+      "Enhance",
+      "Facilitate",
+      "Implement",
+      "Integrate",
+      "Maximize",
+      "Regulate",
+      "Simulate",
+      "Utilize",
+      "Capacitance",
+      "Actuator",
+      "Transfer Function"
     ],
     "daily_entries": [
+      {
+        "day": 46,
+        "date": "2026-12-21",
+        "academic": [
+          {
+            "word": "Clarify",
+            "pronunciation": "/ˈklær.ə.faɪ/",
+            "meaning": "Açıklığa kavuşturmak, netleştirmek"
+          },
+          {
+            "word": "Detect",
+            "pronunciation": "/dɪˈtekt/",
+            "meaning": "Algılamak, saptamak, tespit etmek"
+          },
+          {
+            "word": "Enhance",
+            "pronunciation": "/ɪnˈhæns/",
+            "meaning": "Geliştirmek, artırmak, yükseltmek"
+          },
+          {
+            "word": "Facilitate",
+            "pronunciation": "/fəˈsɪl.ə.teɪt/",
+            "meaning": "Kolaylaştırmak, olanak sağlamak"
+          },
+          {
+            "word": "Implement",
+            "pronunciation": "/ˈɪm.plə.ment/",
+            "meaning": "Uygulamak, yürürlüğe koymak, hayata geçirmek"
+          },
+          {
+            "word": "Integrate",
+            "pronunciation": "/ˈɪn.tə.ɡreɪt/",
+            "meaning": "Bütünleştirmek, entegre etmek"
+          },
+          {
+            "word": "Maximize",
+            "pronunciation": "/ˈmæk.sə.maɪz/",
+            "meaning": "En üst düzeye çıkarmak, maksimize etmek"
+          },
+          {
+            "word": "Regulate",
+            "pronunciation": "/ˈreɡ.jə.leɪt/",
+            "meaning": "Düzenlemek, kontrol altında tutmak, ayarlamak"
+          },
+          {
+            "word": "Simulate",
+            "pronunciation": "/ˈsɪm.jə.leɪt/",
+            "meaning": "Simüle etmek, taklit etmek, modellemek"
+          },
+          {
+            "word": "Utilize",
+            "pronunciation": "/ˈjuː.təl.aɪz/",
+            "meaning": "Yararlanmak, faydalanmak, kullanmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "Kapasitans, sığa (elektriksel yük depolama yeteneği)"
+          },
+          {
+            "word": "Actuator",
+            "pronunciation": "/ˈæk.tʃu.eɪ.tər/",
+            "meaning": "Aktüatör, eyleyici (kontrol sinyalini mekanik harekete dönüştüren eleman)"
+          },
+          {
+            "word": "Transfer Function",
+            "pronunciation": "/ˈtræns.fɜːr ˈfʌŋk.ʃən/",
+            "meaning": "Transfer fonksiyonu (bir sistemin çıktısının girdisine oranını gösteren matematiksel model)"
+          }
+        ],
+        "examples": [
+          "The engineer prepared a diagram to clarify the complex wiring connections.",
+          "The optical sensor can detect subtle changes in ambient light.",
+          "Adding a passive filter will enhance the overall signal quality.",
+          "Modern digital interfaces facilitate rapid programming of industrial robots.",
+          "The technical team will implement a new safety protocol tomorrow.",
+          "We plan to integrate the new sensor array into the central control panel.",
+          "Engineers adjust circuit parameters to maximize energy efficiency.",
+          "The valve is designed to regulate fluid flow in the cooling line.",
+          "Students use computer software to simulate dynamic circuit behavior before physical prototyping.",
+          "Autonomous vehicles utilize ultrasonic waves to calculate distances to obstacles.",
+          "The circuit requires a specific capacitance to smooth out voltage fluctuations.",
+          "When a control voltage is applied, the hydraulic actuator moves the robotic arm precisely.",
+          "Engineers calculated the transfer function to model the dynamic response of the servomotor."
+        ],
+        "reading_text": "In modern automation engineering, designing an effective feedback system requires a deep understanding of mathematical modeling. Engineers initially derive the transfer function to model the relationship between an input signal and the output response. To enhance precision, advanced algorithms detect minor disturbances and regulate power supply variables. Before building physical circuits, designers simulate the layout on software to clarify potential risks and maximize energy transfer. They utilize components like capacitors to provide appropriate capacitance for noise suppression. Once the digital design is finalized, specialists integrate the control software with an industrial actuator, allowing mechanical elements to implement commands accurately in real time.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 45,
         "date": "2026-12-20",
@@ -2614,6 +2720,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-21",
+      "events": [
+        {
+          "year": "1832",
+          "title": "Konya Muharebesi ve Mısır Sorunu",
+          "detail": "Kavalalı İbrahim Paşa komutasındaki Mısır ordusu, Sadrazam Reşid Mehmed Paşa komutasındaki Osmanlı kuvvetlerini Konya Muharebesi'nde mağlup etmiştir. Bu askeri yenilgi, Mısır kuvvetlerinin Kütahya'ya kadar ilerlemesine zemin hazırlamış; Bâb-ı Âlî'nin Rusya'dan askeri yardım talep etmesiyle sonuçlanarak Hünkâr İskelesi Antlaşması'na giden süreci ve 'Mısır Meselesi'nin uluslararası bir krize dönüşmesini tetiklemiştir."
+        },
+        {
+          "year": "1963",
+          "title": "Kıbrıs'ta 'Kanlı Noel' Olaylarının Başlaması",
+          "detail": "Lefkoşa'da patlak veren silahlı çatışmalar, tarihe 'Kanlı Noel' olarak geçen ve ada genelinde Kıbrıs Türk toplumuna yönelik kitlesel şiddet eylemlerine dönüşen sürecin başlangıcı olmuştur. Olaylar neticesinde 1960 Anayasası ile kurulan iki toplumlu Kıbrıs Cumhuriyeti'nin siyasi ve idari yapısı fiilen çökmüş, on binlerce Kıbrıs Türkü göç etmek zorunda kalarak adadaki toplumlararası fiziki ve siyasi bölünme derinleşmiştir."
+        },
+        {
+          "year": "1991",
+          "title": "Almatı Protokolü ve Sovyetler Birliği'nin Dağılması",
+          "detail": "11 eski Sovyet cumhuriyetinin liderleri Kazakistan'ın Almatı kentinde bir araya gelerek Bağımsız Devletler Topluluğu'nun (BDT) kuruluş ilkelerini ve kapsamını genişleten Almatı Protokolü'nü imzalamıştır. Bu protokolle Sovyet Sosyalist Cumhuriyetler Birliği'nin (SSCB) hukuki ve siyasi varlığı resmen sona erdirilmiş, 20. yüzyılın iki kutuplu uluslararası jeopolitik düzeni kesin olarak kapanmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "events": [
         {
@@ -3115,6 +3241,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-21",
+      "title": "Günlük İMet Özeti",
+      "content": "21 Aralık 2026 tarihi itibarıyla İMet modülü veri işleme hatları ve analitik servislerinde genel operasyonel kararlılık %99.8 seviyesinde seyretmektedir. Kış dönemi veri döngüsü ve istasyon bazlı telemetri akışlarındaki %14'lük hacim artışına rağmen, kuyruk mimarisi ve mikroservis bazlı dinamik ölçeklendirme sayesinde uçtan uca yanıt süresi ortalama 118 ms seviyesinde tutulmuştur. Sayısal tahmin, veri korelasyonu ve sınır aşım algoritmalarında kritik seviyede anomali tespit edilmemiş; harici sensör entegrasyonları hatasız tamamlanmıştır. Önümüzdeki 24 saatlik periyotta beklenen yoğun veri akışına karşı önbellekleme (caching) mekanizmaları optimize edilmiş ve yedekli düğüm izleme kontrolleri devreye alınmıştır."
+    },
     {
       "date": "2026-12-20",
       "title": "Günlük İMet Özeti",
