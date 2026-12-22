@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 46,
+    "day_count": 47,
     "learned_words": [
       "achieve",
       "benefit",
@@ -350,9 +350,107 @@
       "Utilize",
       "Capacitance",
       "Actuator",
-      "Transfer Function"
+      "Transfer Function",
+      "Assess",
+      "Conduct",
+      "Demonstrate",
+      "Illustrate",
+      "Investigate",
+      "Predict",
+      "Require",
+      "Retain",
+      "Transform",
+      "Vary",
+      "Inductance",
+      "Feedback Loop",
+      "Transducer"
     ],
     "daily_entries": [
+      {
+        "day": 47,
+        "date": "2026-12-22",
+        "academic": [
+          {
+            "word": "Assess",
+            "pronunciation": "/əˈses/",
+            "meaning": "Değerlendirmek, inceleyip karar vermek"
+          },
+          {
+            "word": "Conduct",
+            "pronunciation": "/kənˈdʌkt/",
+            "meaning": "Yürütmek, yönetmek; iletmek"
+          },
+          {
+            "word": "Demonstrate",
+            "pronunciation": "/ˈdem.ən.streɪt/",
+            "meaning": "Göstermek, kanıtlamak, uygulamalı açıklamak"
+          },
+          {
+            "word": "Illustrate",
+            "pronunciation": "/ˈɪl.ə.streɪt/",
+            "meaning": "Örneklerle açıklamak, resmetmek"
+          },
+          {
+            "word": "Investigate",
+            "pronunciation": "/ɪnˈves.tɪ.ɡeɪt/",
+            "meaning": "Araştırmak, derinlemesine incelemek"
+          },
+          {
+            "word": "Predict",
+            "pronunciation": "/prɪˈdɪkt/",
+            "meaning": "Tahmin etmek, önceden kestirmek"
+          },
+          {
+            "word": "Require",
+            "pronunciation": "/rɪˈkwaɪər/",
+            "meaning": "Gerektirmek, zorunlu kılmak"
+          },
+          {
+            "word": "Retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "Korumak, elinde tutmak, muhafaza etmek"
+          },
+          {
+            "word": "Transform",
+            "pronunciation": "/trænsˈfɔːrm/",
+            "meaning": "Dönüştürmek, biçimini değiştirmek"
+          },
+          {
+            "word": "Vary",
+            "pronunciation": "/ˈveə.ri/",
+            "meaning": "Değişmek, farklılık göstermek, çeşitlendirmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌk.təns/",
+            "meaning": "İndüktans; bir iletkenin içinden geçen akım değişimine karşı gerilim üretme özelliği"
+          },
+          {
+            "word": "Feedback Loop",
+            "pronunciation": "/ˈfiːd.bæk luːp/",
+            "meaning": "Geri besleme döngüsü; sistem çıkışının ölçülüp girişe kontrol amacıyla geri beslendiği kapalı devre"
+          },
+          {
+            "word": "Transducer",
+            "pronunciation": "/trænzˈdjuː.sər/",
+            "meaning": "Dönüştürücü; fiziksel bir enerjiyi (basınç, sıcaklık vb.) elektriksel sinyale veya tersine çeviren cihaz"
+          }
+        ],
+        "examples": [
+          "Engineers must assess the network load before introducing new automation controllers.",
+          "A well-designed feedback loop allows the mechanism to retain equilibrium under external disturbances.",
+          "The experimental data demonstrate that signal quality can vary drastically across high-frequency lines.",
+          "They plan to conduct an analysis on how coil inductance affects power supply ripple.",
+          "The input transducer helps transform physical displacement into an electrical command."
+        ],
+        "reading_text": "In modern process control, automated architectures require accurate measurement to retain overall stability. When technicians assess high-speed electronic systems, they investigate parasitic components such as unwanted inductance, which can alter circuit responses. An essential element in these environments is the transducer, a specialized device designed to transform physical metrics—like temperature and mechanical pressure—into readable signals. A robust feedback loop continuously compares this real-time data against reference points to compensate whenever operating conditions vary. Recent experiments demonstrate that such adaptive architectures effectively illustrate dynamic error correction and reliably predict transient behavior.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 46,
         "date": "2026-12-21",
@@ -2720,6 +2818,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-22",
+      "events": [
+        {
+          "year": "1914",
+          "title": "Sarıkamış Harekâtı'nın Başlaması",
+          "detail": "I. Dünya Savaşı Kafkasya Cephesi'nde, Harbiye Nazırı ve Başkomutan Vekili Enver Paşa komutasındaki Osmanlı 3. Ordusu, Rus kontrolündeki Kars, Ardahan ve Batum'u kuşatmak amacıyla 22 Aralık 1914'te taarruza başladı. Yetersiz lojistik planlama, aşırı soğuk ve ağır kış şartları nedeniyle harekât, Osmanlı ordusunun on binlerce kayıp verdiği büyük bir askerî trajediyle sonuçlanmıştır."
+        },
+        {
+          "year": "1894",
+          "title": "Dreyfus Davası: Yüzbaşı Alfred Dreyfus'un Mahkûm Edilmesi",
+          "detail": "Fransız ordusunda görev yapan Yahudi kökenli Yüzbaşı Alfred Dreyfus, Almanya lehine casusluk yaptığı iddiasıyla haksız yere suçlu bulunarak Şeytan Adası'na ömür boyu sürgün cezasına çarptırıldı. Karar; Fransız siyasî hayatında ordu, kilise ve yargının tarafsızlığını sorgulatan, basın özgürlüğü ve entelektüel sorumluluk tartışmalarını küresel düzeye taşıyan tarihî Dreyfus Davası sürecini başlattı."
+        },
+        {
+          "year": "1989",
+          "title": "Romanya Devrimi ve Nikolay Çavuşesku Rejiminin Çöküşü",
+          "detail": "Bükreş'te Komünist Parti Merkez Komitesi binası önünde toplanan kitlesel protestolar ve ordunun halkın safına geçmesi üzerine, 24 yıldır iktidarda olan diktatör Nikolay Çavuşesku ve eşi Elena Çavuşesku helikopterle kaçmak zorunda kaldı. Bu olay, Romanya'da komünist tek parti rejiminin fiilen sona erdiğini ve Doğu Avrupa'daki Sovyet etkisinin dağılmasında son kanlı devrimin gerçekleştiğini tescil etti."
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "events": [
         {
@@ -3241,6 +3359,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-22",
+      "title": "Günlük İMet Özeti",
+      "content": "22 Aralık 2026 tarihi itibarıyla İMet modülü veri akışında, bölge genelinde etkili olan kış rejimi ve kuzeybatı kökenli soğuk hava dalgası modellenmiştir. 500 hPa seviyesindeki derin trof salınımı ve FL320 seviyesindeki 125 kt üzerinde seyreden polar jet akımı, iç ve yüksek kesimlerde belirgin türbülans (CAT) ve donma seviyesi anomalisi oluşturmaktadır. Yüksek çözünürlüklü WRF ve küresel model asimilasyon çıktılarında, alçak irtifa operasyonları için orta-şiddetli buzlanma (icing) indeksleri kritik eşiğe yaklaşmıştır. Otomatik meteoroloji istasyonları (OMGI) ve radar entegrasyon verileri doğrultusunda, gün boyunca taban bulut tavanı ve görüş mesafesi operasyonel limitler dahilinde anlık takip edilmektedir."
+    },
     {
       "date": "2026-12-21",
       "title": "Günlük İMet Özeti",
