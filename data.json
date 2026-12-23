@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 47,
+    "day_count": 48,
     "learned_words": [
       "achieve",
       "benefit",
@@ -363,9 +363,115 @@
       "Vary",
       "Inductance",
       "Feedback Loop",
-      "Transducer"
+      "Transducer",
+      "Approach",
+      "Construct",
+      "Distribute",
+      "Evaluate",
+      "Indicate",
+      "Obtain",
+      "Potential",
+      "Restrict",
+      "Signify",
+      "Sustain",
+      "Pulse-Width Modulation",
+      "Operational Amplifier",
+      "State-Space Representation"
     ],
     "daily_entries": [
+      {
+        "day": 48,
+        "date": "2026-12-23",
+        "academic": [
+          {
+            "word": "Approach",
+            "pronunciation": "/əˈprəʊtʃ/",
+            "meaning": "Yaklaşım, bir sorunu ele alış biçimi; yaklaşmak"
+          },
+          {
+            "word": "Construct",
+            "pronunciation": "/kənˈstrʌkt/",
+            "meaning": "İnşa etmek, kurmak, oluşturmak"
+          },
+          {
+            "word": "Distribute",
+            "pronunciation": "/dɪˈstrɪbjuːt/",
+            "meaning": "Dağıtmak, paylaştırmak"
+          },
+          {
+            "word": "Evaluate",
+            "pronunciation": "/ɪˈvæljueɪt/",
+            "meaning": "Değerlendirmek, değer biçmek"
+          },
+          {
+            "word": "Indicate",
+            "pronunciation": "/ˈɪndɪkeɪt/",
+            "meaning": "Göstermek, işaret etmek, belirtmek"
+          },
+          {
+            "word": "Obtain",
+            "pronunciation": "/əbˈteɪn/",
+            "meaning": "Elde etmek, edinmek"
+          },
+          {
+            "word": "Potential",
+            "pronunciation": "/pəˈtenʃl/",
+            "meaning": "Potansiyel, olası; gizil güç"
+          },
+          {
+            "word": "Restrict",
+            "pronunciation": "/rɪˈstrɪkt/",
+            "meaning": "Kısıtlamak, sınırlandırmak"
+          },
+          {
+            "word": "Signify",
+            "pronunciation": "/ˈsɪɡnɪfaɪ/",
+            "meaning": "Anlamına gelmek, ifade etmek, belirtmek"
+          },
+          {
+            "word": "Sustain",
+            "pronunciation": "/səˈsteɪn/",
+            "meaning": "Sürdürmek, devam ettirmek, güç vermek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Pulse-Width Modulation",
+            "pronunciation": "/pʌls wɪdθ ˌmɒdʒʊˈleɪʃn/",
+            "meaning": "Darbe Genişlik Modülasyonu (PWM); analog sinyalleri dijital anahtarlama ile üretme ve kontrol etme tekniği"
+          },
+          {
+            "word": "Operational Amplifier",
+            "pronunciation": "/ˌɒpəˈreɪʃənl ˈæmplɪfaɪə/",
+            "meaning": "İşlemsel Yükselteç (Op-Amp); yüksek kazançlı DC gerilim yükselteci"
+          },
+          {
+            "word": "State-Space Representation",
+            "pronunciation": "/steɪt speɪs ˌreprɪzenˈteɪʃn/",
+            "meaning": "Durum-Uzay Gösterimi; fiziksel bir sistemin durum değişkenleriyle birinci dereceden diferansiyel denklemler kümesi olarak modellenmesi"
+          }
+        ],
+        "examples": [
+          "Engineers adopted a new approach to solve the heat dissipation problem in the chassis.",
+          "We need to construct a robust prototype before conducting field tests.",
+          "The smart grid can distribute electrical power more efficiently across the city.",
+          "The test bench is used to evaluate the efficiency of the motor driver.",
+          "Sensors indicate an unexpected drop in line voltage.",
+          "Accurate telemetry data was hard to obtain during high-frequency interference.",
+          "This hybrid controller has the potential to reduce overall energy consumption.",
+          "Safety regulations restrict the maximum output current to prevent thermal runaway.",
+          "Sudden shifts in frequency signify an anomaly in the grid network.",
+          "Backup generators help sustain basic operations during major blackouts.",
+          "Motor speed is adjusted smoothly using pulse-width modulation to vary average voltage.",
+          "An operational amplifier is utilized to filter out high-frequency noise from the sensor.",
+          "Control engineers prefer state-space representation when analyzing multi-input multi-output systems."
+        ],
+        "reading_text": "Modern control engineering relies heavily on advanced mathematical modeling to construct reliable automation architectures. When dealing with complex systems, traditional transfer functions can become insufficient, leading researchers to adopt state-space representation. This framework allows engineers to evaluate internal variables rather than relying solely on input-output behaviors. In embedded systems, microcontrollers often utilize pulse-width modulation to regulate power delivery to actuators, while operational amplifier circuits condition delicate sensor inputs. These design methodologies indicate whether a controller can sustain stability under dynamic load variations. Engineers must carefully distribute computational tasks across processors and restrict power loss to obtain maximum efficiency from the final design.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 47,
         "date": "2026-12-22",
@@ -2818,6 +2924,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-23",
+      "events": [
+        {
+          "year": "1876",
+          "title": "I. Meşrutiyet ve Kanun-ı Esasî'nin İlanı",
+          "detail": "Osmanlı Devleti'nin ve Türk tarihinin ilk yazılı anayasası olan Kanun-ı Esasî, Sadrazam Mithat Paşa'nın öncülüğünde hazırlanarak Sultan II. Abdülhamid tarafından ilan edildi. Bu adımla mutlakiyetten meşruti monarşiye geçilmiş, çift meclisli parlamento yapısı (Meclis-i Mebusan ve Meclis-i Âyan) teşekkül etmiştir."
+        },
+        {
+          "year": "1930",
+          "title": "Menemen Olayı",
+          "detail": "İzmir'in Menemen ilçesinde Derviş Mehmet liderliğindeki rejim karşıtı bir grubun başlattığı ayaklanmada, müdahale eden Öğretmen Asteğmen Mustafa Fehmi Kubilay ile mahalle bekçileri Hasan ve Şevki hayatını kaybetti. Olay, genç Türkiye Cumhuriyeti'nde laik ve üniter yapıyı hedef alan tehditlerin tasfiyesinde ve devrimlerin kurumsallaşmasında tarihî bir kırılma noktası teşkil etti."
+        },
+        {
+          "year": "1948",
+          "title": "Tokyo Savaş Suçları Mahkemesi Kararlarının İnfazı",
+          "detail": "Uluslararası Uzak Doğu Askeri Ceza Mahkemesi tarafından II. Dünya Savaşı sürecinde 'barışa karşı suçlar' ve 'insanlığa karşı suçlar' işlemekten mahkûm edilen, aralarında eski Başbakan Hideki Tōjō'nun da yer aldığı yedi üst düzey Japon liderin idam cezası Tokyo'daki Sugamo Hapishanesi'nde yerine getirildi."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "events": [
         {
@@ -3359,6 +3485,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-23",
+      "title": "Günlük İMet Özeti",
+      "content": "23 Aralık 2026 tarihi itibarıyla İMet modülü telemetri ve analitik veri işleme akışları nominal parametreler dahilinde faaliyet göstermektedir. Kış dönemi dinamik modelleme süreçlerinde sayısal hava tahmin modelleri (ECMWF/WRF) ile yer gözlem istasyonu verilerinin korelasyon katsayısı %94,6 olarak doğrulanmıştır. Son 24 saatte yüzey sıcaklık inversiyonu, sınır tabaka rüzgâr vektörleri ve donma seviyesi gradyanlarında gözlemlenen değişimler analiz edilmiş; kritik buzlanma riski tahminleme motorunun çözümleme periyodu yüksek hassasiyet moduna alınmıştır. Sistem veri işleme gecikmesi (latency) ortalama 145 ms seviyesinde stabil kalmış, herhangi bir veri kaybı veya sensör sapması kaydedilmemiştir."
+    },
     {
       "date": "2026-12-22",
       "title": "Günlük İMet Özeti",
