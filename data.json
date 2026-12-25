@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 48,
+    "day_count": 49,
     "learned_words": [
       "achieve",
       "benefit",
@@ -376,9 +376,115 @@
       "Sustain",
       "Pulse-Width Modulation",
       "Operational Amplifier",
-      "State-Space Representation"
+      "State-Space Representation",
+      "Assume",
+      "Conclude",
+      "Derive",
+      "Eliminate",
+      "Establish",
+      "Generate",
+      "Maintain",
+      "Monitor",
+      "Neglect",
+      "Propose",
+      "Impedance",
+      "Programmable Logic Controller",
+      "Damping Ratio"
     ],
     "daily_entries": [
+      {
+        "day": 49,
+        "date": "2026-12-25",
+        "academic": [
+          {
+            "word": "Assume",
+            "pronunciation": "/əˈsjuːm/",
+            "meaning": "Varsaymak, farz etmek"
+          },
+          {
+            "word": "Conclude",
+            "pronunciation": "/kənˈkluːd/",
+            "meaning": "Sonuçlandırmak, kanısına varmak"
+          },
+          {
+            "word": "Derive",
+            "pronunciation": "/dɪˈraɪv/",
+            "meaning": "Türetmek, -den elde etmek"
+          },
+          {
+            "word": "Eliminate",
+            "pronunciation": "/ɪˈlɪmɪneɪt/",
+            "meaning": "Ortadan kaldırmak, elemek"
+          },
+          {
+            "word": "Establish",
+            "pronunciation": "/ɪˈstæblɪʃ/",
+            "meaning": "Kurmak, saptamak, belirlemek"
+          },
+          {
+            "word": "Generate",
+            "pronunciation": "/ˈdʒɛnəreɪt/",
+            "meaning": "Üretmek, meydana getirmek"
+          },
+          {
+            "word": "Maintain",
+            "pronunciation": "/meɪnˈteɪn/",
+            "meaning": "Sürdürmek, korumak, bakımını yapmak"
+          },
+          {
+            "word": "Monitor",
+            "pronunciation": "/ˈmɒnɪtər/",
+            "meaning": "İzlemek, denetlemek, gözlemlemek"
+          },
+          {
+            "word": "Neglect",
+            "pronunciation": "/nɪˈɡlɛkt/",
+            "meaning": "İhmal etmek, göz ardı etmek"
+          },
+          {
+            "word": "Propose",
+            "pronunciation": "/prəˈpoʊz/",
+            "meaning": "Önermek, teklif etmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Impedance",
+            "pronunciation": "/ɪmˈpiːdəns/",
+            "meaning": "Empedans (Alternatif akım devrelerinde akıma karşı gösterilen toplam direnç)"
+          },
+          {
+            "word": "Programmable Logic Controller",
+            "pronunciation": "/ˈproʊɡræməbəl ˈlɒdʒɪk kənˈtroʊlər/",
+            "meaning": "Programlanabilir Mantıksal Denetleyici (PLC - Endüstriyel otomasyon kontrol cihazı)"
+          },
+          {
+            "word": "Damping Ratio",
+            "pronunciation": "/ˈdæmpɪŋ ˈreɪʃioʊ/",
+            "meaning": "Sönüm Oranı (Bir sistemin salınımlarının sönümlenme hızını ifade eden boyutsuz katsayı)"
+          }
+        ],
+        "examples": [
+          "Engineers often assume ideal component behavior to simplify preliminary mathematical models.",
+          "After analyzing the fault logs, the team concluded that high voltage spikes caused the failure.",
+          "It is possible to derive the system's characteristic equation from its differential relations.",
+          "Proper circuit shielding helps eliminate unwanted electromagnetic interference.",
+          "The research helped establish accurate baselines for industrial sensor performance.",
+          "Solar panels generate direct current that must be converted for the power grid.",
+          "Feedback mechanisms maintain steady output levels despite external load disturbances.",
+          "Control units monitor temperature continuously to avoid catastrophic thermal runaway.",
+          "For rapid approximations, small parasitic resistances can often be neglected.",
+          "The engineering lead proposed a redesign based on energy-efficient solid-state relays.",
+          "Matching the load impedance to the source maximizes power transfer in RF applications.",
+          "Modern assembly lines rely heavily on a Programmable Logic Controller for real-time task sequencing.",
+          "Selecting a suitable damping ratio prevents severe overshoot while ensuring rapid transient response."
+        ],
+        "reading_text": "In industrial automation, developing stable dynamic systems requires a methodical engineering approach. When designing control loops, engineers frequently assume simplified operating conditions to derive governing equations before refining them with empirical data. A major objective is to establish an optimal damping ratio, ensuring that settling times are short without generating destructive overshoot. For robust plant operation, specialists utilize a Programmable Logic Controller to execute deterministic logic and monitor critical sensor metrics in real time. Proper impedance matching across signal lines is also enforced to eliminate noise reflections and maintain signal integrity. Although theoretical calculations might neglect high-frequency parasitics at early stages, comprehensive validation allows engineers to propose reliable, fault-tolerant solutions.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 48,
         "date": "2026-12-23",
@@ -2924,6 +3030,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-25",
+      "events": [
+        {
+          "year": "800",
+          "title": "Şarlman'ın Kutsal Roma İmparatoru Olarak Taç Giymesi",
+          "detail": "Papa III. Leo, Şarlman'a Roma'da taç giydirerek Batı Roma İmparatorluğu'nun yeniden canlandırıldığını ilan etmiş ve Avrupa'da Orta Çağ siyasi yapısının temelini atan 'Kutsal Roma İmparatorluğu' dönemini başlatmıştır."
+        },
+        {
+          "year": "1066",
+          "title": "I. William'ın İngiltere Kralı Olarak Taç Giymesi",
+          "detail": "Hastings Muharebesi'ndeki zaferinin ardından Normandiyalı William (Fatih William), Westminster Abbey'de İngiltere Kralı olarak taç giymiş, bu olay İngiliz tarihinde Norman dönemi etkilerinin ve feodal yapının kurumsallaşmasını sağlamıştır."
+        },
+        {
+          "year": "1991",
+          "title": "Mihail Gorbaçov'un İstifası ve SSCB'nin Dağılması",
+          "detail": "Mihail Gorbaçov'un Sovyetler Birliği Devlet Başkanlığı görevinden istifa ettiğini açıklamasıyla SSCB resmen dağılmış, bu durum Soğuk Savaş'ın nihai sonunu ve küresel jeopolitik düzende tek kutuplu bir dönemin başlangıcını işaret etmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "events": [
         {
@@ -3485,6 +3611,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-25",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılı dördüncü çeyrek kapanışına yaklaşırken, İMet modülü verileri küresel piyasalarda yıl sonu hacim daralmasına bağlı volatilite düşüşünü teyit ediyor. Algoritmik tahminleme modelleri, yıl başından bu yana gözlemlenen dijitalleşme ivmesinin operasyonel verimlilik üzerindeki etkisini %14.2 oranında pozitif ayrışma ile sonuçlandırdığını gösteriyor. Bugün itibarıyla makro-ekonomik göstergeler stabil seyrederken, sistemik entegrasyon süreçlerinde yılın ilk yarısına kıyasla hata payının minimize edildiği ve veri işleme kapasitesinin optimize edildiği raporlanmıştır."
+    },
     {
       "date": "2026-12-23",
       "title": "Günlük İMet Özeti",
