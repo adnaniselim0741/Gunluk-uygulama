@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 49,
+    "day_count": 50,
     "learned_words": [
       "achieve",
       "benefit",
@@ -389,9 +389,115 @@
       "Propose",
       "Impedance",
       "Programmable Logic Controller",
-      "Damping Ratio"
+      "Damping Ratio",
+      "Acquire",
+      "Clarify",
+      "Determine",
+      "Emphasize",
+      "Identify",
+      "Modify",
+      "Resolve",
+      "Specify",
+      "Undergo",
+      "Validate",
+      "Bandwidth",
+      "Servomotor",
+      "Hysteresis"
     ],
     "daily_entries": [
+      {
+        "day": 50,
+        "date": "2026-12-26",
+        "academic": [
+          {
+            "word": "Acquire",
+            "pronunciation": "/əˈkwaɪər/",
+            "meaning": "Elde etmek, edinmek, veri toplamak"
+          },
+          {
+            "word": "Clarify",
+            "pronunciation": "/ˈklærɪfaɪ/",
+            "meaning": "Açıklığa kavuşturmak, netleştirmek"
+          },
+          {
+            "word": "Determine",
+            "pronunciation": "/dɪˈtɜːrmɪn/",
+            "meaning": "Belirlemek, saptamak, tespit etmek"
+          },
+          {
+            "word": "Emphasize",
+            "pronunciation": "/ˈemfəsaɪz/",
+            "meaning": "Vurgulamak, önemini belirtmek"
+          },
+          {
+            "word": "Identify",
+            "pronunciation": "/aɪˈdentɪfaɪ/",
+            "meaning": "Tanımlamak, teşhis etmek, tespit etmek"
+          },
+          {
+            "word": "Modify",
+            "pronunciation": "/ˈmɑːdɪfaɪ/",
+            "meaning": "Değiştirmek, modifiye etmek, uyarlamak"
+          },
+          {
+            "word": "Resolve",
+            "pronunciation": "/rɪˈzɑːlv/",
+            "meaning": "Çözmek, gidermek (sorun vb.)"
+          },
+          {
+            "word": "Specify",
+            "pronunciation": "/ˈspesɪfaɪ/",
+            "meaning": "Açıkça belirtmek, belirlemek, şart koşmak"
+          },
+          {
+            "word": "Undergo",
+            "pronunciation": "/ˌʌndərˈɡoʊ/",
+            "meaning": "Geçirmek, maruz kalmak, deneyimlemek"
+          },
+          {
+            "word": "Validate",
+            "pronunciation": "/ˈvælɪdeɪt/",
+            "meaning": "Doğrulamak, geçerli kılmak, onaylamak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Bandwidth",
+            "pronunciation": "/ˈbændwɪdθ/",
+            "meaning": "Bant genişliği; bir sinyalin veya sistemin iletebildiği frekans aralığı veya veri taşıma kapasitesi"
+          },
+          {
+            "word": "Servomotor",
+            "pronunciation": "/ˈsɜːrvoʊˌmoʊtər/",
+            "meaning": "Servo motor; açısal veya doğrusal pozisyon, hız ve ivmeyi hassas şekilde kontrol edebilen motor mekanizması"
+          },
+          {
+            "word": "Hysteresis",
+            "pronunciation": "/ˌhɪstəˈriːsɪs/",
+            "meaning": "Histerezis; bir sistemin çıktısının yalnızca mevcut girdiye değil, geçmiş durumlarına da bağlı olması durumu"
+          }
+        ],
+        "examples": [
+          "The data acquisition card can acquire analog inputs at high sampling rates.",
+          "The technical report helped clarify why the signal lost its integrity.",
+          "Engineers must determine the resonance frequency to prevent mechanical failure.",
+          "The safety guidelines emphasize proper grounding in high-voltage circuits.",
+          "Sensors are used to identify any thermal anomalies along the power lines.",
+          "We need to modify the control algorithm to reduce steady-state errors.",
+          "Upgrading the firmware will resolve the communication delays on the bus.",
+          "The technical drawing must specify all component tolerances precisely.",
+          "The electrical components undergo rigorous testing before mass production.",
+          "Experimental tests were executed to validate the accuracy of the mathematical model.",
+          "Increasing the channel bandwidth allows for faster data transmission in industrial networks.",
+          "A brushless servomotor is selected for high-precision positioning in the robotic arm.",
+          "Magnetic hysteresis causes minor energy losses during cyclic magnetization of the transformer core."
+        ],
+        "reading_text": "In modern automated manufacturing, motion control systems rely heavily on precision components to execute intricate tasks. When designing a high-speed robotic axis, engineers must acquire real-time position data through sensory interfaces and clarify all operational constraints. They determine the necessary control parameters and modify the driving loop if disturbances emerge. During this procedure, the team might identify undesirable phenomena such as hysteresis in magnetic sensors or mechanical linkages, which can degrade position accuracy. To resolve these non-linearities, a closed-loop servomotor is typically integrated, ensuring that the system can track reference trajectories reliably. Furthermore, the communication bus must specify adequate bandwidth to transmit feedback data with minimal latency. Before final commissioning, the entire robotic platform will undergo strict diagnostic routines to validate that system responses meet international safety and performance standards.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 49,
         "date": "2026-12-25",
@@ -3030,6 +3136,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-26",
+      "events": [
+        {
+          "year": "1925",
+          "title": "Türkiye'de Uluslararası Takvim ve Saat Sistemlerinin Kabul Edilmesi",
+          "detail": "Türkiye Büyük Millet Meclisi'nde kabul edilen 697 ve 698 sayılı kanunlarla, hicri ve rumi takvimlerin yerine miladi takvim, alaturka saat yerine ise 24 saatlik uluslararası zaman dilimi kabul edilmiştir. 1 Ocak 1926 itibarıyla yürürlüğe giren bu düzenleme, genç Türkiye Cumhuriyeti'nin uluslararası iktisadi, bürokratik ve diplomatik ilişkilerde standardizasyon sağlamasını amaçlayan temel modernleşme adımlarından biridir."
+        },
+        {
+          "year": "1938",
+          "title": "CHP Olağanüstü Kurultayı: 'Ebedî Şef' ve 'Millî Şef' Unvanlarının Belirlenmesi",
+          "detail": "Mustafa Kemal Atatürk'ün vefatının ardından toplanan Cumhuriyet Halk Partisi Olağanüstü Kurultayı'nda parti tüzüğünde değişikliğe gidilmiştir. Kurultay kararıyla Atatürk 'Ebedî Şef', yeni Cumhurbaşkanı İsmet İnönü ise 'Millî Şef' ve partinin değişmez genel başkanı ilan edilerek tek parti döneminin siyasi liderlik yapısı kurumsallaştırılmıştır."
+        },
+        {
+          "year": "2004",
+          "title": "Hint Okyanusu Depremi ve Tsunamisi",
+          "detail": "Endonezya'nın Sumatra Adası açıklarında meydana gelen 9,1 ila 9,3 moment büyüklüğündeki deniz tabanı kırılması, modern aletsel dönemin en büyük depremlerinden birine yol açmıştır. Depremin tetiklediği tsunamiler Hint Okyanusu kıyısındaki 14 ülkede ağır yıkıma neden olmuş, yaklaşık 230.000 kişinin yaşamını yitirmesiyle insanlık tarihinin en ölümcül doğal afetleri arasında yer almıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "events": [
         {
@@ -3611,6 +3737,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-26",
+      "title": "Günlük İMet Özeti",
+      "content": "26 Aralık 2026 değerlendirmelerine göre; yurt genelinde etkili olan kış koşulları kapsamında, özellikle Marmara, İç Anadolu ve Karadeniz bölgelerinde alçak bulut tavanı ve yerel sis hadiseleri nedeniyle görüş mesafesinde operasyonel limitlere yaklaşılmıştır. 3.000 - 9.000 ft irtifa katmanında orta ve yer yer kuvvetli yapısal buzlanma (icing) riski tespit edilmiş olup hava ve saha lojistiği için de-icing/anti-icing hazırlıklarının sürdürülmesi tavsiye edilmektedir. Doğu kesimlerde etkisini artıran cephe geçişine bağlı hamleli rüzgar (25-35 knot) ve kar yağışı operasyonel planlamalarda dikkatle izlenmeli; anlık radar, METAR/TAF ve nowcasting verileriyle entegre rota/hat yönetimleri güncel tutulmalıdır."
+    },
     {
       "date": "2026-12-25",
       "title": "Günlük İMet Özeti",
