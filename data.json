@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 50,
+    "day_count": 51,
     "learned_words": [
       "achieve",
       "benefit",
@@ -402,9 +402,115 @@
       "Validate",
       "Bandwidth",
       "Servomotor",
-      "Hysteresis"
+      "Hysteresis",
+      "Adapt",
+      "Analyze",
+      "Compile",
+      "Contrast",
+      "Define",
+      "Estimate",
+      "Incorporate",
+      "Justify",
+      "Perceive",
+      "Reinforce",
+      "Capacitance",
+      "SCADA",
+      "Transfer Function"
     ],
     "daily_entries": [
+      {
+        "day": 51,
+        "date": "2026-12-27",
+        "academic": [
+          {
+            "word": "Adapt",
+            "pronunciation": "/əˈdæpt/",
+            "meaning": "uyarlamak, adapte olmak, intibak etmek"
+          },
+          {
+            "word": "Analyze",
+            "pronunciation": "/ˈæn.əl.aɪz/",
+            "meaning": "analiz etmek, çözümlemek, incelemek"
+          },
+          {
+            "word": "Compile",
+            "pronunciation": "/kəmˈpaɪl/",
+            "meaning": "derlemek, toplamak, bir araya getirmek"
+          },
+          {
+            "word": "Contrast",
+            "pronunciation": "/ˈkɒn.trɑːst/",
+            "meaning": "karşılaştırmak, kıyaslamak, zıtlık oluşturmak"
+          },
+          {
+            "word": "Define",
+            "pronunciation": "/dɪˈfaɪn/",
+            "meaning": "tanımlamak, belirlemek, sınırlarını çizmek"
+          },
+          {
+            "word": "Estimate",
+            "pronunciation": "/ˈes.tɪ.meɪt/",
+            "meaning": "tahmin etmek, kestirmek, değer biçmek"
+          },
+          {
+            "word": "Incorporate",
+            "pronunciation": "/ɪnˈkɔː.pər.eɪt/",
+            "meaning": "dahil etmek, bünyesine katmak, birleştirmek"
+          },
+          {
+            "word": "Justify",
+            "pronunciation": "/ˈdʒʌs.tɪ.faɪ/",
+            "meaning": "gerekçelendirmek, haklı çıkarmak, savunmak"
+          },
+          {
+            "word": "Perceive",
+            "pronunciation": "/pəˈsiːv/",
+            "meaning": "algılamak, kavramak, sezmek"
+          },
+          {
+            "word": "Reinforce",
+            "pronunciation": "/ˌriː.ɪnˈfɔːs/",
+            "meaning": "güçlendirmek, takviye etmek, pekiştirmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "Kapasitans, sığa; bir iletkenin ya da sistemin elektriksel yük depolama kapasitesi"
+          },
+          {
+            "word": "SCADA",
+            "pronunciation": "/ˈskɑː.də/",
+            "meaning": "SCADA (Supervisory Control and Data Acquisition); geniş alanlı endüstriyel süreçleri uzaktan izleme, denetleme ve veri toplama sistemi"
+          },
+          {
+            "word": "Transfer Function",
+            "pronunciation": "/ˈtræns.fɜː ˈfʌŋk.ʃən/",
+            "meaning": "Transfer Fonksiyonu; doğrusal zamanla değişmeyen sistemlerde sıfır başlangıç koşullarında çıktının girdiye olan Laplace dönüşümü oranı"
+          }
+        ],
+        "examples": [
+          "Engineers must adapt control algorithms to dynamic load variations.",
+          "The software helps technicians analyze signal distortion across transmission lines.",
+          "Researchers compile experimental benchmark data before submitting the final report.",
+          "We need to contrast the energy efficiency of analog versus digital circuitry.",
+          "It is crucial to define the operational limits of high-voltage transformers.",
+          "Kalman filters are implemented to estimate the state variables accurately.",
+          "Modern robotics systems incorporate artificial intelligence for collision avoidance.",
+          "The thermal data failed to justify the deployment of an expensive cooling system.",
+          "Autonomous vehicles use vision systems to perceive road obstacles.",
+          "Carbon fiber supports reinforce the structural integrity of the robotic arm.",
+          "Stray capacitance between parallel circuit traces can introduce unwanted noise.",
+          "The municipal power plant relies on a SCADA infrastructure for real-time telemetry.",
+          "Engineers evaluated the transfer function to ensure the feedback system remains stable."
+        ],
+        "reading_text": "In modern process engineering, digital infrastructures such as SCADA systems play a crucial role because they supervise automated environments and compile critical performance metrics. Before deploying new equipment, control specialists analyze system dynamics to define acceptable tolerances and contrast them against mathematical models. By using the closed-loop transfer function, designers estimate resonance frequencies and adapt feedback loops to counteract unwanted oscillations caused by parasitic capacitance. Furthermore, developers incorporate robust safety constraints to reinforce hardware reliability and justify the capital investment required for plant modernization.",
+        "quote": {
+          "text": "The scientist discovers that which exists; the engineer creates that which has never been.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 50,
         "date": "2026-12-26",
@@ -3136,6 +3242,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-27",
+      "events": [
+        {
+          "year": "1919",
+          "title": "Mustafa Kemal Paşa ve Heyet-i Temsiliye'nin Ankara'ya Gelişi",
+          "detail": "Amasya Tamimi, Erzurum ve Sivas Kongreleri sürecinin ardından Mustafa Kemal Paşa liderliğindeki Heyet-i Temsiliye, stratejik ve lojistik avantajları sebebiyle Ankara'ya intikal etmiştir. Bu gelişme, Ankara'nın fiilen Millî Mücadele'nin sevk ve idare merkezi hâline gelmesini sağlamış ve gelecekteki Türkiye Cumhuriyeti'nin başkenti olmasının kurumsal zeminini hazırlamıştır."
+        },
+        {
+          "year": "1945",
+          "title": "Uluslararası Para Fonu'nun (IMF) Resmen Kurulması",
+          "detail": "1944 yılında toplanan Bretton Woods Konferansı'nda müzakere edilen ilkeler doğrultusunda, 29 kurucu ülkenin anlaşmayı imzalamasıyla Uluslararası Para Fonu (IMF) resmî olarak kurulmuştur. Bu adım, İkinci Dünya Savaşı sonrasında uluslararası ticaretin ve döviz kuru istikrarının kurumsal bir çerçeveye oturtulmasında dönüm noktası teşkil etmiştir."
+        },
+        {
+          "year": "1979",
+          "title": "Sovyetler Birliği'nin Afganistan'a Askerî Müdahalesi (Fırtına-333 Operasyonu)",
+          "detail": "Sovyet özel kuvvetlerinin Kabil'deki Tacbeg Sarayı'na düzenlediği operasyonla Afganistan Devlet Başkanı Hafızullah Emin tasfiye edilmiş ve yerine Babrak Karmal yönetimi getirilmiştir. Bu askerî müdahale, yaklaşık on yıl sürecek Sovyet-Afgan Savaşı'nı başlatmış ve Soğuk Savaş dönemindeki Yumuşama (Detant) sürecini fiilen sona erdirmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "events": [
         {
@@ -3737,6 +3863,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-27",
+      "title": "Günlük İMet Özeti",
+      "content": "2026 yılının son haftasında, küresel piyasalarda yıl sonu rehaveti ve düşük likidite hakimdir. İMet modülü verileri, endüstriyel metal fiyatlarında 2027 beklentileri doğrultusunda sınırlı bir yukarı yönlü konsolidasyon sinyali veriyor. Özellikle enerji geçiş teknolojilerine yönelik hammadde talebi, tedarik zinciri daralmalarıyla dengelenerek stabil bir seyir izliyor. Analitik olarak, volatilite endeksleri yılın en düşük seviyelerinde seyretmekte olup, operasyonel verimlilik odaklı tahmin modelleri önümüzdeki çeyrek için nötr-pozitif bir görünüm işaret etmektedir."
+    },
     {
       "date": "2026-12-26",
       "title": "Günlük İMet Özeti",
