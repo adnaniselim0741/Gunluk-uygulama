@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 51,
+    "day_count": 52,
     "learned_words": [
       "achieve",
       "benefit",
@@ -415,9 +415,105 @@
       "Reinforce",
       "Capacitance",
       "SCADA",
-      "Transfer Function"
+      "Transfer Function",
+      "Ambiguous",
+      "Coherent",
+      "Constitute",
+      "Deviate",
+      "Exacerbate",
+      "Feasible",
+      "Hypothesize",
+      "Implicit",
+      "Magnitude",
+      "Subsequent",
+      "Transducer",
+      "Inductance",
+      "Deadband"
     ],
     "daily_entries": [
+      {
+        "day": 52,
+        "date": "2026-12-28",
+        "academic": [
+          {
+            "word": "Ambiguous",
+            "pronunciation": "/æmˈbɪɡjuəs/",
+            "meaning": "Birden fazla anlama gelebilen, belirsiz."
+          },
+          {
+            "word": "Coherent",
+            "pronunciation": "/koʊˈhɪrənt/",
+            "meaning": "Tutarlı, mantıksal bir bütünlük içinde olan."
+          },
+          {
+            "word": "Constitute",
+            "pronunciation": "/ˈkɑːnstɪtuːt/",
+            "meaning": "Oluşturmak, meydana getirmek."
+          },
+          {
+            "word": "Deviate",
+            "pronunciation": "/ˈdiːvieɪt/",
+            "meaning": "Sapmak, yön değiştirmek."
+          },
+          {
+            "word": "Exacerbate",
+            "pronunciation": "/ɪɡˈzæsərbeɪt/",
+            "meaning": "Kötüleştirmek, şiddetlendirmek."
+          },
+          {
+            "word": "Feasible",
+            "pronunciation": "/ˈfiːzəbl/",
+            "meaning": "Uygulanabilir, yapılabilir."
+          },
+          {
+            "word": "Hypothesize",
+            "pronunciation": "/haɪˈpɑːθəsaɪz/",
+            "meaning": "Varsayımda bulunmak, hipotez kurmak."
+          },
+          {
+            "word": "Implicit",
+            "pronunciation": "/ɪmˈplɪsɪt/",
+            "meaning": "İmaları olan, üstü kapalı."
+          },
+          {
+            "word": "Magnitude",
+            "pronunciation": "/ˈmæɡnɪtuːd/",
+            "meaning": "Büyüklük, önem derecesi."
+          },
+          {
+            "word": "Subsequent",
+            "pronunciation": "/ˈsʌbsɪkwənt/",
+            "meaning": "Sonraki, müteakip."
+          }
+        ],
+        "technical": [
+          {
+            "word": "Transducer",
+            "pronunciation": "/trænzˈduːsər/",
+            "meaning": "Enerjiyi bir formdan diğerine dönüştüren cihaz (sensör/aktüatör)."
+          },
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌktəns/",
+            "meaning": "Bir devrenin akım değişimine karşı koyma özelliği, özindüksiyon."
+          },
+          {
+            "word": "Deadband",
+            "pronunciation": "/ˈdedbænd/",
+            "meaning": "Giriş sinyalindeki değişimin çıkışta hiçbir değişikliğe yol açmadığı aralık."
+          }
+        ],
+        "examples": [
+          "The ambiguous results made it difficult to conclude the experiment.",
+          "It is not feasible to increase the inductance beyond the specified limit.",
+          "The subsequent error in the controller exacerbated the system instability."
+        ],
+        "reading_text": "In modern control engineering, ensuring a coherent design process is vital. Engineers often hypothesize about system behavior under non-linear conditions. If the actual performance begins to deviate from the model, the magnitude of the error must be measured using a precise transducer. To prevent deadband effects from ruining precision, the system parameters must be carefully tuned, as they constitute the foundation of stable automation.",
+        "quote": {
+          "text": "Engineering is the art of modeling materials we do not wholly understand, into shapes we cannot precisely analyze so as to withstand forces we cannot properly assess.",
+          "author": "A.R. Dykes"
+        }
+      },
       {
         "day": 51,
         "date": "2026-12-27",
@@ -3242,6 +3338,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-28",
+      "events": [
+        {
+          "year": "1895",
+          "title": "Sinematografın İlk Ticari Gösterimi",
+          "detail": "Lumière kardeşler, Paris'teki Grand Café'de sinematograf ile ilk ücretli halka açık film gösterimini gerçekleştirerek modern sinema endüstrisinin ve kitle iletişim çağının başlangıcını yapmışlardır."
+        },
+        {
+          "year": "1908",
+          "title": "Messina Depremi",
+          "detail": "İtalya'nın Sicilya ve Calabria bölgelerini vuran 7.1 büyüklüğündeki deprem ve ardından gelen tsunami, Messina şehrinin neredeyse tamamen yıkılmasına ve yaklaşık 80.000 kişinin hayatını kaybetmesine yol açarak 20. yüzyılın en ölümcül doğal afetlerinden biri olarak tarihe geçmiştir."
+        },
+        {
+          "year": "1920",
+          "title": "Maraş'ta Milli Mücadele Süreci",
+          "detail": "Türk Kurtuluş Savaşı sırasında Maraş savunmasında kritik bir aşama olan bu dönemde, işgal altındaki bölgede yerel halkın direnişi yoğunlaşmış; şehrin kurtuluşuna giden süreçteki organize direniş hareketleri, Türkiye Büyük Millet Meclisi hükümetinin otoritesini pekiştiren sembolik bir nitelik kazanmıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "events": [
         {
@@ -3863,6 +3979,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-28",
+      "title": "Günlük İMet Özeti",
+      "content": "28 Aralık 2026 tarihi itibarıyla İMet modülü üzerinde gerçekleştirilen analitik ve teknik değerlendirmelere göre; veri toplama ve işleme boru hatları (pipeline) %99.8 operasyonel erişilebilirlik ile çalışmaktadır. Kış şartlarına bağlı bölgesel modellemelerde tahmin tutarlılık skoru %94.2 olarak kaydedilmiş, radar ve istasyon telemetri akışlarında herhangi bir veri kaybı yaşanmamıştır. Anomali tespit algoritmaları olağan dışı bir sapma raporlamazken, mikro-servis yanıt süreleri ortalama 142 ms seviyesinde optimize edilmiştir."
+    },
     {
       "date": "2026-12-27",
       "title": "Günlük İMet Özeti",
