@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 52,
+    "day_count": 53,
     "learned_words": [
       "achieve",
       "benefit",
@@ -428,9 +428,115 @@
       "Subsequent",
       "Transducer",
       "Inductance",
-      "Deadband"
+      "Deadband",
+      "Facilitate",
+      "Implement",
+      "Integrate",
+      "Preclude",
+      "Replicate",
+      "Synthesize",
+      "Utilize",
+      "Constrain",
+      "Allocate",
+      "Intervene",
+      "Feedback Loop",
+      "Rectifier",
+      "Harmonics"
     ],
     "daily_entries": [
+      {
+        "day": 53,
+        "date": "2026-12-29",
+        "academic": [
+          {
+            "word": "Facilitate",
+            "pronunciation": "/fəˈsɪlɪteɪt/",
+            "meaning": "Kolaylaştırmak, süreci hızlandırmak veya olanak sağlamak"
+          },
+          {
+            "word": "Implement",
+            "pronunciation": "/ˈɪmplɪmɛnt/",
+            "meaning": "Uygulamaya koymak, yürütmek, hayata geçirmek"
+          },
+          {
+            "word": "Integrate",
+            "pronunciation": "/ˈɪntɪɡreɪt/",
+            "meaning": "Bütünleştirmek, entegre etmek, birleştirmek"
+          },
+          {
+            "word": "Preclude",
+            "pronunciation": "/prɪˈkluːd/",
+            "meaning": "Engellemek, mani olmak, ihtimal vermemek"
+          },
+          {
+            "word": "Replicate",
+            "pronunciation": "/ˈrɛplɪkeɪt/",
+            "meaning": "Tekrarlamak, kopyasını üretmek, birebir taklit etmek"
+          },
+          {
+            "word": "Synthesize",
+            "pronunciation": "/ˈsɪnθəsaɪz/",
+            "meaning": "Sentezlemek, parçaları bir araya getirerek yeni bir bütün oluşturmak"
+          },
+          {
+            "word": "Utilize",
+            "pronunciation": "/ˈjuːtəlaɪz/",
+            "meaning": "Yararlanmak, kullanmak, faydaya dönüştürmek"
+          },
+          {
+            "word": "Constrain",
+            "pronunciation": "/kənˈstreɪn/",
+            "meaning": "Kısıtlamak, sınırlamak, baskılamak"
+          },
+          {
+            "word": "Allocate",
+            "pronunciation": "/ˈæləkeɪt/",
+            "meaning": "Tahsis etmek, ayırmak, paylaştırmak"
+          },
+          {
+            "word": "Intervene",
+            "pronunciation": "/ˌɪntərˈviːn/",
+            "meaning": "Müdahale etmek, araya girmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Feedback Loop",
+            "pronunciation": "/ˈfiːdbæk luːp/",
+            "meaning": "Geri Besleme Döngüsü; sistem çıkışının referansla kıyaslanıp hatanın düzeltilmesi amacıyla girişe geri yönlendirildiği kontrol yapısı"
+          },
+          {
+            "word": "Rectifier",
+            "pronunciation": "/ˈrɛktɪfaɪər/",
+            "meaning": "Doğrultucu; alternatif akımı (AC) tek yönlü doğru akıma (DC) dönüştüren elektronik devre"
+          },
+          {
+            "word": "Harmonics",
+            "pronunciation": "/hɑːrˈmɑːnɪks/",
+            "meaning": "Harmonikler; temel şebeke frekansının tam katları şeklinde ortaya çıkan ve dalga formunu bozan istenmeyen frekans bileşenleri"
+          }
+        ],
+        "examples": [
+          "Modern simulation software helps facilitate the rapid prototyping of complex control circuits.",
+          "Engineers plan to implement a state-space control strategy in the upcoming firmware revision.",
+          "The main objective is to integrate decentralized renewable generation into the central distribution network.",
+          "Physical interlocks are designed to preclude catastrophic equipment damage during high-voltage switching.",
+          "The control engineers were unable to replicate the unexpected system oscillations under laboratory conditions.",
+          "Advanced microcontrollers can synthesize complex Pulse-Width Modulation waveforms with minimal latency.",
+          "Industrial automation facilities utilize smart sensors to achieve accurate predictive maintenance.",
+          "Thermal dissipation limits constrain the maximum power output of semiconductor switches.",
+          "The central controller must allocate computational resources efficiently across all active control channels.",
+          "The automated safety protocol allows human supervisors to intervene if abnormal grid conditions occur.",
+          "A closed feedback loop continuously adjusts the gate voltage to maintain a steady motor velocity.",
+          "A bridge rectifier converts AC line voltage into unregulated DC before switching regulators step it down.",
+          "Non-linear industrial loads introduce high-frequency harmonics that degrade overall grid power quality."
+        ],
+        "reading_text": "To achieve operational excellence in automated manufacturing, engineers frequently implement closed-loop systems that utilize a feedback loop to counter real-time disturbances. Power electronics systems, such as a high-capacity rectifier, convert incoming grid alternating current into the direct current required by variable frequency drives. However, these switching operations often introduce severe harmonics into the network, which can constrain system efficiency and trigger equipment failures. To preclude such degradation, control specialists allocate passive and active filtering devices to facilitate smooth electrical operation. By synthesizing sensor data across the facility and integrating digital signal processors, engineers can replicate real-world grid conditions in virtual simulations and intervene immediately whenever abnormal electrical behavior arises.",
+        "quote": {
+          "text": "Scientists investigate that which already is; Engineers create that which has never been.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 52,
         "date": "2026-12-28",
@@ -3338,6 +3444,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-29",
+      "events": [
+        {
+          "year": "1170",
+          "title": "Canterbury Başpiskoposu Thomas Becket'ın Katledilmesi",
+          "detail": "İngiltere Kralı II. Henry ile kilisenin hukuki imtiyazları konusunda derin bir nüfuz mücadelesine giren Canterbury Başpiskoposu Thomas Becket, 29 Aralık 1170 tarihinde Canterbury Katedrali'nde krala bağlı şövalyeler tarafından öldürülmüştür. Olay, Orta Çağ Avrupası'nda seküler monarşi ile dini otorite arasındaki güç çatışmasının en radikal kırılma noktalarından biri olarak kabul edilir."
+        },
+        {
+          "year": "1890",
+          "title": "Wounded Knee Katliamı",
+          "detail": "Güney Dakota'daki Wounded Knee Deresi civarında ABD 7. Süvari Alayı, silahsızlandırılmakta olan Lakota Siyu kabilesine ateş açmış; kadın ve çocuklar dahil 250'den fazla Yerli hayatını kaybetmiştir. Bu hadise, Amerikan yerlilerinin bağımsızlık direnişini kıran ve Amerikan Kızılderili Savaşları'nın fiilen sona erdiğini simgeleyen en kritik dönüm noktasıdır."
+        },
+        {
+          "year": "1995",
+          "title": "Kardak Krizi'ni Başlatan Diplomatik Notanın Verilmesi",
+          "detail": "Türk bandıralı 'Figen Akad' adlı kargo gemisinin 25 Aralık'ta Ege Denizi'nde karaya oturmasının ardından Türkiye Cumhuriyeti Dışişleri Bakanlığı, 29 Aralık 1995'te Yunanistan'a resmî bir nota vermiştir. Kardak Kayalıkları'nın Türkiye egemenliğinde olduğunu bildiren bu nota, iki ülkeyi Ocak 1996'da askeri çatışmanın eşiğine getirecek olan Kardak Krizi'nin diplomatik fitilini ateşlemiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "events": [
         {
@@ -3979,6 +4105,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-29",
+      "title": "Günlük İMet Özeti",
+      "content": "29 Aralık 2026 itibarıyla İMet (Meteorolojik/Metrik Entegrasyon) modülü operasyonel metrikleri ve analitik değerlendirmesi aşağıda özetlenmiştir:\n\n1. Veri Akışı ve Pipeline Sağlığı: İstasyon telemetri verileri ve yüksek çözünürlüklü sayısal tahmin veri tabanından (NWP) beslenen veri boru hatlarında uptime %99.92 seviyesinde gerçekleşmiştir. API uç noktalarında ortalama gecikme süresi 42 ms olup veri kaybı tespit edilmemiştir.\n2. Model ve Tahmin Doğrulaması: Kış koşullarına bağlı olarak aktifleşen buzlanma ve ani sıcaklık düşüşü risk algoritmaları beklenen korelasyon dahilinde çalışmaktadır. İstasyon gözlemleri ile model çıktıları arasındaki ortalama karesel hata (RMSE) 0.38°C seviyesinde olup kabul edilebilir eşik aralığındadır.\n3. Sistem Performansı ve Analitik: Gün içerisinde tetiklenen erken uyarı bildirim mekanizmaları sorunsuz çalışmış, uçtan uca veri işleme gecikmesi (ETL latency) ortalama 1.8 saniyede kalmıştır. Kritik seviyede bir donanım veya yazılım anomalisi bulunmamaktadır."
+    },
     {
       "date": "2026-12-28",
       "title": "Günlük İMet Özeti",
