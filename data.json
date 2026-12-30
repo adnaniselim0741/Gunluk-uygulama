@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 53,
+    "day_count": 54,
     "learned_words": [
       "achieve",
       "benefit",
@@ -441,9 +441,115 @@
       "Intervene",
       "Feedback Loop",
       "Rectifier",
-      "Harmonics"
+      "Harmonics",
+      "Acquire",
+      "Clarify",
+      "Demonstrate",
+      "Illustrate",
+      "Maintain",
+      "Obtain",
+      "Predict",
+      "Retain",
+      "Sustain",
+      "Underlie",
+      "Impedance",
+      "Microcontroller",
+      "Settling Time"
     ],
     "daily_entries": [
+      {
+        "day": 54,
+        "date": "2026-12-30",
+        "academic": [
+          {
+            "word": "Acquire",
+            "pronunciation": "/əˈkwaɪər/",
+            "meaning": "Edinmek, elde etmek, kazanmak"
+          },
+          {
+            "word": "Clarify",
+            "pronunciation": "/ˈklærɪfaɪ/",
+            "meaning": "Açıklığa kavuşturmak, netleştirmek"
+          },
+          {
+            "word": "Demonstrate",
+            "pronunciation": "/ˈdemənstreɪt/",
+            "meaning": "Göstermek, kanıtlamak, sergilemek"
+          },
+          {
+            "word": "Illustrate",
+            "pronunciation": "/ˈɪləstreɪt/",
+            "meaning": "Örneklerle açıklamak, tasvir etmek"
+          },
+          {
+            "word": "Maintain",
+            "pronunciation": "/meɪnˈteɪn/",
+            "meaning": "Sürdürmek, korumak, devam ettirmek"
+          },
+          {
+            "word": "Obtain",
+            "pronunciation": "/əbˈteɪn/",
+            "meaning": "Temin etmek, elde etmek"
+          },
+          {
+            "word": "Predict",
+            "pronunciation": "/prɪˈdɪkt/",
+            "meaning": "Öngörmek, tahmin etmek"
+          },
+          {
+            "word": "Retain",
+            "pronunciation": "/rɪˈteɪn/",
+            "meaning": "Muhafaza etmek, alıkoymak"
+          },
+          {
+            "word": "Sustain",
+            "pronunciation": "/səˈsteɪn/",
+            "meaning": "Ayakta tutmak, güç vermek, devam ettirmek"
+          },
+          {
+            "word": "Underlie",
+            "pronunciation": "/ˌʌndərˈlaɪ/",
+            "meaning": "Temelini oluşturmak, altında yatmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Impedance",
+            "pronunciation": "/ɪmˈpiːdəns/",
+            "meaning": "Empedans (Alternatif akım devrelerinde akıma karşı gösterilen toplam direnç)"
+          },
+          {
+            "word": "Microcontroller",
+            "pronunciation": "/ˌmaɪkroʊkənˈtroʊlər/",
+            "meaning": "Mikrodenetleyici (Gömülü sistemlerde tek bir çip üzerinde işlemci, bellek ve giriş/çıkış barındıran entegre devre)"
+          },
+          {
+            "word": "Settling Time",
+            "pronunciation": "/ˈsetlɪŋ taɪm/",
+            "meaning": "Yerleşme Zamanı (Bir sistem çıkışının basamak tepkisi sonrasında belirlenen tolerans bandına girip orada kalması için gereken süre)"
+          }
+        ],
+        "examples": [
+          "The data acquisition unit was configured to acquire high-frequency signals.",
+          "The engineer held a meeting to clarify the requirements of the automation architecture.",
+          "Laboratory tests demonstrate that the proposed circuit reduces thermal dissipation.",
+          "The diagram serves to illustrate how the control signals propagate through the bus.",
+          "The cooling system is designed to maintain the core temperature below sixty degrees.",
+          "Accurate telemetry allows engineers to obtain real-time diagnostic reports.",
+          "Using mathematical models, the algorithm can predict load variations accurately.",
+          "Non-volatile memory modules retain critical configuration parameters during power loss.",
+          "Renewable installations must sustain output stability under fluctuating weather conditions.",
+          "Complex electromagnetic principles underlie the physical behavior of high-frequency waveguides.",
+          "Impedance matching is mandatory to maximize power transfer across RF transmission lines.",
+          "The embedded firmware runs entirely on an energy-efficient 32-bit microcontroller.",
+          "Tuning the PID controller significantly reduced the settling time of the robotic actuator."
+        ],
+        "reading_text": "Modern automated manufacturing systems rely heavily on embedded computing units to acquire operational telemetry and maintain process stability. Engineers must clarify system dynamics before deploying firmware to a microcontroller, as improper parameter configuration can degrade performance. Mathematical modeling is commonly applied to predict transient behavior and demonstrate how physical variables interact under stress. For instance, in power electronics, fundamental laws of physics underlie signal propagation; unmatched impedance often leads to signal reflections that sustain disruptive noise across data lines. By optimizing feedback gains, control engineers can shorten the settling time of actuators and obtain reliable, predictable step responses, ensuring that modern automated facilities retain high precision throughout rigorous production cycles.",
+        "quote": {
+          "text": "The function of good software is to make the complex appear to be simple.",
+          "author": "Grady Booch"
+        }
+      },
       {
         "day": 53,
         "date": "2026-12-29",
@@ -3444,6 +3550,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-30",
+      "events": [
+        {
+          "year": "1920",
+          "title": "Millî Mücadele'de Düzenli Ordunun Çerkes Ethem Kuvvetlerine Karşı Harekât Başlatması",
+          "detail": "TBMM Hükûmeti'nin emir ve komutası altına girmeyi reddeden Kuva-yı Seyyare lideri Çerkes Ethem'e karşı Batı Cephesi Komutanlığı 30 Aralık 1920'de askerî harekât başlattı. Bu hamle, gayrinizami milis güçlerin tasfiyesini hızlandırarak Türkiye Büyük Millet Meclisi'nin merkezi otoritesini pekiştirmiş ve düzenli ordunun kurulmasında kritik bir dönüm noktası olmuştur."
+        },
+        {
+          "year": "1922",
+          "title": "Sovyet Sosyalist Cumhuriyetler Birliği'nin (SSCB) Resmen Kurulması",
+          "detail": "I. Tüm-Birlik Sovyetler Kongresi'nde Rusya SFSC, Ukrayna SSC, Beyaz Rusya SSC ve Transkafkasya SFSC delegeleri tarafından Birlik Antlaşması onaylanarak SSCB resmen ilan edildi. Bu gelişme, 20. yüzyılın ideolojik, askerî ve jeopolitik dengelerini belirleyen iki kutuplu küresel sistemin temel aktörlerinden birinin kuruluşunu simgeler."
+        },
+        {
+          "year": "2006",
+          "title": "Eski Irak Devlet Başkanı Saddam Hüseyin'in İdam Edilmesi",
+          "detail": "1979-2003 yılları arasında Irak'ı yöneten Saddam Hüseyin, 1982 yılındaki Düceyl Katliamı davasında Irak Yüksek Ceza Mahkemesi tarafından insanlığa karşı suçlardan suçlu bulunarak 30 Aralık 2006 tarihinde idam edildi. Bu olay, 2003 Irak İşgali sonrasında Orta Doğu'daki güç dengeleri, mezhepsel çatışmalar ve bölgesel istikrarsızlık açısından tarihî bir kırılma noktası teşkil etmiştir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "events": [
         {
@@ -4105,6 +4231,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-30",
+      "title": "Günlük İMet Özeti",
+      "content": "30 Aralık 2026 itibarıyla İMet (İklim ve Meteorolojik Veri Analiz) modülünde kış dönemi veri asimilasyon döngüleri başarıyla tamamlanmıştır. Model çıktılarında Doğu Anadolu ve İç Anadolu genelinde sıfırın altındaki sıcaklık anomalileri ve don riski göstergeleri eşik değerleri aşmış; ilgili erken uyarı parametreleri tetiklenmiştir. WRF ve ECMWF entegre veri hatlarında gecikme süresi 140 ms altında kalarak optimum performans sergilemiş, yıl sonu telemetri ve istasyon kalibrasyon tutarlılık oranı %99,4 olarak raporlanmıştır."
+    },
     {
       "date": "2026-12-29",
       "title": "Günlük İMet Özeti",
