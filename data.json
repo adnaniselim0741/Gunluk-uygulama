@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 54,
+    "day_count": 55,
     "learned_words": [
       "achieve",
       "benefit",
@@ -454,9 +454,115 @@
       "Underlie",
       "Impedance",
       "Microcontroller",
-      "Settling Time"
+      "Settling Time",
+      "Assess",
+      "Conclude",
+      "Distinguish",
+      "Establish",
+      "Formulate",
+      "Indicate",
+      "Modify",
+      "Resolve",
+      "Specify",
+      "Validate",
+      "Actuator",
+      "Oscilloscope",
+      "Damping"
     ],
     "daily_entries": [
+      {
+        "day": 55,
+        "date": "2026-12-31",
+        "academic": [
+          {
+            "word": "Assess",
+            "pronunciation": "/əˈses/",
+            "meaning": "Değerlendirmek, analiz ederek durum tespiti yapmak"
+          },
+          {
+            "word": "Conclude",
+            "pronunciation": "/kənˈkluːd/",
+            "meaning": "Sonuca varmak, neticelendirmek"
+          },
+          {
+            "word": "Distinguish",
+            "pronunciation": "/dɪˈstɪŋ.ɡwɪʃ/",
+            "meaning": "Ayırt etmek, farkını anlamak"
+          },
+          {
+            "word": "Establish",
+            "pronunciation": "/ɪˈstæb.lɪʃ/",
+            "meaning": "Kurmak, saptamak, kesinleştirmek"
+          },
+          {
+            "word": "Formulate",
+            "pronunciation": "/ˈfɔːr.mjə.leɪt/",
+            "meaning": "Formüle etmek, sistemli bir plan veya ifade geliştirmek"
+          },
+          {
+            "word": "Indicate",
+            "pronunciation": "/ˈɪn.dɪ.keɪt/",
+            "meaning": "Belirtmek, işaret etmek, göstermek"
+          },
+          {
+            "word": "Modify",
+            "pronunciation": "/ˈmɑː.də.faɪ/",
+            "meaning": "Değiştirmek, kısmen uyarlamak"
+          },
+          {
+            "word": "Resolve",
+            "pronunciation": "/rɪˈzɑːlv/",
+            "meaning": "Çözüme kavuşturmak, gidermek"
+          },
+          {
+            "word": "Specify",
+            "pronunciation": "/ˈspes.ə.faɪ/",
+            "meaning": "Açıkça belirtmek, şart koşmak"
+          },
+          {
+            "word": "Validate",
+            "pronunciation": "/ˈvæl.ə.deɪt/",
+            "meaning": "Doğrulamak, geçerli kılmak"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Actuator",
+            "pronunciation": "/ˈæk.tʃu.eɪ.tər/",
+            "meaning": "Eyleyici; kontrol sinyalini mekanik harekete dönüştüren mekanizma"
+          },
+          {
+            "word": "Oscilloscope",
+            "pronunciation": "/əˈsɪl.ə.skoʊp/",
+            "meaning": "Osiloskop; elektriksel sinyalleri zamana bağlı grafiksel dalga formu olarak gösteren cihaz"
+          },
+          {
+            "word": "Damping",
+            "pronunciation": "/ˈdæm.pɪŋ/",
+            "meaning": "Sönümleme; bir sistemdeki salınımların genliğini azaltma veya durdurma süreci"
+          }
+        ],
+        "examples": [
+          "Engineers must assess the system risks before deployment.",
+          "The test results conclude that the new algorithm reduces energy consumption.",
+          "Sensors must distinguish between ambient noise and actual movement.",
+          "The research helped establish a stable baseline for thermal stress.",
+          "We need to formulate a mathematical model to represent the load variations.",
+          "A flashing red LED will indicate a communication error between devices.",
+          "Technicians decided to modify the filter circuit to improve performance.",
+          "Proper firmware updates usually resolve intermittent synchronization issues.",
+          "Design standards specify the maximum voltage limits for safety.",
+          "Experimental field trials help validate theoretical findings.",
+          "The pneumatic actuator applies sufficient torque to open the heavy valve.",
+          "The signal waveform was inspected on the digital oscilloscope.",
+          "Adding active damping prevents violent vibrations in robotic joints."
+        ],
+        "reading_text": "Before putting an automated assembly line into production, engineers must rigorously assess its overall operational limits. When unexpected instability occurs, diagnostic tools like the oscilloscope are used to visualize voltage fluctuations and identify signal anomalies. It is critical to distinguish between harmless noise and critical control errors. Observations often indicate that rapid robotic movements suffer from persistent oscillations; in such situations, adding appropriate damping can resolve the instability. If the mathematical models formulate a more robust trajectory, developers may modify the drive parameters to govern each actuator with greater precision. Once experimental tests conclude with desirable metrics and successfully validate the design criteria, team leads specify the finalized hardware configurations and establish the factory's new operational guidelines.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 54,
         "date": "2026-12-30",
@@ -3550,6 +3656,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2026-12-31",
+      "events": [
+        {
+          "year": "1600",
+          "title": "İngiliz Doğu Hindistan Şirketi'nin Kuruluşu",
+          "detail": "İngiltere Kraliçesi I. Elizabeth, Doğu Hint Adaları ile yapılacak ticaret üzerinde tekel hakkı tanıyan kraliyet imtiyaz fermanını onaylayarak Britanya Doğu Hindistan Şirketi'ni resmen kurmuştur. Bu hamle, küresel ticaret ağlarının genişlemesine ve Britanya İmparatorluğu'nun Hint alt kıtasında yüzyıllar sürecek sömürgeci hâkimiyetinin tesisine temel teşkil etmiştir."
+        },
+        {
+          "year": "1977",
+          "title": "Türkiye'de II. Milliyetçi Cephe Hükûmeti'nin Gensoru ile Düşürülmesi",
+          "detail": "Süleyman Demirel başbakanlığındaki 41. Türkiye Hükûmeti (II. Milliyetçi Cephe), Cumhuriyet Halk Partisi'nin TBMM'ye sunduğu gensoru önergesinin 218 ret oyuna karşılık 229 kabul oyuyla kabul edilmesi üzerine düşmüştür. Bu olay, Türkiye Cumhuriyeti'nin parlamenter demokrasi tarihinde bir hükûmetin TBMM'de gensoru yoluyla düşürüldüğü ilk örnek olmuştur."
+        },
+        {
+          "year": "1999",
+          "title": "Boris Yeltsin'in İstifası ve Vladimir Putin'in İktidara Gelişi",
+          "detail": "Rusya Federasyonu'nun ilk Devlet Başkanı Boris Yeltsin, yayımladığı televizyon konuşmasıyla görevinden istifa ettiğini açıklamış ve başkanlık yetkilerini dönemin Başbakanı Vladimir Putin'e devretmiştir. Bu gelişme, Soğuk Savaş sonrası Rusya iç politikasında ve küresel jeopolitik dengelerde yeni bir dönemin başlangıcı kabul edilmektedir."
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "events": [
         {
@@ -4231,6 +4357,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2026-12-31",
+      "title": "Günlük İMet Özeti",
+      "content": "31 Aralık 2026 itibarıyla İMet modülü, yıl sonu veri konsolidasyonu ve analitik döngülerini başarıyla tamamlamıştır. Gün boyunca telemetri ve metrik akışında ortalama işleme gecikmesi 42 ms seviyesinde stabil kalmış, veri doğruluk ve bütünlük oranı %99,87 olarak ölçülmüştür. Yılın son çeyreğine ait kümülatif zaman serisi verileri arşivlenmiş; anomalik sapma tespit algoritmaları kritik bir eşik aşımı raporlamamıştır. 2027 yılına geçiş öncesinde dinamik model kalibrasyonları güncellenmiş olup, sistem kesintisiz izleme modunda yeni operasyonel döneme hazır durumdadır."
+    },
     {
       "date": "2026-12-30",
       "title": "Günlük İMet Özeti",
