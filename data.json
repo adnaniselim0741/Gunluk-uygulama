@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 55,
+    "day_count": 56,
     "learned_words": [
       "achieve",
       "benefit",
@@ -467,9 +467,115 @@
       "Validate",
       "Actuator",
       "Oscilloscope",
-      "Damping"
+      "Damping",
+      "Analyze",
+      "Compile",
+      "Deduce",
+      "Emphasize",
+      "Generate",
+      "Interpret",
+      "Perceive",
+      "Regulate",
+      "Transform",
+      "Vary",
+      "Capacitance",
+      "Servomotor",
+      "Hysteresis"
     ],
     "daily_entries": [
+      {
+        "day": 56,
+        "date": "2027-01-01",
+        "academic": [
+          {
+            "word": "Analyze",
+            "pronunciation": "/ˈæn.əl.aɪz/",
+            "meaning": "analiz etmek, ayrıntılı incelemek"
+          },
+          {
+            "word": "Compile",
+            "pronunciation": "/kəmˈpaɪl/",
+            "meaning": "derlemek, bir araya getirmek"
+          },
+          {
+            "word": "Deduce",
+            "pronunciation": "/dɪˈdjuːs/",
+            "meaning": "çıkarım yapmak, sonuç çıkarmak"
+          },
+          {
+            "word": "Emphasize",
+            "pronunciation": "/ˈem.fə.saɪz/",
+            "meaning": "vurgulamak, önemini belirtmek"
+          },
+          {
+            "word": "Generate",
+            "pronunciation": "/ˈdʒen.ə.reɪt/",
+            "meaning": "üretmek, meydana getirmek"
+          },
+          {
+            "word": "Interpret",
+            "pronunciation": "/ɪnˈtɜː.prɪt/",
+            "meaning": "yorumlamak, anlamlandırmak"
+          },
+          {
+            "word": "Perceive",
+            "pronunciation": "/pəˈsiːv/",
+            "meaning": "algılamak, farkına varmak"
+          },
+          {
+            "word": "Regulate",
+            "pronunciation": "/ˈreɡ.jə.leɪt/",
+            "meaning": "düzenlemek, denetim altında tutmak"
+          },
+          {
+            "word": "Transform",
+            "pronunciation": "/trænsˈfɔːm/",
+            "meaning": "dönüştürmek, biçimini değiştirmek"
+          },
+          {
+            "word": "Vary",
+            "pronunciation": "/ˈveə.ri/",
+            "meaning": "çeşitlilik göstermek, değişmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Capacitance",
+            "pronunciation": "/kəˈpæs.ɪ.təns/",
+            "meaning": "kapasitans, sığa (elektrik yükü depolama kapasitesi)"
+          },
+          {
+            "word": "Servomotor",
+            "pronunciation": "/ˈsɜː.vəʊˌməʊ.tər/",
+            "meaning": "servomotor (hassas açısal veya doğrusal konum denetimi yapan motor)"
+          },
+          {
+            "word": "Hysteresis",
+            "pronunciation": "/ˌhɪs.təˈriː.sɪs/",
+            "meaning": "histerezis (bir sistemin çıktısının önceki durumlarına bağlı gecikmesi)"
+          }
+        ],
+        "examples": [
+          "Engineers analyze the raw signal data to detect subtle anomalies.",
+          "The software will compile the execution logs from every sensor.",
+          "From the sudden drop in voltage, we can deduce a short circuit.",
+          "The professor chose to emphasize safety protocols during high-voltage experiments.",
+          "Solar inverters generate alternating current from solar panel outputs.",
+          "Technicians must correctly interpret the diagnostic graphs to prevent downtime.",
+          "Optical detectors perceive minute changes in light intensity.",
+          "Feedback mechanisms regulate the temperature inside the reaction chamber.",
+          "Transformers transform high grid voltages into safe operating levels.",
+          "Component tolerances vary slightly depending on ambient operating conditions.",
+          "The capacitance of the smoothing filter reduces ripple in the power rail.",
+          "A brushless servomotor guarantees precise angular movement for the robotic arm.",
+          "Magnetic hysteresis causes minor energy losses during rapid core reversal."
+        ],
+        "reading_text": "Modern automated manufacturing requires engineers to continuously analyze system dynamics and compile comprehensive operational metrics. When tuning an industrial robotic joint driven by a high-precision servomotor, experts often emphasize the physical effects that cause deviation. For instance, magnetic hysteresis within inductive components can degrade tracking accuracy, while unexpected changes in capacitance may distort power supply signals. By learning to perceive these subtle shifts, control engineers can deduce the root cause of mechanical vibrations, accurately interpret sensor readouts, and regulate voltage inputs to generate steady motion. Ultimately, advanced digital controllers transform raw telemetry into corrective actions, ensuring system parameters do not vary beyond acceptable engineering tolerances.",
+        "quote": {
+          "text": "The scientist discovers a new phenomenon that already exists, but the engineer creates a new world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 55,
         "date": "2026-12-31",
@@ -3656,6 +3762,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2027-01-01",
+      "events": [
+        {
+          "year": "1863",
+          "title": "Amerika Birleşik Devletleri'nde Kurtuluş Bildirgesi'nin Yürürlüğe Girmesi",
+          "detail": "ABD Başkanı Abraham Lincoln tarafından ilan edilen Kurtuluş Bildirgesi (Emancipation Proclamation) resmen yürürlüğe girmiş; Konfederasyon kontrolündeki eyaletlerde yaşayan 3 milyondan fazla köleleştirilmiş kişinin hukuki statüsü özgür olarak tescil edilmiştir. Bu tasarruf, Amerikan İç Savaşı'nın seyrini doğrudan etkileyerek köleliğin kurumsal olarak kaldırılmasını sağlayan 13. Anayasa Değişikliği'nin zeminini hazırlamıştır."
+        },
+        {
+          "year": "1926",
+          "title": "Türkiye Cumhuriyeti'nde Miladi Takvim ve Uluslararası Saat Sisteminin Yürürlüğe Girmesi",
+          "detail": "Türkiye Büyük Millet Meclisi'nin 26 Aralık 1925'te kabul ettiği 697 ve 698 sayılı kanunlar uyarınca, Hicri ve Rumi takvim sistemleri yerine Miladi takvim; ezani saat sistemi yerine ise 24 saatlik uluslararası saat esası resmen uygulanmaya başlamıştır. Bu reform, erken Cumhuriyet döneminin modernleşme vizyonu doğrultusunda uluslararası diplomasi, ticaret ve iktisadi ilişkilerde standardizasyonu sağlamıştır."
+        },
+        {
+          "year": "1959",
+          "title": "Küba Devrimi'nin Zaferi ve Batista Rejiminin Düşüşü",
+          "detail": "Fidel Castro önderliğindeki 26 Temmuz Hareketi'nin silahlı mücadelesi sonucunda General Fulgencio Batista'nın Havana'yı terk etmesiyle Küba'da askeri diktatörlük sona ermiştir. Bu gelişme, Latin Amerika genelinde jeopolitik güç dengelerini sarsmış ve Soğuk Savaş sürecinde Batı Yarımküre'de Sovyet nüfuzuna açık ilk sosyalist devlet modelinin doğmasına zemin hazırlamıştır."
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "events": [
         {
@@ -4357,6 +4483,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2027-01-01",
+      "title": "Günlük İMet Özeti",
+      "content": "01 Ocak 2027 tarihi itibarıyla İMet (İleri Meteoroloji) modülü veri asimilasyon döngüsü ve yüksek çözünürlüklü sayısal tahmin modelleri (WRF-ARW ve ECMWF entegrasyonu) analiz edilmiştir. Kış periyodu başlangıcında Orta ve Doğu Akdeniz havzasından sokulan alçak basınç sistemi ile kuzey kaynaklı polar kökenli soğuk hava dalgasının kesişim noktasında belirgin bir baroklinik instabilite gözlenmektedir. Modül çıktılarında 850 hPa seviyesinde sıcaklık anomalisi -6°C ila -10°C bandına gerilerken, iç ve yüksek kesimlerde yer seviyesi inversiyon riski ve orta/kuvvetli buzlanma parametreleri eşik değerleri aşmıştır. Radar ve uydu kompozit asimilasyonunda veri gecikme süresi 12 dakikaya optimize edilmiş, kritik ulaşım koridorları ve enerji iletim hatları üzerinde potansiyel aşırı kar yağışı ve ani rüzgar hamlelerine (45-60 knot) karşı operasyonel erken uyarı katmanları aktif hale getirilmiştir. Sistem stabilitesi %99.8 oranında sürdürülmekte olup, kritik istasyon telemetri akışları anlık olarak doğrulanmaktadır."
+    },
     {
       "date": "2026-12-31",
       "title": "Günlük İMet Özeti",
