@@ -1,7 +1,7 @@
 {
   "english": {
     "current_level": "B1",
-    "day_count": 56,
+    "day_count": 57,
     "learned_words": [
       "achieve",
       "benefit",
@@ -480,9 +480,115 @@
       "Vary",
       "Capacitance",
       "Servomotor",
-      "Hysteresis"
+      "Hysteresis",
+      "Adapt",
+      "Confirm",
+      "Derive",
+      "Eliminate",
+      "Expand",
+      "Identify",
+      "Implement",
+      "Justify",
+      "Monitor",
+      "Reinforce",
+      "Inductance",
+      "Transducer",
+      "Programmable Logic Controller (PLC)"
     ],
     "daily_entries": [
+      {
+        "day": 57,
+        "date": "2027-01-02",
+        "academic": [
+          {
+            "word": "Adapt",
+            "pronunciation": "/əˈdæpt/",
+            "meaning": "uyarlamak, adapte etmek/olmak"
+          },
+          {
+            "word": "Confirm",
+            "pronunciation": "/kənˈfɜːrm/",
+            "meaning": "doğrulamak, teyit etmek"
+          },
+          {
+            "word": "Derive",
+            "pronunciation": "/dɪˈraɪv/",
+            "meaning": "türetmek, -den elde etmek"
+          },
+          {
+            "word": "Eliminate",
+            "pronunciation": "/ɪˈlɪmɪneɪt/",
+            "meaning": "ortadan kaldırmak, elemek"
+          },
+          {
+            "word": "Expand",
+            "pronunciation": "/ɪkˈspænd/",
+            "meaning": "genişletmek, büyütmek"
+          },
+          {
+            "word": "Identify",
+            "pronunciation": "/aɪˈdentɪfaɪ/",
+            "meaning": "tespit etmek, tanımlamak"
+          },
+          {
+            "word": "Implement",
+            "pronunciation": "/ˈɪmplɪment/",
+            "meaning": "uygulamak, yürürlüğe koymak"
+          },
+          {
+            "word": "Justify",
+            "pronunciation": "/ˈdʒʌstɪfaɪ/",
+            "meaning": "gerekçelendirmek, haklı çıkarmak"
+          },
+          {
+            "word": "Monitor",
+            "pronunciation": "/ˈmɒnɪtər/",
+            "meaning": "izlemek, gözlemlemek"
+          },
+          {
+            "word": "Reinforce",
+            "pronunciation": "/ˌriːɪnˈfɔːrs/",
+            "meaning": "pekiştirmek, güçlendirmek"
+          }
+        ],
+        "technical": [
+          {
+            "word": "Inductance",
+            "pronunciation": "/ɪnˈdʌktəns/",
+            "meaning": "indüktans (akım değişimine karşı koyma özelliği)"
+          },
+          {
+            "word": "Transducer",
+            "pronunciation": "/trænzˈdjuːsər/",
+            "meaning": "dönüştürücü (fiziksel büyüklüğü elektriksel sinyale çeviren eleman)"
+          },
+          {
+            "word": "Programmable Logic Controller (PLC)",
+            "pronunciation": "/ˈproʊɡræməbl ˈlɒdʒɪk kənˈtroʊlər/",
+            "meaning": "programlanabilir mantıksal denetleyici"
+          }
+        ],
+        "examples": [
+          "Engineers must adapt the circuit design to withstand high thermal variations.",
+          "Laboratory tests helped confirm the validity of the numerical simulations.",
+          "Control theorists derive the transfer function directly from the governing differential equations.",
+          "Proper grounding is essential to eliminate high-frequency electromagnetic interference.",
+          "The plant intends to expand its automated production line by the end of the year.",
+          "Diagnostic algorithms can quickly identify faulty components in power distribution networks.",
+          "The engineering team will implement a new supervisory routine next week.",
+          "The project manager needed to justify the capital investment required for new testing equipment.",
+          "Embedded sensors continuously monitor motor temperature to prevent overheating.",
+          "Additional brackets were mounted to reinforce the robotic arm against mechanical vibration.",
+          "High inductance in the filter coil limits the rate of sudden current changes.",
+          "The pressure transducer converts pneumatic stress into a standard 4-20 mA current signal.",
+          "A Programmable Logic Controller (PLC) handles the sequential operation of the conveyor belts."
+        ],
+        "reading_text": "To modernize industrial manufacturing, facilities increasingly implement flexible automation architectures. When engineers adapt legacy machines to new standards, they continuously monitor operating conditions to identify potential bottlenecks early. For instance, low-noise measurements often require technicians to eliminate parasitic couplings near sensitive sensors; in such cases, every transducer must be calibrated precisely. Understanding circuit inductance also allows designers to derive accurate electrical models and confirm that switching transients remain within safe margins. Ultimately, centralizing these operations through a robust Programmable Logic Controller (PLC) helps reinforce process stability and justify modernization investments.",
+        "quote": {
+          "text": "Scientists discover the world that exists; engineers create the world that never was.",
+          "author": "Theodore von Kármán"
+        }
+      },
       {
         "day": 56,
         "date": "2027-01-01",
@@ -3762,6 +3868,26 @@
   },
   "tarihte_bugun": [
     {
+      "date": "2027-01-02",
+      "events": [
+        {
+          "year": "1492",
+          "title": "Gırnata Emirliği'nin Düşüşü ve Reconquista'nın Tamamlanması",
+          "detail": "Nasrîler Hanedanı'nın son hükümdarı XII. Muhammed (Boabdil), Gırnata'yı Kastilya Kraliçesi I. Isabel ve Aragon Kralı II. Fernando'ya teslim etmiştir. Bu gelişmeyle İber Yarımadası'ndaki yaklaşık sekiz asırlık İslam egemenliği sona ermiş ve Hristiyan krallıkların 'Reconquista' süreci tamamlanarak modern İspanya'nın temelleri atılmıştır."
+        },
+        {
+          "year": "1935",
+          "title": "Türkiye Cumhuriyeti'nde Soyadı Kanunu'nun Yürürlüğe Girmesi",
+          "detail": "Türkiye Büyük Millet Meclisi tarafından 21 Haziran 1934 tarihinde kabul edilen 2525 sayılı Soyadı Kanunu resmen yürürlüğe girmiştir. Bu yasa ile her Türk vatandaşına bir soyadı taşıma zorunluluğu getirilmiş, sivil kimlik ve kamu bürokrasisinde modern standartlara geçiş sağlanmıştır."
+        },
+        {
+          "year": "1959",
+          "title": "Sovyetler Birliği'nin İlk Ay Sondası Luna 1'i Fırlatması",
+          "detail": "Sovyetler Birliği, Ay programı kapsamında Luna 1 uzay aracını Baykonur Uzay Üssü'nden fırlatmıştır. Dünya'nın yerçekiminden kurtulma hızına ulaşan ilk yapay nesne olan Luna 1, planlandığı gibi Ay'a çarpmamış olsa da Ay'ın 5.995 km yakınından geçerek Güneş yörüngesine oturmuş ve Uzay Yarışı'nda bir dönüm noktası oluşturmuştur."
+        }
+      ]
+    },
+    {
       "date": "2027-01-01",
       "events": [
         {
@@ -4483,6 +4609,11 @@
     }
   ],
   "imet": [
+    {
+      "date": "2027-01-02",
+      "title": "Günlük İMet Özeti",
+      "content": "2027-01-02 tarihi itibarıyla İMet modülü üzerinde 00:00 ve 06:00 UTC döngülü yüksek çözünürlüklü sayısal tahmin ve veri asimilasyon süreçleri kesintisiz tamamlanmıştır. Kış mevsimi dinamikleri doğrultusunda aktif istasyon ağından toplanan yüzey telemetri verilerinin işlenme başarımı %99,6 seviyesinde gerçekleşmiştir. Nowcasting (şimdi-kestirim) katmanında radar ve uydu verilerinin entegrasyonuyla don ve kuvvetli rüzgâr riski taşıyan 12 operasyonel alt bölge için erken uyarı matrisleri tetiklenmiş; veri boru hattında gecikme süresi ortalama 38 milisaniyede tutularak sistem stabilitesi doğrulanmıştır."
+    },
     {
       "date": "2027-01-01",
       "title": "Günlük İMet Özeti",
